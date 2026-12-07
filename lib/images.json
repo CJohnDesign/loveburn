@@ -1,0 +1,123 @@
+{
+  "hero-tall": {
+    "width": 3848,
+    "height": 4810,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/fireworks-over-bay-silhouettes.jpg"
+  },
+  "hero-wide": {
+    "width": 3848,
+    "height": 2405,
+    "widths": [
+      960,
+      1440,
+      1920,
+      2560
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/fireworks-over-bay-silhouettes.jpg"
+  },
+  "fire-spinner": {
+    "width": 3414,
+    "height": 4267,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/fire-spinner-long-exposure.jpg"
+  },
+  "fire-performer": {
+    "width": 3200,
+    "height": 4000,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/fire-performer-purple-light.jpg"
+  },
+  "dome-fire-line": {
+    "width": 3143,
+    "height": 3929,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/dome-stage-fire-line.jpg"
+  },
+  "costume-neon": {
+    "width": 4000,
+    "height": 5000,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/costumed-participant-neon.jpg"
+  },
+  "jellyfish": {
+    "width": 3665,
+    "height": 4581,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/jellyfish-light-art.jpg"
+  },
+  "dragon-art-car": {
+    "width": 1026,
+    "height": 617,
+    "widths": [
+      480,
+      800,
+      1026
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/dragon-art-car-fire-dancer.jpg"
+  },
+  "mark-ringleader": {
+    "width": 801,
+    "height": 995,
+    "widths": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "source": "/legacy/logo/loveburn-2027-heart-tophat-mustache.png"
+  },
+  "mark-profile": {
+    "width": 1166,
+    "height": 1429,
+    "widths": [
+      256,
+      512,
+      900
+    ],
+    "source": "/legacy/logo/loveburn-2027-heart-tophat-profile.png"
+  },
+  "wordmark-flame": {
+    "width": 3561,
+    "height": 809,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "source": "/legacy/logo/loveburn-wordmark-flame.png"
+  }
+}

@@ -1,0 +1,71 @@
+// Builds small responsive AVIF and WebP files in public/img from the
+// originals in public/legacy (see public/legacy/MANIFEST.md for sources).
+// Run: pnpm images. Output is committed so the host never resizes anything.
+import sharp from "sharp";
+import { mkdir, writeFile } from "node:fs/promises";
+import path from "node:path";
+
+const OUT = "public/img";
+const jobs = [
+  // name, source, widths, optional crop {left, top, width, height} as fractions
+  ["hero-tall", "photos/fireworks-over-bay-silhouettes.jpg", [640, 960, 1280, 1600], null, 40],
+  ["hero-wide", "photos/fireworks-over-bay-silhouettes.jpg", [960, 1440, 1920, 2560], { top: 0.45, height: 0.5 }, 40],
+  ["fire-spinner", "photos/fire-spinner-long-exposure.jpg", [480, 800, 1200]],
+  ["fire-performer", "photos/fire-performer-purple-light.jpg", [480, 800, 1200]],
+  ["dome-fire-line", "photos/dome-stage-fire-line.jpg", [480, 800, 1200]],
+  ["costume-neon", "photos/costumed-participant-neon.jpg", [480, 800, 1200]],
+  ["jellyfish", "photos/jellyfish-light-art.jpg", [480, 800, 1200]],
+  ["dragon-art-car", "photos/dragon-art-car-fire-dancer.jpg", [480, 800, 1026]],
+];
+const logos = [
+  ["mark-ringleader", "logo/loveburn-2027-heart-tophat-mustache.png", [64, 128, 256, 512]],
+  ["mark-profile", "logo/loveburn-2027-heart-tophat-profile.png", [256, 512, 900]],
+  ["wordmark-flame", "logo/loveburn-wordmark-flame.png", [480, 960, 1600]],
+];
+
+await mkdir(OUT, { recursive: true });
+const meta = {};
+
+for (const [name, src, widths, crop, q] of jobs) {
+  let input = path.join("public/legacy", src);
+  if (crop) {
+    const o = await sharp(input).metadata();
+    input = await sharp(input)
+      .extract({ left: 0, top: Math.round(o.height * crop.top), width: o.width, height: Math.round(o.height * crop.height) })
+      .toBuffer();
+  }
+  const m = await sharp(input).metadata();
+  const { dominant } = await sharp(input).stats();
+  meta[name] = {
+    width: m.width,
+    height: m.height,
+    widths: widths.filter((w) => w <= m.width),
+    color: `rgb(${Math.round(dominant.r * 0.45)},${Math.round(dominant.g * 0.45)},${Math.round(dominant.b * 0.45)})`,
+    source: `/legacy/${src}`,
+  };
+  for (const w of meta[name].widths) {
+    const base = sharp(input).rotate().resize({ width: w });
+    await base.clone().avif({ quality: q ?? 48, effort: 6 }).toFile(`${OUT}/${name}-${w}.avif`);
+    await base.clone().webp({ quality: q ? 60 : 70 }).toFile(`${OUT}/${name}-${w}.webp`);
+  }
+  console.log("photo", name, meta[name].widths.join(","));
+}
+
+for (const [name, src, widths] of logos) {
+  const input = path.join("public/legacy", src);
+  const trimmed = await sharp(input).trim().toBuffer();
+  const m = await sharp(trimmed).metadata();
+  meta[name] = { width: m.width, height: m.height, widths, source: `/legacy/${src}` };
+  for (const w of widths) {
+    await sharp(trimmed).resize({ width: w }).webp({ quality: 86, alphaQuality: 90 }).toFile(`${OUT}/${name}-${w}.webp`);
+  }
+  console.log("logo", name, widths.join(","));
+}
+
+// Icons from their 2027 mark.
+const icon = path.join("public/legacy", "logo/loveburn-2027-heart-tophat-mustache.png");
+await sharp(icon).resize(64, 64, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toFile("app/icon.png");
+await sharp(icon).resize(180, 180, { fit: "contain", background: "#070f26" }).png().toFile("app/apple-icon.png");
+
+await writeFile("lib/images.json", JSON.stringify(meta, null, 2) + "\n");
+console.log("wrote lib/images.json");

@@ -1,0 +1,27 @@
+{
+  "name": "loveburn",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Redesign concept for the Love Burn site, built on the YEA spec. Not the official site.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "images": "node scripts/images.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.0"
+  },
+  "packageManager": "pnpm@9.15.5",
+  "pnpm": { "onlyBuiltDependencies": ["sharp"] }
+}

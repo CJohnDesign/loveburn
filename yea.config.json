@@ -1,0 +1,441 @@
+{
+  "_note": "Shape: AppConfig in yea/shared/modules.md section 5. Answers come from docs/interview.md, which was answered from public research, not by the org. Every assumption is in docs/OPEN-QUESTIONS.md. Built from the nonprofit playbook, adapted for a volunteer-run event.",
+  "company": {
+    "name": "Love Burn",
+    "legalName": "The Love Burn, Inc.",
+    "industry": "Volunteer-run interactive art event",
+    "url": "https://theloveburn.com",
+    "colors": {
+      "brand": "#0A1637",
+      "accent": "#FB9F1A"
+    }
+  },
+  "groups": [
+    {
+      "key": "grow",
+      "label": "People"
+    },
+    {
+      "key": "sell",
+      "label": "Event"
+    },
+    {
+      "key": "make",
+      "label": "Words"
+    },
+    {
+      "key": "know",
+      "label": "Know"
+    },
+    {
+      "key": "run",
+      "label": "Run"
+    }
+  ],
+  "modules": [
+    {
+      "key": "site",
+      "enabled": true,
+      "label": "Site",
+      "fields": {
+        "phase": "on_sale",
+        "phases": [
+          "announced",
+          "on_sale",
+          "sold_out",
+          "event_week",
+          "after"
+        ]
+      },
+      "sample": "site_pages"
+    },
+    {
+      "key": "intake",
+      "enabled": true,
+      "label": "Forms",
+      "fields": {
+        "kind": [
+          "form"
+        ],
+        "forms": [
+          "newsletter",
+          "volunteer_interest",
+          "question",
+          "report"
+        ]
+      },
+      "sample": "intake_runs"
+    },
+    {
+      "key": "leads",
+      "enabled": true,
+      "label": "Requests",
+      "fields": {
+        "kinds": [
+          "question",
+          "volunteer_interest",
+          "low_income_request",
+          "child_ticket_request",
+          "rv_request",
+          "report"
+        ],
+        "stages": [
+          "New",
+          "Answered",
+          "Waiting on them",
+          "Done"
+        ]
+      },
+      "sample": "inbound_leads"
+    },
+    {
+      "key": "people",
+      "enabled": true,
+      "label": "Burners",
+      "fields": {
+        "tags": [
+          "first_timer",
+          "volunteer",
+          "lead",
+          "artist",
+          "camp_organizer",
+          "newsletter"
+        ]
+      },
+      "sample": "contacts"
+    },
+    {
+      "key": "pipeline",
+      "enabled": true,
+      "label": "Applications",
+      "fields": {
+        "kinds": [
+          "art_proposal",
+          "theme_camp",
+          "mutant_vehicle",
+          "flame_effect",
+          "workshop"
+        ],
+        "stages": [
+          "Submitted",
+          "In review",
+          "Offered",
+          "Accepted",
+          "Placed",
+          "Declined",
+          "Withdrawn"
+        ]
+      },
+      "sample": "deals"
+    },
+    {
+      "key": "home",
+      "enabled": true,
+      "label": "Home",
+      "fields": {
+        "tiles": [
+          "days_to_gate",
+          "open_requests",
+          "applications_in_review",
+          "shifts_filled"
+        ]
+      },
+      "sample": "chart_tiles"
+    },
+    {
+      "key": "inbox",
+      "enabled": true,
+      "label": "Inbox",
+      "fields": {
+        "channels": [
+          "email"
+        ],
+        "auto_send": false
+      },
+      "sample": "messages"
+    },
+    {
+      "key": "views",
+      "enabled": true,
+      "label": "Views",
+      "fields": {},
+      "sample": "chart_tiles"
+    },
+    {
+      "key": "goals",
+      "enabled": true,
+      "label": "Goals",
+      "fields": {},
+      "sample": "goals"
+    },
+    {
+      "key": "team",
+      "enabled": true,
+      "label": "Leads and crew",
+      "fields": {},
+      "sample": "team"
+    },
+    {
+      "key": "agents",
+      "enabled": true,
+      "label": "Agents",
+      "fields": {},
+      "sample": "agents"
+    },
+    {
+      "key": "board",
+      "enabled": true,
+      "label": "Board",
+      "fields": {},
+      "sample": "cards"
+    },
+    {
+      "key": "log",
+      "enabled": true,
+      "label": "Log",
+      "fields": {},
+      "sample": "changes"
+    },
+    {
+      "key": "settings",
+      "enabled": true,
+      "label": "Settings",
+      "fields": {},
+      "sample": "settings"
+    },
+    {
+      "key": "portal",
+      "enabled": true,
+      "label": "My burn",
+      "fields": {
+        "pages": [
+          "home",
+          "account"
+        ]
+      },
+      "sample": "settings"
+    },
+    {
+      "key": "jobs",
+      "enabled": false,
+      "label": "Shifts",
+      "fields": {
+        "kinds": [
+          "volunteer_shift"
+        ],
+        "stages": [
+          "Open",
+          "Filled",
+          "Checked in",
+          "Done",
+          "No show"
+        ]
+      },
+      "sample": "jobs"
+    },
+    {
+      "key": "programs",
+      "enabled": false,
+      "label": "Art grants",
+      "fields": {
+        "stages": [
+          "Draft",
+          "Open",
+          "Closed",
+          "Offers out",
+          "Paid"
+        ]
+      },
+      "sample": "rewards"
+    },
+    {
+      "key": "campaigns",
+      "enabled": false,
+      "label": "Newsletters",
+      "fields": {
+        "stages": [
+          "draft",
+          "queued",
+          "sending",
+          "sent"
+        ]
+      },
+      "sample": "campaigns"
+    },
+    {
+      "key": "playbook",
+      "enabled": false,
+      "label": "Approved words",
+      "fields": {},
+      "sample": "playbook"
+    },
+    {
+      "key": "library",
+      "enabled": false,
+      "label": "Photos and graphics",
+      "fields": {
+        "require_credit": true
+      },
+      "sample": "media"
+    },
+    {
+      "key": "documents",
+      "enabled": false,
+      "label": "Waivers",
+      "fields": {
+        "kinds": [
+          "waiver"
+        ]
+      },
+      "sample": "documents"
+    },
+    {
+      "key": "shop",
+      "enabled": false,
+      "label": "Donate",
+      "fields": {
+        "rail": "paypal"
+      },
+      "sample": "products"
+    },
+    {
+      "key": "search",
+      "enabled": false,
+      "label": "Search",
+      "fields": {},
+      "sample": "keywords"
+    }
+  ],
+  "modes": [
+    {
+      "key": "first",
+      "label": "Site and requests",
+      "kind": "growth",
+      "modules": [
+        "home",
+        "inbox",
+        "leads",
+        "people",
+        "pipeline",
+        "site",
+        "intake",
+        "portal",
+        "views",
+        "goals",
+        "team",
+        "agents",
+        "board",
+        "log",
+        "settings"
+      ]
+    },
+    {
+      "key": "burn",
+      "label": "Run the burn",
+      "kind": "growth",
+      "modules": [
+        "site",
+        "intake",
+        "leads",
+        "people",
+        "pipeline",
+        "home",
+        "inbox",
+        "views",
+        "goals",
+        "team",
+        "agents",
+        "board",
+        "log",
+        "settings",
+        "portal"
+      ],
+      "previews": [
+        "jobs",
+        "programs",
+        "campaigns"
+      ]
+    },
+    {
+      "key": "full",
+      "label": "Everything",
+      "kind": "growth",
+      "modules": [
+        "site",
+        "intake",
+        "leads",
+        "people",
+        "pipeline",
+        "home",
+        "inbox",
+        "views",
+        "goals",
+        "team",
+        "agents",
+        "board",
+        "log",
+        "settings",
+        "portal"
+      ],
+      "previews": [
+        "jobs",
+        "programs",
+        "campaigns",
+        "playbook",
+        "library",
+        "documents",
+        "search"
+      ]
+    }
+  ],
+  "customer": {
+    "kinds": [
+      "member",
+      "partner"
+    ],
+    "kindLabels": {
+      "member": "Burners and volunteers",
+      "partner": "Artists and camp organizers"
+    },
+    "intake": [
+      "form"
+    ],
+    "shop": false
+  },
+  "roles": [
+    {
+      "key": "owner",
+      "label": "Producers"
+    },
+    {
+      "key": "admin",
+      "label": "Department leads"
+    },
+    {
+      "key": "staff",
+      "label": "Crew"
+    },
+    {
+      "key": "contractor",
+      "label": "Camp organizers and artists"
+    },
+    {
+      "key": "customer",
+      "label": "Burners"
+    },
+    {
+      "key": "agent",
+      "label": "Agent"
+    }
+  ],
+  "rails": {
+    "tickets": "TicketSpice (kept, linked out)",
+    "donations": "PayPal (kept, linked out)",
+    "hosting": "Vercel",
+    "database": "Neon (from LB-3)",
+    "email": "SendGrid (from LB-3, nothing sends in the concept)"
+  },
+  "agent": {
+    "firstJob": "Keep every date, price and round on the site true: when a fact changes in one place, find every page that repeats it and queue the fix for a lead's yes."
+  }
+}
