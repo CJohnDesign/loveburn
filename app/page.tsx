@@ -192,9 +192,8 @@ export default function Home() {
             </figure>
           </div>
         </div>
-        <p className="nos wrap" aria-label="No vendors. No animals. No whiners.">
-          <span aria-hidden="true">No vendors.</span> <span aria-hidden="true">No animals.</span>{" "}
-          <span aria-hidden="true">No whiners.</span>
+        <p className="nos wrap">
+          <span>No vendors.</span> <span>No animals.</span> <span>No whiners.</span>
         </p>
       </section>
 
