@@ -9,28 +9,13 @@
 // docs/OPEN-QUESTIONS.md. Nothing is guessed.
 
 import type { KeyDate } from "@/lib/facts";
+import type images from "@/lib/images.json";
 
 export type Rich = string;
 export type Chip = { label: string; kind: "open" | "closed" | "next" };
 export type Cta = { label: string; href: string; kind?: "primary" | "solid" | "outline" };
-export type PhotoName =
-  | "fire-spinner"
-  | "fire-performer"
-  | "dome-fire-line"
-  | "costume-neon"
-  | "jellyfish"
-  | "dragon-art-car"
-  | "art-car-octopus"
-  | "art-car-xuza"
-  | "bike-share-rack"
-  // Added in LB-2b.
-  | "hero-art"
-  | "hero-wide"
-  | "fireworks"
-  | "poster-showtime"
-  | "volunteer-crew"
-  | "volunteer-lnt"
-  | "volunteer-night";
+// Every web-size image cut by scripts/images.mjs (their photos, posters, theme art and maps).
+export type PhotoName = keyof typeof images;
 export type Img = { name: PhotoName; alt: string };
 
 export type Field = {
@@ -99,6 +84,10 @@ export type PageDoc = {
   chip?: Chip;
   // The photo behind the page title. Falls back to one per nav group.
   hero?: Img;
+  // Their art, posters, maps or photos shown whole (never cropped), in one band
+  // after the open sections. Each item says what it is and who made it.
+  // "wide" items take the full row. "full" links to the largest size (maps).
+  gallery?: { title: string; kicker?: string; items: { name: PhotoName; alt: string; caption: string; wide?: boolean; full?: boolean }[] };
   // The one action in the page head.
   cta?: Cta;
   // Up to four facts under the head, as real text.

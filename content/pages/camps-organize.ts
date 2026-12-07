@@ -12,11 +12,13 @@ export const page: PageDoc = {
     { k: "Builders arrive", v: "Wed, Feb 10, 2027" },
     { k: "Questions", v: "placement@theloveburn.com" },
   ],
+  hero: { name: "drone-camps", alt: "A drone view of camps: buses, RVs, shade tents and a tall painted banner, with people gathering below." },
   grammar: "bands",
   sections: [
     {
       id: "what",
       title: "What a theme camp is",
+      image: { name: "camp-tent-night", alt: "A white camp tent on the sand at night, its doorway lit in warm light and hung with lanterns." },
       band: "paper",
       blocks: [
         {

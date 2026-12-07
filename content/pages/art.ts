@@ -6,11 +6,14 @@ import { SOURCES, numbers } from "@/lib/facts";
 export const page: PageDoc = {
   path: "/art",
   lede: "Art you can climb, ride, light up and play with. Encouraging it is Love Burn's whole mission.",
+  hero: { name: "sphere-sculpture", alt: "A round metal sculpture with goggle eyes and teeth sitting on the sand at dusk." },
+  gallery: {"title": "On the ground", "kicker": "Art at Love Burn", "items": [{"name": "night-shore", "alt": "A long night view of the shore: a winged sculpture lit in blue and a line of pink and purple lights along the water.", "caption": "Lit art along the shore. Photo: theloveburn.com. No credit shown.", "wide": true}, {"name": "arts-2024", "alt": "A grid of twenty small photos of art pieces from 2024: domes, light sculptures, fire and art cars.", "caption": "Love Burn 2024 interactive arts, their collage. Photo: theloveburn.com. No credit shown."}, {"name": "heart-sculpture", "alt": "A tall faceted red heart sculpture lit from inside, against the sky at dusk.", "caption": "Heart sculpture at dusk, a still from their video. Photo: theloveburn.com. No credit shown."}]},
   grammar: "bands",
   sections: [
     {
       id: "interactive",
       title: "Made to be touched",
+      image: { name: "sparky-unicorn", alt: "A unicorn sculpture made of colored light at night. Lettering on the photo reads Sparky the Unicorn, The Love Burn 2020." },
       band: "night",
       blocks: [
         {

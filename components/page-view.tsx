@@ -4,6 +4,7 @@ import type { Page } from "@/lib/site";
 import { groups, pagesIn, OFFICIAL_SITE } from "@/lib/site";
 import { Arrow, Flourish } from "@/components/mark";
 import { Photo } from "@/components/photo";
+import images from "@/lib/images.json";
 import { Blocks, ChipTag, rich, A } from "@/components/blocks";
 
 // The photo behind a page title when the page does not name one.
@@ -29,6 +30,8 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
   const isFolded = (s: Section, i: number) => s.fold ?? (!s.poster && i >= openCount);
   const open = doc.sections.filter((s, i) => !isFolded(s, i));
   const folded = doc.sections.filter((s, i) => isFolded(s, i));
+  // The details band alternates after the gallery band, when there is one.
+  const bandsBefore = open.length + (doc.gallery ? 1 : 0);
 
   return (
     <>
@@ -105,8 +108,42 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
         </section>
       ))}
 
+      {doc.gallery && (
+        <section className={`section band-${open.length % 2 ? "paper" : "night"} gallery-band`} aria-labelledby="gallery-t">
+          <div className="wrap">
+            <div className="band-head">
+              {doc.gallery.kicker && <p className="mark">{doc.gallery.kicker}</p>}
+              <h2 className="h2" id="gallery-t">
+                {doc.gallery.title}
+              </h2>
+              <Flourish />
+            </div>
+            <div className="gallery">
+              {doc.gallery.items.map((g) => {
+                const m = images[g.name];
+                const pic = <Photo name={g.name} alt={g.alt} sizes={g.wide ? "(max-width: 1024px) 92vw, 70rem" : "(max-width: 640px) 92vw, 34rem"} />;
+                return (
+                  <figure key={g.name} className={g.wide ? "wide" : undefined}>
+                    {g.full ? (
+                      <a href={`/img/${g.name}-${m.widths[m.widths.length - 1]}.webp`} aria-label={`Open full size: ${g.caption}`}>
+                        {pic}
+                      </a>
+                    ) : (
+                      pic
+                    )}
+                    <figcaption className="strip-note">{g.caption}</figcaption>
+                  </figure>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <div className="orn-hearts" aria-hidden="true" />
+
       {folded.length > 0 && (
-        <section className={`section band-${open.length % 2 ? "paper" : "night"}`} aria-labelledby="details-t">
+        <section className={`section band-${bandsBefore % 2 ? "paper" : "night"}`} aria-labelledby="details-t">
           <div className="wrap">
             <div className="folds">
               <div className="folds-head">

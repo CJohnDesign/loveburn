@@ -11,6 +11,7 @@ export const page: PageDoc = {
     { k: "Early deadline", v: "July 31, 2026" },
     { k: "Final deadline", v: "September 15, 2026" },
   ],
+  gallery: {"title": "The call is out", "kicker": "Their 2027 poster", "items": [{"name": "poster-calling-artists", "alt": "The Love Burn 2027 SHOWTIME! Calling Artists poster: submit interactive art proposals, with deadlines and a photo of a lit ring sculpture.", "caption": "Calling Artists poster by Love Burn, 2027. For the dates, trust the text on this page."}, {"name": "art-awarded", "alt": "Four photos of funded art: a fire sculpture, a flaming figure, a unicorn of light and a striped tent with a band.", "caption": "Interactive art awarded, their collage. Photo: theloveburn.com. No credit shown."}]},
   grammar: "editorial",
   sections: [
     {

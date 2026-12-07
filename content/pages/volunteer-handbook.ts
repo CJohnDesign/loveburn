@@ -11,11 +11,13 @@ export const page: PageDoc = {
     { k: "The ask", v: "1 shift, 4 hours" },
     { k: "Handbook", v: "12 pages, PDF" },
   ],
+  hero: { name: "build-domes", alt: "A telehandler parked on the sand beside geodesic domes going up in daylight." },
   grammar: "editorial",
   sections: [
     {
       id: "welcome",
       title: "Welcome, volunteer",
+      image: { name: "excavator-lights", alt: "An excavator wrapped in string lights at night." },
       blocks: [
         {
           t: "theirs",

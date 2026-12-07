@@ -11,6 +11,7 @@ export const page: PageDoc = {
     { k: "Miami airport", v: "14 miles" },
     { k: "Fort Lauderdale airport", v: "30 miles" },
   ],
+  gallery: {"title": "Gates and parking", "kicker": "Their map", "items": [{"name": "map-context", "alt": "The context map: main lot parking, check in at the main gate, two placement gates, shuttle stops and RV open camping.", "caption": "Context map from the last event: gates, parking and shuttle stops. Love Burn. Tap to open it full size.", "wide": true, "full": true}]},
   grammar: "editorial",
   sections: [
     {

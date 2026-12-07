@@ -5,11 +5,13 @@ import { SOURCES } from "@/lib/facts";
 export const page: PageDoc = {
   path: "/leave-no-trace",
   lede: "There are no trash cans. Everything you bring to the beach goes home with you, down to the last sequin.",
+  hero: { name: "bay-water", alt: "Calm green and blue bay water with a single channel marker under a pale sky." },
   grammar: "editorial",
   sections: [
     {
       id: "rule",
       title: "The rule",
+      image: { name: "volunteer-lnt", alt: "Volunteers from the Leave No Trace crew riding a golf cart in daylight." },
       blocks: [
         {
           t: "theirs",

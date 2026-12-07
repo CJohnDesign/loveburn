@@ -5,6 +5,7 @@ import { SOURCES } from "@/lib/facts";
 export const page: PageDoc = {
   path: "/sound",
   lede: "Love Burn is loud, in a public park, in a major city. Here is the one sound policy in print, and what happens when a camp ignores it.",
+  hero: { name: "dome-fire-line", alt: "A DJ under a geodesic dome with a line of flames burning along the front of the booth." },
   grammar: "editorial",
   sections: [
     {

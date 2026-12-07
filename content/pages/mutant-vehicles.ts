@@ -12,6 +12,8 @@ export const page: PageDoc = {
     { k: "Speed limit", v: "5 mph" },
     { k: "Questions", v: "dmv@theloveburn.com" },
   ],
+  hero: { name: "poof-dragon", alt: "A dragon art car lit in purple and orange at night, breathing a jet of fire." },
+  gallery: {"title": "Art cars at Love Burn", "kicker": "From their DMV page", "items": [{"name": "scrubby-bubbles", "alt": "An art car shaped like a purple dome with a glowing red brim, parked at night.", "caption": "Scrubby Bubbles by Eddy Bullock. Photo by Chris Pelletier."}, {"name": "art-car-steampunkin", "alt": "A card showing the Steampunkin art car: a pumpkin-shaped carriage lit green and purple at night.", "caption": "Steampunkin MV. Artist Stacey McGuyver, @thesteampunkin."}, {"name": "dmv-badge", "alt": "A round badge in marquee bulbs reading Love Burn 2027, SHOWTIME!, DMV.", "caption": "The 2027 DMV badge. Graphic by Love Burn, not a photo."}]},
   grammar: "bands",
   sections: [
     {

@@ -13,6 +13,7 @@ export const page: PageDoc = {
     { k: "You need", v: "A ticket first" },
     { k: "Rule one", v: "Be sober" },
   ],
+  gallery: {"title": "The build", "kicker": "Heavy lifting", "items": [{"name": "build-domes", "alt": "A telehandler parked on the sand beside geodesic domes going up in daylight.", "caption": "Domes going up, a still from their video. Photo: theloveburn.com. No credit shown."}, {"name": "excavator-lights", "alt": "An excavator wrapped in string lights at night.", "caption": "Heavy equipment, dressed for the night. Photo: theloveburn.com. No credit shown."}]},
   grammar: "bands",
   sections: [
     {

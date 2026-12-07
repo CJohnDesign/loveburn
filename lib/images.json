@@ -190,6 +190,386 @@
     "color": "rgb(4,4,4)",
     "source": "/legacy/photos/volunteer-production-team.jpg"
   },
+  "heart-sculpture": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      480,
+      800,
+      1280
+    ],
+    "color": "rgb(11,11,11)",
+    "source": "/legacy/site/03d95270c3cf.jpg"
+  },
+  "drone-camps": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      480,
+      800,
+      1280
+    ],
+    "color": "rgb(112,112,112)",
+    "source": "/legacy/site/fdbc64ddb94f.jpg"
+  },
+  "build-domes": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      480,
+      800,
+      1280
+    ],
+    "color": "rgb(112,112,112)",
+    "source": "/legacy/site/d1a475b8f08a.jpg"
+  },
+  "sphere-sculpture": {
+    "width": 1280,
+    "height": 662,
+    "widths": [
+      480,
+      800,
+      1280
+    ],
+    "color": "rgb(104,104,104)",
+    "source": "/legacy/site/94691d3bcab2.jpg"
+  },
+  "camp-tent-night": {
+    "width": 649,
+    "height": 510,
+    "widths": [
+      480
+    ],
+    "color": "rgb(11,11,11)",
+    "source": "/legacy/site/c3a386a2a966.png"
+  },
+  "bay-water": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      2000
+    ],
+    "color": "rgb(76,90,104)",
+    "source": "/legacy/site/248bea34b7d4.jpg"
+  },
+  "bay-lookout": {
+    "width": 2000,
+    "height": 1333,
+    "widths": [
+      480,
+      800,
+      1200,
+      2000
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/c0d21b4a8525.jpg"
+  },
+  "photographer-bay": {
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(104,97,104)",
+    "source": "/legacy/site/fd01cf9d85d9.webp"
+  },
+  "night-shore": {
+    "width": 3072,
+    "height": 512,
+    "widths": [
+      800,
+      1600,
+      3072
+    ],
+    "color": "rgb(18,18,25)",
+    "source": "/legacy/site/339c4551c4ab.png"
+  },
+  "aerial-site": {
+    "width": 1200,
+    "height": 195,
+    "widths": [
+      800,
+      1200
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/11957f2a4a8b.webp"
+  },
+  "poof-dragon": {
+    "width": 1885,
+    "height": 1246,
+    "widths": [
+      480,
+      800,
+      1200,
+      1880
+    ],
+    "color": "rgb(11,4,11)",
+    "source": "/legacy/site/2ac536f543d4.png"
+  },
+  "scrubby-bubbles": {
+    "width": 1881,
+    "height": 1387,
+    "widths": [
+      480,
+      800,
+      1200,
+      1880
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/d675fd94538d.png"
+  },
+  "sparky-unicorn": {
+    "width": 1814,
+    "height": 1392,
+    "widths": [
+      480,
+      800,
+      1200,
+      1814
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/7a8ac9fcca87.png"
+  },
+  "art-car-steampunkin": {
+    "width": 1338,
+    "height": 1344,
+    "widths": [
+      480,
+      800,
+      1338
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/art-car-steampunkin.jpg"
+  },
+  "excavator-lights": {
+    "width": 736,
+    "height": 400,
+    "widths": [
+      480,
+      736
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/22842bc52bf6.png"
+  },
+  "rv-pumpout": {
+    "width": 1024,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1024
+    ],
+    "color": "rgb(112,112,112)",
+    "source": "/legacy/site/7d9c207d1d96.png"
+  },
+  "performer-shakti": {
+    "width": 1051,
+    "height": 595,
+    "widths": [
+      480,
+      800,
+      1050
+    ],
+    "color": "rgb(11,11,11)",
+    "source": "/legacy/site/600c19ab40a0.jpg"
+  },
+  "costume-hats": {
+    "width": 540,
+    "height": 500,
+    "widths": [
+      480
+    ],
+    "color": "rgb(104,104,104)",
+    "source": "/legacy/site/e84d7958ceb0.png"
+  },
+  "art-awarded": {
+    "width": 1280,
+    "height": 1040,
+    "widths": [
+      480,
+      800,
+      1280
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/art-awarded-collage.jpg"
+  },
+  "arts-2024": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      1080
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/2024-interactive-arts-collage.jpg"
+  },
+  "theme-2023": {
+    "width": 1640,
+    "height": 924,
+    "widths": [
+      480,
+      800,
+      1640
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/65bf3614e070.jpg"
+  },
+  "theme-2024": {
+    "width": 1527,
+    "height": 859,
+    "widths": [
+      480,
+      800,
+      1527
+    ],
+    "color": "rgb(112,112,112)",
+    "source": "/legacy/site/a7e6c404b8aa.jpg"
+  },
+  "theme-2025": {
+    "width": 2561,
+    "height": 1084,
+    "widths": [
+      480,
+      800,
+      1600
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/6dc4350730f7.png"
+  },
+  "theme-2026": {
+    "width": 2048,
+    "height": 1014,
+    "widths": [
+      480,
+      800,
+      1600
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/b565adb237ad.jpg"
+  },
+  "theme-2026-marionette": {
+    "width": 6325,
+    "height": 7603,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/679ef97a5f75.jpg"
+  },
+  "poster-early-bird": {
+    "width": 1254,
+    "height": 1254,
+    "widths": [
+      480,
+      800,
+      1254
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/95d82220a114.png"
+  },
+  "poster-calling-artists": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      480,
+      800,
+      1122
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/43fb72d8f928.png"
+  },
+  "poster-ticket-sales": {
+    "width": 1254,
+    "height": 1254,
+    "widths": [
+      480,
+      800,
+      1254
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/362662f6135f.png"
+  },
+  "dmv-badge": {
+    "width": 1254,
+    "height": 1254,
+    "widths": [
+      320,
+      640,
+      1254
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/3793874c9513.png"
+  },
+  "map-2026": {
+    "width": 5400,
+    "height": 3600,
+    "widths": [
+      800,
+      1600,
+      2400
+    ],
+    "color": "rgb(112,112,112)",
+    "source": "/legacy/site/7305f835a345.jpg"
+  },
+  "map-2026-camps": {
+    "width": 5400,
+    "height": 3600,
+    "widths": [
+      800,
+      1600,
+      2400
+    ],
+    "color": "rgb(112,112,112)",
+    "source": "/legacy/site/9181843f47c4.jpg"
+  },
+  "map-context": {
+    "width": 1085,
+    "height": 682,
+    "widths": [
+      640,
+      1085
+    ],
+    "color": "rgb(90,97,97)",
+    "source": "/legacy/site/9d5a73ba001c.png"
+  },
+  "map-zones": {
+    "width": 3472,
+    "height": 1291,
+    "widths": [
+      800,
+      1600,
+      2400
+    ],
+    "color": "rgb(97,97,97)",
+    "source": "/legacy/site/7029f8ca163e.png"
+  },
+  "map-2025": {
+    "width": 1800,
+    "height": 1200,
+    "widths": [
+      800,
+      1800
+    ],
+    "color": "rgb(83,90,90)",
+    "source": "/legacy/site/d13bf66f7b7e.jpg"
+  },
+  "orn-hearts": {
+    "width": 375,
+    "height": 375,
+    "widths": [
+      188
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/site/c1a57765bd9a.jpg"
+  },
   "mark-ringleader": {
     "width": 801,
     "height": 995,

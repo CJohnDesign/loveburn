@@ -5,6 +5,7 @@ import { SOURCES } from "@/lib/facts";
 export const page: PageDoc = {
   path: "/contact",
   lede: "Who answers what, and when. It is a small team of volunteers, so check the [FAQ](/faq) first.",
+  hero: { name: "costume-hats", alt: "Two people in costume hats, one in white bunny ears and one in a green top hat, smiling." },
   grammar: "editorial",
   sections: [
     {

@@ -555,3 +555,14 @@ a.ext::after { content: "\2009\2197"; font-size: 0.85em; white-space: nowrap; }
 .start-card span { color: var(--muted); }
 .start-form { display: grid; gap: clamp(2rem, 5vw, 5rem); grid-template-columns: minmax(0, 34rem) minmax(0, 1fr); align-items: start; }
 @media (max-width: 800px) { .start-form { grid-template-columns: 1fr; } }
+
+/* LB-2c. Their art, posters and maps shown whole, with what each one is. */
+.gallery { display: grid; gap: 1.5rem; grid-template-columns: 1fr; align-items: start; margin-top: 1.5rem; }
+@media (min-width: 48rem) { .gallery { grid-template-columns: 1fr 1fr; } .gallery .wide { grid-column: 1 / -1; } }
+.gallery figure { margin: 0; }
+.gallery img { display: block; width: 100%; height: auto; border-radius: var(--radius-card); box-shadow: 0 0 0 1px var(--gold-lo), 0 0 0 6px var(--bg), 0 0 0 7px var(--line); }
+.gallery a { display: block; border-radius: var(--radius-card); }
+.gallery a:hover img, .gallery a:focus-visible img { box-shadow: 0 0 0 2px var(--gold), 0 0 0 6px var(--bg), 0 0 0 7px var(--gold); }
+.gallery .strip-note { margin-top: 1rem; }
+/* Their heart mark, tiled, as the rule between a page and its details. From /graphics. */
+.orn-hearts { height: 47px; background: #000 url(/img/orn-hearts-188.webp) repeat-x center / 94px 94px; background-position-y: 0; border-block: 1px solid var(--gold-lo); opacity: 0.9; }

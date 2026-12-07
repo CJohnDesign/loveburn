@@ -6,11 +6,13 @@ import { SOURCES } from "@/lib/facts";
 export const page: PageDoc = {
   path: "/workshops",
   lede: "Classes, music, talks and strange little shows, all weekend, all free. Camps host them. The live list is in the Dust app.",
+  hero: { name: "performer-shakti", alt: "A performer standing in dark water with both arms raised, head thrown back." },
   grammar: "editorial",
   sections: [
     {
       id: "cost",
       title: "How much do classes cost?",
+      image: { name: "costume-neon", alt: "A person in a gold jacket and a flower crown walking into a camp lit in neon." },
       blocks: [
         {
           t: "theirs",

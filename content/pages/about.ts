@@ -13,11 +13,13 @@ export const page: PageDoc = {
     { k: "Run by", v: "Volunteers" },
     { k: "Company", v: "The Love Burn, Inc." },
   ],
+  hero: { name: "bay-lookout", alt: "Two people in hats looking out over the bay from the shore, one pointing across the water." },
   grammar: "editorial",
   sections: [
     {
       id: "what",
       title: "What it is",
+      image: { name: "heart-sculpture", alt: "A tall faceted red heart sculpture lit from inside, against the sky at dusk." },
       blocks: [
         { t: "theirs", text: event.what, by: "Love Burn, home page", href: SOURCES.home },
         { t: "theirs", text: `Our mission: ${event.mission}`, by: "Love Burn, home page", href: SOURCES.home },

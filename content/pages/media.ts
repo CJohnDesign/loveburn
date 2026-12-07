@@ -8,11 +8,13 @@ const DRIVE = "https://drive.google.com/drive/folders/1hsz9Uc2NQb2iI4kpAkWxBs3Nn
 export const page: PageDoc = {
   path: "/media",
   lede: "The logos, the rules for using them, and where the videos live. Short version: gifts and art, yes. Anything for sale, no.",
+  hero: { name: "photographer-bay", alt: "A photographer standing knee deep in the bay, pointing a camera at the viewer." },
   grammar: "editorial",
   sections: [
     {
       id: "rules",
       title: "The rules for the logo",
+      image: { name: "fire-spinner", alt: "A fire spinner drawing circles of light in a long exposure." },
       blocks: [
         {
           t: "theirs",

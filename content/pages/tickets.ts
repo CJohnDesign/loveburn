@@ -14,6 +14,7 @@ export const page: PageDoc = {
     { k: "Car parking, with fees", v: "$165.64" },
     { k: "Dates", v: "Feb 11-14, 2027" },
   ],
+  gallery: {"title": "On the bill", "kicker": "Their 2027 posters", "items": [{"name": "poster-early-bird", "alt": "Poster: SHOWTIME! Early bird tickets now available, over a photo of a lit geodesic dome full of people.", "caption": "Early bird poster by Love Burn, 2027. For prices and rounds, trust the text on this page."}, {"name": "poster-ticket-sales", "alt": "Poster: Love Burn 2027 SHOWTIME! Ticket sales open soon, over a photo of a costumed crowd lit by fire.", "caption": "Ticket sales poster by Love Burn, 2027."}]},
   grammar: "bands",
   sections: [
     {

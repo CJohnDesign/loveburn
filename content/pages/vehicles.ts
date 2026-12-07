@@ -15,6 +15,7 @@ export const page: PageDoc = {
     {
       id: "which",
       title: "Which pass do you need?",
+      image: { name: "rv-pumpout", alt: "A tank truck pumping out an RV parked on the grass." },
       blocks: [
         {
           t: "facts",

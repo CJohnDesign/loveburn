@@ -7,6 +7,7 @@ export const page: PageDoc = {
   path: "/camps",
   lede: "Friends build a place, then open it to everyone. Walk in.",
   hero: { name: "costume-neon", alt: "A person in a gold jacket and a flower crown walking into a camp lit in neon." },
+  gallery: {"title": "Camps on the sand", "kicker": "From their site", "items": [{"name": "drone-camps", "alt": "A drone view of camps: buses, RVs, shade tents and a tall painted banner, with people gathering below.", "caption": "Camps from the air, a still from their video. Photo: theloveburn.com. No credit shown."}, {"name": "camp-tent-night", "alt": "A white camp tent on the sand at night, its doorway lit in warm light and hung with lanterns.", "caption": "A camp front at night. Photo: theloveburn.com. No credit shown."}]},
   grammar: "bands",
   sections: [
     {

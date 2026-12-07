@@ -5,11 +5,13 @@ import { SOURCES, numbers } from "@/lib/facts";
 export const page: PageDoc = {
   path: "/donate",
   lede: "Donations go to the art. The giving itself happens on PayPal, not here.",
+  hero: { name: "heart-sculpture", alt: "A tall faceted red heart sculpture lit from inside, against the sky at dusk." },
   grammar: "bands",
   sections: [
     {
       id: "what",
       title: "Donate to the art",
+      image: { name: "jellyfish", alt: "A tall jellyfish sculpture made of hanging strands of colored light." },
       band: "paper",
       blocks: [
         {

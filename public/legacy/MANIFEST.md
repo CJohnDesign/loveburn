@@ -45,8 +45,17 @@ No new files were pulled for the restyle and no image was generated. Web sizes a
 - `photos/fireworks-over-bay-silhouettes.jpg`: a wide crop (`fireworks`) behind the guide band and the Guide pages.
 - The other photos run uncropped behind page titles and beside sections.
 
-## Not downloaded, worth knowing about
-- Full logo pack: Google Drive folder linked from https://theloveburn.com/logos (https://drive.google.com/drive/folders/1hsz9Uc2NQb2iI4kpAkWxBs3NnJB9YyT2).
-- /graphics: about 70 more community graphics (stickers, past theme art).
-- Video: YouTube embed M_yBYiPMBMg on the home and ticket pages; 15+ more recap videos on /videos (channel youtube.com/c/loveburn).
-- Art photos: the Airtable art directory embedded on /artists holds per-project images submitted by artists.
+## The full pull: `site/` (LB-2c, 2026-12-07)
+`public/legacy/site/` holds every image their public site shows: 249 originals, 306 MB, named by content hash. `site/INDEX.json` is the manifest for that folder. Each entry has the file, bytes, pixel size, source URL, the pages it was found on, alt text, and our tags: `kind` (photo, poster, theme art, logo, map, ornament, info card, text-as-image, video frame, other), `year` where known, `what`, `credit` (copied from the image where one is baked in, otherwise "No credit shown"), `machineMade` (our read that it looks machine-made; their site does not say) and `videoStill`.
+
+The originals are too large for git (over the 150 MB line), so `.gitignore` keeps `site/*` out and commits only `INDEX.json`. The web sizes in `public/img/` and the contact sheets in `docs/research/screenshots/legacy-library-*.jpg` are committed. To rebuild the folder, run the three scripts below.
+
+How it was pulled, all read-only, no forms and no sign-ins:
+1. `scripts/pull-legacy.mjs`: a browser visit to 33 public pages. On the first runs 15 pages answered with a server error (their host returned 500, "Request failed with status code 403"). It cleared within the hour and all 15 were then read live: /graphics, /survivalguide, /fulldisclosure, /donation-998281, /newsletters, /links, /volunteer-team, /workshops, /dmvguide, /dmvapplication, /discountapp, /heavyequipment, /music, /newsletter-submissions, /privacy_policy. /pumpouts was added. /store is a 404 on their site.
+2. `scripts/pull-legacy-wayback.mjs`: while those pages were down, the Wayback Machine copy of each was read for image URLs and the originals fetched from Love Burn's own image host. Entries first found this way carry `via: wayback <snapshot>`. This also caught older images no longer on the live pages (2023 to 2025 theme art, older maps).
+3. `scripts/pull-legacy-drive.mjs`: the public Google Drive logo folder linked from /logos (subfolders 2025, 2026 and 2027 Love Burn; 58 files listed, 22 not already held), and the poster frame of the one YouTube video embedded on their pages (M_yBYiPMBMg). The other videos on /videos are hosted files whose cover images were already caught by step 1 as images.
+
+Not pulled: the Airtable art directory on /artists (artist-submitted images inside an embed, not Love Burn's files), their YouTube channel beyond the embedded video, and anything behind a sign-in.
+
+Which images the site uses, page by page: `docs/ASSETS-USED.md`.
+
