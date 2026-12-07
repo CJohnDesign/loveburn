@@ -4,7 +4,9 @@ import { SOURCES } from "@/lib/facts";
 // Volunteer. Grammar: split stage. The state, then the action.
 export const page: PageDoc = {
   path: "/volunteer",
-  lede: "Shifts are open to ticket holders. Everyone is asked for at least 4 hours, for the event itself and not only for your camp.",
+  lede: "Everyone is asked for at least 4 hours. Shifts are open to ticket holders.",
+  hero: { name: "volunteer-crew", alt: "Seven volunteers standing and sitting on a blue telehandler in the sun, pointing and laughing." },
+  cta: { label: "Sign up on the official site", href: SOURCES.signup },
   chip: { label: "Shifts open", kind: "open" },
   headFacts: [
     { k: "The ask", v: "1 shift, 4 hours" },
@@ -17,6 +19,7 @@ export const page: PageDoc = {
       id: "why",
       title: "Why everyone gives 4 hours",
       band: "paper",
+      image: { name: "volunteer-lnt", alt: "Four volunteers in a golf cart on a sunny day, under a Love Burn sign with a pink heart." },
       blocks: [
         {
           t: "theirs",
@@ -49,6 +52,8 @@ export const page: PageDoc = {
       id: "signup",
       title: "Three steps to a shift",
       band: "paper",
+      fold: false,
+      image: { name: "volunteer-night", alt: "Five volunteers on a utility cart at night. One makes a heart with her hands." },
       blocks: [
         {
           t: "steps",
@@ -74,7 +79,7 @@ export const page: PageDoc = {
             { label: "Get a ticket first", href: "/tickets", kind: "outline" },
             { label: "Try the concept signup", href: "/start/volunteer", kind: "outline" },
           ],
-          note: "The first button opens Love Burn's volunteer sign up. You keep the shifts you choose unless there is a major schedule change, and they will tell you if there is. The third button is this concept's own form: it saves to the concept's database and reaches nobody at Love Burn.",
+          note: "The first button opens Love Burn's own sign up. The third is this concept's form: it reaches nobody at Love Burn.",
         },
         {
           t: "callout",

@@ -4,9 +4,9 @@ import { SOURCES } from "@/lib/facts";
 // Getting there. Grammar: chaptered editorial. The address first.
 export const page: PageDoc = {
   path: "/getting-there",
-  lede: "Love Burn is at Historic Virginia Key Beach Park, on Virginia Key in Miami. Here is how to reach it, and what is still to be announced.",
+  lede: "Historic Virginia Key Beach Park, on Virginia Key in Miami.",
+  hero: { name: "dragon-art-car", alt: "A blue dragon art car at night with a fire performer and a crowd in front of it." },
   headFacts: [
-    { k: "Venue", v: "Historic Virginia Key Beach Park" },
     { k: "Gates open", v: "Thu, Feb 11, 10 AM ET" },
     { k: "Miami airport", v: "14 miles" },
     { k: "Fort Lauderdale airport", v: "30 miles" },
@@ -16,6 +16,7 @@ export const page: PageDoc = {
     {
       id: "where",
       title: "Where to point your GPS",
+      image: { name: "bike-share-rack", alt: "Rows of teal bicycles with baskets, parked beside a wooden barn." },
       blocks: [
         {
           t: "theirs",

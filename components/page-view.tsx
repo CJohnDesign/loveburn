@@ -1,94 +1,133 @@
 import Link from "next/link";
-import type { PageDoc } from "@/lib/content";
+import type { PageDoc, Section, Img } from "@/lib/content";
 import type { Page } from "@/lib/site";
 import { groups, pagesIn, OFFICIAL_SITE } from "@/lib/site";
-import { Mark, Arrow } from "@/components/mark";
+import { Arrow, Flourish } from "@/components/mark";
+import { Photo } from "@/components/photo";
 import { Blocks, ChipTag, rich, A } from "@/components/blocks";
 
-// Renders one page from its content file. Two grammars:
-// "editorial" is chapters on paper with a contents rail.
-// "bands" gives every section its own full-width band.
+// The photo behind a page title when the page does not name one.
+const GROUP_HERO: Record<string, Img> = {
+  burn: { name: "fire-performer", alt: "A fire performer swinging a burning staff under purple and orange light." },
+  tickets: { name: "dome-fire-line", alt: "A DJ under a geodesic dome with a line of flames burning along the front of the booth." },
+  part: { name: "costume-neon", alt: "A person in a gold jacket and a flower crown walking into a camp lit in neon." },
+  guide: { name: "fireworks", alt: "Fireworks over the bay at night, seen past two people in hats on the shore." },
+  about: { name: "jellyfish", alt: "A tall jellyfish sculpture made of hanging strands of colored light." },
+};
+
+// Opens a folded section when the address points at it or inside it.
+const openFold = `(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.closest("details");if(d&&!d.open){d.open=true;e.scrollIntoView()}}o();addEventListener("hashchange",o)})()`;
+
+// Renders one page from its content file: a big word over a photo, the
+// essentials as large short lines, one or two open sections, and the long
+// detail folded behind its titles.
 export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
   const group = groups.find((g) => g.key === page.group)!;
-  const groupN = String(groups.indexOf(group) + 1).padStart(2, "0");
   const siblings = pagesIn(page.group).filter((p) => p.path !== page.path);
-  const n = (i: number) => String(i + 1).padStart(2, "0");
+  const hero = doc.hero ?? GROUP_HERO[page.group];
+  const openCount = doc.grammar === "editorial" ? 1 : 2;
+  const isFolded = (s: Section, i: number) => s.fold ?? (!s.poster && i >= openCount);
+  const open = doc.sections.filter((s, i) => !isFolded(s, i));
+  const folded = doc.sections.filter((s, i) => isFolded(s, i));
 
   return (
     <>
-      <section className="page-head band-night">
+      <section className="page-head has-img band-night">
+        <Photo name={hero.name} alt={hero.alt} sizes="100vw" priority />
         <div className="wrap">
-          <Mark n={groupN}>{group.label}</Mark>
+          {group.label !== page.title && <p className="mark">{group.label}</p>}
           <h1 className="h1">{page.title}</h1>
+          <Flourish />
           <p className="lede">
             {doc.chip && <ChipTag chip={doc.chip} />}
             {rich(doc.lede)}
           </p>
-          {doc.headFacts && (
-            <dl className="hero-facts head-facts">
-              {doc.headFacts.map((f) => (
-                <div key={f.k}>
-                  <dt>{f.k}</dt>
-                  <dd>{f.v}</dd>
-                </div>
-              ))}
-            </dl>
+          {doc.cta && (
+            <div className="hero-actions">
+              <A href={doc.cta.href} className={`btn btn-${doc.cta.kind ?? "primary"} btn-lg`}>
+                {doc.cta.label}
+              </A>
+            </div>
           )}
         </div>
       </section>
 
-      {doc.grammar === "editorial" ? (
-        <div className="section band-paper article">
-          <div className="wrap article-grid">
-            {doc.sections.length > 1 && (
-              <nav className="rail" aria-label="On this page">
-                <h2 className="stamp">On this page</h2>
-                <ol>
-                  {doc.sections.map((s, i) => (
-                    <li key={s.id}>
-                      <a href={`#${s.id}`}>
-                        <span aria-hidden="true">{n(i)}</span>
-                        {s.title}
-                      </a>
-                    </li>
-                  ))}
-                </ol>
-              </nav>
+      {(doc.essentials || doc.headFacts) && (
+        <section className="essentials-band band-paper" aria-label="The essentials">
+          <div className="wrap">
+            {doc.essentials && (
+              <ul className="essentials">
+                {doc.essentials.map((e) => (
+                  <li key={e}>{e}</li>
+                ))}
+              </ul>
             )}
-            <div className="chapters">
-              {doc.sections.map((s, i) => (
-                <section className="chapter" id={s.id} key={s.id} aria-labelledby={`${s.id}-t`}>
-                  <p className="stamp chapter-n">{s.kicker ?? n(i)}</p>
-                  <h2 className="h2 chapter-title" id={`${s.id}-t`}>
-                    {s.title}
-                  </h2>
-                  <Blocks blocks={s.blocks} />
-                </section>
-              ))}
-            </div>
+            {doc.headFacts && (
+              <dl className="head-facts">
+                {doc.headFacts.map((f) => (
+                  <div key={f.k}>
+                    <dt className="fact-k">{f.k}</dt>
+                    <dd className="fact-v">{f.v}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
           </div>
-        </div>
-      ) : (
-        doc.sections.map((s, i) => (
-          <section
-            className={`section band-${s.band ?? (i % 2 ? "night" : "paper")} band-section${s.poster ? " poster" : ""}`}
-            id={s.id}
-            key={s.id}
-            aria-labelledby={`${s.id}-t`}
-          >
-            <div className="wrap band-in">
+        </section>
+      )}
+
+      {open.map((s, i) => (
+        <section
+          className={`section band-${s.band === "ember" ? "ember bulbs" : i % 2 ? "paper" : "night"} band-section${s.poster ? " poster" : ""}${s.image ? " has-img" : ""}${i % 2 ? " flip" : ""}`}
+          id={s.id}
+          key={s.id}
+          aria-labelledby={`${s.id}-t`}
+        >
+          <div className="wrap band-in">
+            {s.image && (
+              <figure className="band-img">
+                <Photo name={s.image.name} alt={s.image.alt} sizes="(max-width: 1024px) 92vw, 38vw" />
+              </figure>
+            )}
+            <div>
               <div className="band-head">
-                <p className="stamp chapter-n">{s.kicker ?? n(i)}</p>
+                {s.kicker && <p className="mark">{s.kicker}</p>}
                 <h2 className={s.poster ? "poster-title" : "h2"} id={`${s.id}-t`}>
                   {s.title}
                 </h2>
+                <Flourish />
               </div>
               <div className="band-body">
                 <Blocks blocks={s.blocks} />
               </div>
             </div>
-          </section>
-        ))
+          </div>
+        </section>
+      ))}
+
+      {folded.length > 0 && (
+        <section className={`section band-${open.length % 2 ? "paper" : "night"}`} aria-labelledby="details-t">
+          <div className="wrap">
+            <div className="folds">
+              <div className="folds-head">
+                <p className="mark">All of it</p>
+                <h2 className="h2" id="details-t">
+                  The details
+                </h2>
+                <Flourish />
+              </div>
+              {folded.map((s) => (
+                <details className="fold" id={s.id} key={s.id}>
+                  <summary>{s.title}</summary>
+                  <div className="fold-body">
+                    <Blocks blocks={s.blocks} />
+                  </div>
+                </details>
+              ))}
+            </div>
+          </div>
+          <script dangerouslySetInnerHTML={{ __html: openFold }} />
+        </section>
       )}
 
       <section className="section band-night after" aria-label="Where to go next">
@@ -108,8 +147,8 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
                 </ul>
               </>
             )}
-            <div className="sources">
-              <h2 className="stamp after-h">Where this comes from</h2>
+            <details className="sources">
+              <summary className="stamp">Where this comes from</summary>
               <p>
                 Read on December 7, 2026 from the pages below. This is a concept, so if anything differs,{" "}
                 <a href={OFFICIAL_SITE} rel="noopener" className="ext">
@@ -126,7 +165,7 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
                   </li>
                 ))}
               </ul>
-            </div>
+            </details>
           </div>
           <nav className="planned-side" aria-label={`More in ${group.label}`}>
             <h2 className="stamp">More in {group.label}</h2>

@@ -38,6 +38,13 @@ Note on graphics/: the 2027 posters and hero slide are designed promo graphics, 
 | `graphics/2026-site-map-side2.jpg` | 5400x3600 | Illustrated 2026 site map with key (past event) | /map | https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/697e96c8f7a8773722d1221a.jpg | Love Burn Placement team (page thanks "BW, KG, JM, SC, GG and the entire Placement Team"). |
 | `graphics/2026-island-of-broken-toys-title.jpg` | 1600x920 | 2026 theme title art: Island of Broken Toys | /, /videos | https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/68012ff951be4ae26111f33c.jpeg | Love Burn. No credit shown. |
 
+## How LB-2b uses these (2026-12-07)
+No new files were pulled for the restyle and no image was generated. Web sizes are cut by `scripts/images.mjs` into `public/img/`:
+- `graphics/2027-showtime-poster.png`: shown whole as a poster (`poster-showtime`), and its art below the lettering is the ground of the Home bill (`hero-art`, rows 42.5% to 85%). The lettering on the page is real text. Credited on the page as "Art: Love Burn, 2027 SHOWTIME! poster".
+- `photos/volunteer-*.jpg`: cropped to the photo inside each card (`volunteer-crew`, `volunteer-lnt`, `volunteer-night`), so their baked-in banners are not shown.
+- `photos/fireworks-over-bay-silhouettes.jpg`: a wide crop (`fireworks`) behind the guide band and the Guide pages.
+- The other photos run uncropped behind page titles and beside sections.
+
 ## Not downloaded, worth knowing about
 - Full logo pack: Google Drive folder linked from https://theloveburn.com/logos (https://drive.google.com/drive/folders/1hsz9Uc2NQb2iI4kpAkWxBs3NnJB9YyT2).
 - /graphics: about 70 more community graphics (stickers, past theme art).

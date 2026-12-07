@@ -5,7 +5,8 @@ import { SOURCES } from "@/lib/facts";
 // Before you go, what to pack, at the gate, inside, leaving.
 export const page: PageDoc = {
   path: "/guide",
-  lede: "You are camping by the bay for four days, and nothing is for sale but ice. Here is the shortest version we could make, in the order you will need it.",
+  lede: "Four days of camping by the bay. Nothing is for sale but ice.",
+  cta: { label: "Get tickets", href: "/tickets" },
   headFacts: [
     { k: "Gates open", v: "Thu, Feb 11, 10 AM ET" },
     { k: "Off site by", v: "Mon, Feb 15, 5 PM ET" },
@@ -17,6 +18,7 @@ export const page: PageDoc = {
     {
       id: "first",
       title: "Read this if nothing else",
+      image: { name: "fire-spinner", alt: "A fire spinner at night, the flames drawn into rings of light by a long exposure." },
       blocks: [
         {
           t: "callout",

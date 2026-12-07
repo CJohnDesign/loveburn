@@ -29,7 +29,8 @@
     "widths": [
       480,
       800,
-      1200
+      1200,
+      1600
     ],
     "color": "rgb(4,4,4)",
     "source": "/legacy/photos/fire-spinner-long-exposure.jpg"
@@ -40,7 +41,8 @@
     "widths": [
       480,
       800,
-      1200
+      1200,
+      1600
     ],
     "color": "rgb(4,4,4)",
     "source": "/legacy/photos/fire-performer-purple-light.jpg"
@@ -51,7 +53,8 @@
     "widths": [
       480,
       800,
-      1200
+      1200,
+      1600
     ],
     "color": "rgb(4,4,4)",
     "source": "/legacy/photos/dome-stage-fire-line.jpg"
@@ -62,7 +65,8 @@
     "widths": [
       480,
       800,
-      1200
+      1200,
+      1600
     ],
     "color": "rgb(4,4,4)",
     "source": "/legacy/photos/costumed-participant-neon.jpg"
@@ -73,7 +77,8 @@
     "widths": [
       480,
       800,
-      1200
+      1200,
+      1600
     ],
     "color": "rgb(4,4,4)",
     "source": "/legacy/photos/jellyfish-light-art.jpg"
@@ -121,6 +126,69 @@
     ],
     "color": "rgb(90,76,54)",
     "source": "/legacy/photos/bike-share-rack.jpg"
+  },
+  "hero-art": {
+    "width": 1122,
+    "height": 596,
+    "widths": [
+      640,
+      1122,
+      1600
+    ],
+    "color": "rgb(11,4,4)",
+    "source": "/legacy/graphics/2027-showtime-poster.png"
+  },
+  "poster-showtime": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      480,
+      800,
+      1122
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/graphics/2027-showtime-poster.png"
+  },
+  "fireworks": {
+    "width": 3848,
+    "height": 2982,
+    "widths": [
+      640,
+      1200,
+      1920
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/fireworks-over-bay-silhouettes.jpg"
+  },
+  "volunteer-crew": {
+    "width": 896,
+    "height": 572,
+    "widths": [
+      480,
+      800
+    ],
+    "color": "rgb(4,4,11)",
+    "source": "/legacy/photos/volunteer-heavy-equipment.jpg"
+  },
+  "volunteer-lnt": {
+    "width": 896,
+    "height": 624,
+    "widths": [
+      480,
+      800
+    ],
+    "color": "rgb(32,76,112)",
+    "source": "/legacy/photos/volunteer-lnt-crew.jpg"
+  },
+  "volunteer-night": {
+    "width": 1024,
+    "height": 634,
+    "widths": [
+      480,
+      800
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/volunteer-production-team.jpg"
   },
   "mark-ringleader": {
     "width": 801,

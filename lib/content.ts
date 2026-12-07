@@ -22,7 +22,16 @@ export type PhotoName =
   | "dragon-art-car"
   | "art-car-octopus"
   | "art-car-xuza"
-  | "bike-share-rack";
+  | "bike-share-rack"
+  // Added in LB-2b.
+  | "hero-art"
+  | "hero-wide"
+  | "fireworks"
+  | "poster-showtime"
+  | "volunteer-crew"
+  | "volunteer-lnt"
+  | "volunteer-night";
+export type Img = { name: PhotoName; alt: string };
 
 export type Field = {
   name: string;
@@ -67,8 +76,14 @@ export type Block =
 export type Section = {
   id: string;
   title: string;
-  // Small stamp above the title, e.g. "01" or "Principle 4".
+  // A short script line above the title, e.g. "Principle 4".
   kicker?: string;
+  // A photo beside the section. Only open sections show it.
+  image?: Img;
+  // Folded sections sit behind their title in the "details" list at the end.
+  // Default: the first section is open (the first two on "bands" pages, and
+  // every poster section); the rest are folded. Set this to override.
+  fold?: boolean;
   // Only used when the page grammar is "bands".
   band?: "paper" | "night" | "ember";
   // Poster sections set the title very large, one idea per screen.
@@ -82,10 +97,16 @@ export type PageDoc = {
   lede: Rich;
   // The state of this page's job today, shown in the page head.
   chip?: Chip;
-  // Up to four facts in the page head, as real text.
+  // The photo behind the page title. Falls back to one per nav group.
+  hero?: Img;
+  // The one action in the page head.
+  cta?: Cta;
+  // Up to four facts under the head, as real text.
   headFacts?: { k: string; v: string }[];
-  // "editorial": chapters on paper with a contents rail.
-  // "bands": each section is its own full-width band.
+  // Up to five large short lines under the head. The page in a glance.
+  essentials?: string[];
+  // "editorial": one open section, the rest folded.
+  // "bands": the first two sections open as bands, the rest folded.
   grammar: "editorial" | "bands";
   sections: Section[];
   // Every page names where its facts were read.

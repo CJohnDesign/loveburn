@@ -50,7 +50,7 @@ export function Menu({ groups, cta }: { groups: Group[]; cta: { label: string; h
       >
         <div className="menu-in">
           <div className="menu-top">
-            <span className="stamp">Love Burn 2027 / menu</span>
+            <span className="stamp">Love Burn 2027</span>
             <button type="button" className="menu-close" onClick={() => ref.current?.close()}>
               Close
               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
@@ -59,11 +59,9 @@ export function Menu({ groups, cta }: { groups: Group[]; cta: { label: string; h
             </button>
           </div>
           <nav className="menu-groups" aria-label="All pages">
-            {groups.map((g, i) => (
+            {groups.map((g) => (
               <section key={g.key} className="menu-group">
-                <h2>
-                  <span className="mark-n">{String(i + 1).padStart(2, "0")}</span> {g.label}
-                </h2>
+                <h2>{g.label}</h2>
                 <ul>
                   {g.links.map((l) => (
                     <li key={l.path}>

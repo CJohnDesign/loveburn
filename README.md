@@ -19,6 +19,8 @@ pnpm images     # rebuild public/img from the originals in public/legacy
 
 Built: shell, nav, footer, Home, and all 39 inner pages (LB-2). Page words live in `content/pages/`, one typed file per page; block types are in `lib/content.ts`. The contact, news and Get started forms save to the concept's own database (LB-3); report and feedback send nothing. Lighthouse on the live home page, 2026-12-07: mobile performance 99, accessibility 100, best practices 100; desktop 100, 100, 100. SEO is low on purpose (noindex). Screenshots: docs/screenshots/lb1/ and docs/screenshots/lb2/.
 
+LB-2b (2026-12-07) restyled the public site to Love Burn's own brand: black night, gold Rye lettering, their 2027 poster and photos full bleed, fewer words, long detail folded. The rule is docs/DESIGN.md. Screenshots: docs/screenshots/lb2b/ (`node scripts/shots-lb2b.mjs`).
+
 ## The app behind the site (LB-3)
 
 The smallest YEA, built from `~/dev/yea` at the commit in `yea.lock.json`: forms, a CRM, an admin, roles, a log.

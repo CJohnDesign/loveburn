@@ -177,9 +177,6 @@ function BlockView({ b }: { b: Block }) {
           {b.items.map((r, i) => (
             <li key={r.href + i}>
               <A href={r.href} className="job">
-                <span className="job-n" aria-hidden="true">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
                 <span className="job-label">{r.label}</span>
                 <span className="job-line">
                   {r.chip && <ChipTag chip={r.chip} />}

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ThemeSwitch } from "@/components/theme-switch";
 import { groups, pagesIn, CONCEPT_LINE, OFFICIAL_SITE } from "@/lib/site";
 import { event } from "@/lib/facts";
 
@@ -13,12 +12,13 @@ export function Footer() {
             className="footer-wordmark"
             src="/img/wordmark-flame-960.webp"
             srcSet="/img/wordmark-flame-480.webp 480w, /img/wordmark-flame-960.webp 960w"
-            sizes="(max-width: 700px) 60vw, 320px"
+            sizes="(max-width: 700px) 78vw, 480px"
             width={960}
             height={224}
             alt="Love Burn"
             loading="lazy"
           />
+          <p className="script">Welcome home.</p>
           <p className="footer-consent">
             <strong>Ask first, always.</strong> A hug, a photo, a costume, a climb on the art.{" "}
             <Link href="/consent">Consent and conduct</Link>
@@ -56,7 +56,6 @@ export function Footer() {
             Love Burn is a registered trademark of The Love Burn, Inc. The logo and photos belong to Love Burn and the
             photographers, and are shown here for this concept only. Photographer credits are pending.
           </p>
-          <ThemeSwitch />
         </div>
       </div>
     </footer>

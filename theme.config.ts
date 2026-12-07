@@ -1,18 +1,20 @@
-// Love Burn tokens, named by role. Colors are sampled from their own 2027
-// mark (public/legacy/logo): navy #0A1637, amber #FB9F1A, coral #F93F59,
-// and the cream their current site already uses (#FBF2E0).
+// Love Burn tokens, named by role. Every color is sampled from their own
+// 2027 SHOWTIME! poster, their flame wordmark, their 2027 mark, or is already
+// on theloveburn.com (docs/research/current-site.md, "Colors").
 // Each text pair has its WCAG contrast ratio beside it. AA needs 4.5 for
 // body text and 3 for large text and controls.
 
 export const palette = {
-  night: "#070F26", // deepest ground. Navy, never pure black
-  night2: "#0F1A3D", // raised surface on night
-  sand: "#FBF2E0", // paper
-  sand2: "#F3E4C6", // paper, one step down
-  navy: "#0A1637", // ink on paper. The navy of the mark
-  amber: "#FB9F1A", // the one accent. Fire, marquee bulbs, the top hat band
-  coral: "#F93F59", // only inside the flame line gradient and the logo
-  rust: "#9A3A08", // the accent as text on paper, where amber fails
+  night: "#070504", // the ground. Their site is black; the poster's night is a warm near-black
+  coal: "#17100B", // raised surface on night: the poster's brown haze
+  cream: "#FBF2E0", // ink. The cream already on their site
+  gold: "#EFA625", // the face of the SHOWTIME! lettering
+  goldHi: "#FFD772", // the lit top edge of the lettering
+  goldLo: "#B95A07", // its shaded foot
+  red: "#A6201C", // the show-bill red band (their site red #E93D3D, deepened so cream text passes)
+  redHot: "#E93D3D", // their site red, for flame and large marks only
+  yellow: "#FFE300", // the tip of the flame wordmark
+  purple: "#260251", // the poster's stage light. Glow only, never a text color
 } as const;
 
 type Band = {
@@ -25,61 +27,52 @@ type Band = {
   ring: string; // focus ring
 };
 
-// Bands. Each one restates its own ink and accent.
-export const bands: Record<"night" | "paper" | "paperDark" | "ember", Band> = {
+// Bands. Each one restates its own ink and accent. The public site is night
+// on every band, as their site and posters are. "paper" is the raised reading
+// ground: still dark. There is no cream page.
+export const bands: Record<"night" | "paper" | "ember", Band> = {
   night: {
     bg: palette.night,
-    surface: palette.night2,
-    ink: palette.sand, // 17.08 on night, 15.28 on night2
-    muted: "rgba(251,242,224,0.74)", // 9.53 on night, 8.81 on night2
-    accent: palette.amber, // 9.12 on night, 8.16 on night2
-    line: "rgba(251,242,224,0.16)",
-    ring: palette.amber, // 9.12 against night
+    surface: palette.coal,
+    ink: palette.cream, // 18.3 on night, 16.6 on coal
+    muted: "rgba(251,242,224,0.78)", // 11.4 on night
+    accent: palette.gold, // 9.9 on night, 9.0 on coal
+    line: "rgba(239,166,37,0.28)",
+    ring: palette.gold,
   },
-  // Paper in the light theme (the public default).
   paper: {
-    bg: palette.sand,
-    surface: palette.sand2,
-    ink: palette.navy, // 15.96 on sand, 14.14 on sand2
-    muted: "rgba(10,22,55,0.72)", // 6.80 on sand, 6.40 on sand2
-    accent: palette.rust, // 6.33 on sand, 5.61 on sand2. Amber is 1.87 here, so it is never text on paper
-    line: "rgba(10,22,55,0.16)",
-    ring: palette.navy, // 15.96 against sand
+    bg: palette.coal,
+    surface: "#231810",
+    ink: palette.cream, // 16.6
+    muted: "rgba(251,242,224,0.78)", // 10.4
+    accent: palette.gold, // 9.0
+    line: "rgba(239,166,37,0.28)",
+    ring: palette.gold,
   },
-  // Paper in the dark theme: the reading bands turn to raised navy.
-  paperDark: {
-    bg: palette.night2,
-    surface: "#16224A",
-    ink: palette.sand, // 15.28
-    muted: "rgba(251,242,224,0.74)", // 8.81
-    accent: palette.amber, // 8.16
-    line: "rgba(251,242,224,0.16)",
-    ring: palette.amber,
-  },
-  // Ember: a short accent band. Navy ink on amber.
+  // Ember: the red band of a show bill. Cream ink, gold-light accent.
   ember: {
-    bg: palette.amber,
-    surface: "#FFB23F",
-    ink: palette.navy, // 8.52 on amber
-    muted: "rgba(10,22,55,0.8)", // 6.06 on amber
-    accent: palette.navy,
-    line: "rgba(10,22,55,0.24)",
-    ring: palette.navy,
+    bg: palette.red,
+    surface: "#8A1815",
+    ink: palette.cream, // 6.9 on red
+    muted: "rgba(251,242,224,0.9)", // 5.9
+    accent: palette.goldHi, // 5.6 on red
+    line: "rgba(255,215,114,0.45)",
+    ring: palette.cream,
   },
 };
 
 const vars = (b: Band) =>
   `--bg:${b.bg};--surface:${b.surface};--ink:${b.ink};--muted:${b.muted};--accent:${b.accent};--line:${b.line};--ring:${b.ring};`;
 
-// Injected once in the root layout. data-theme on <html> switches paper only.
+// Injected once in the root layout. The old names (--sand, --amber, --navy,
+// --coral) stay as aliases so the admin and form styles pick up the new tokens.
 export const themeCss = `
-:root{--night:${palette.night};--night-2:${palette.night2};--sand:${palette.sand};--navy:${palette.navy};--amber:${palette.amber};--coral:${palette.coral};
---flame:linear-gradient(90deg,${palette.amber},${palette.coral});
---radius-control:6px;--radius-card:10px;${vars(bands.paper)}}
+:root{--night:${palette.night};--coal:${palette.coal};--cream:${palette.cream};--gold:${palette.gold};--gold-hi:${palette.goldHi};--gold-lo:${palette.goldLo};--red:${palette.red};--red-hot:${palette.redHot};--yellow:${palette.yellow};--purple:${palette.purple};
+--night-2:${palette.coal};--sand:${palette.cream};--navy:${palette.night};--amber:${palette.gold};--coral:#FF7A6B;
+--flame:linear-gradient(90deg,${palette.redHot},${palette.gold} 55%,${palette.yellow});
+--foil:linear-gradient(180deg,${palette.goldHi} 0%,${palette.gold} 46%,${palette.goldLo} 100%);
+--radius-control:4px;--radius-card:6px;${vars(bands.night)}}
 .band-night{${vars(bands.night)}}
 .band-paper{${vars(bands.paper)}}
 .band-ember{${vars(bands.ember)}}
-[data-theme="dark"]{${vars(bands.paperDark)}}
-[data-theme="dark"] .band-paper{${vars(bands.paperDark)}}
-@media (prefers-color-scheme:dark){[data-theme="system"]{${vars(bands.paperDark)}}[data-theme="system"] .band-paper{${vars(bands.paperDark)}}}
 `;

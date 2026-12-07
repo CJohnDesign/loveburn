@@ -5,7 +5,8 @@ import { SOURCES } from "@/lib/facts";
 // waits on a decision (docs/OPEN-QUESTIONS.md, question 2).
 export const page: PageDoc = {
   path: "/camps",
-  lede: "Groups of friends who build a place and then open it to everyone: a bar, a stage, a kitchen, a class, a couch. Walk in. Play their games.",
+  lede: "Friends build a place, then open it to everyone. Walk in.",
+  hero: { name: "costume-neon", alt: "A person in a gold jacket and a flower crown walking into a camp lit in neon." },
   grammar: "bands",
   sections: [
     {
@@ -39,6 +40,7 @@ export const page: PageDoc = {
       id: "visit",
       title: "Being a good guest",
       band: "paper",
+      image: { name: "fire-performer", alt: "A fire performer swinging a burning staff under purple and orange light." },
       blocks: [
         {
           t: "list",

@@ -1,149 +1,176 @@
 import Link from "next/link";
 import ReactDOM from "react-dom";
 import { Photo, photoSrcSet } from "@/components/photo";
-import { Mark, Arrow } from "@/components/mark";
+import { Arrow, Flourish, Star } from "@/components/mark";
 import { PRIMARY } from "@/lib/site";
-import { event, ticket, keyDates, numbers, volunteerLadder, shortVersion } from "@/lib/facts";
+import { event, ticket } from "@/lib/facts";
 
-// Home. Page grammar: a poster that follows a day on the bay.
-// Night (the show) > sand (start here) > night (what it is) > ember (theme)
-// > night (proof) > sand (dates, hours, rules) > night (the ask).
-// Rebuilt hourly so "next" and "passed" on the dates stay true.
-export const revalidate = 3600;
+// Home. Six bands, each one image or one big line, one short sentence, one action:
+// the bill (their 2027 poster, lettering as real text) > what it is > tickets >
+// take part > the guide > footer. Dates, the rules and the numbers live on
+// their own pages.
 
-const HERO_SIZES_TALL = "(max-aspect-ratio: 4/5) 80vh, 100vw";
+const ART_SIZES = "(max-aspect-ratio: 1/1) 180vw, 100vw";
 
-const jobs = [
+const tiles = [
   {
-    href: "/tickets",
-    label: "Get a ticket",
-    state: "Open",
-    line: `On sale now. ${ticket.price} ${ticket.priceNote}. No tickets at the gate.`,
+    href: "/camps",
+    label: "Camps",
+    name: "costume-neon",
+    alt: "A person in a gold jacket and a flower crown walking into a camp lit in neon.",
   },
-  { href: "/new-here", label: "I'm new here", state: null, line: "What it is, what it costs, what to bring." },
-  { href: "/art-grants", label: "Bring art", state: "Closed", line: "2027 proposals are closed. 429+ came in." },
   {
-    href: "/camps/organize",
-    label: "Run a theme camp",
-    state: "Closed",
-    line: "2027 registration closed September 30. Updates only.",
+    href: "/art",
+    label: "Art",
+    name: "jellyfish",
+    alt: "A tall jellyfish sculpture made of hanging strands of colored light, with people standing under it.",
   },
-  { href: "/volunteer", label: "Volunteer", state: "Open", line: "Everyone is asked for 4 hours. You need a ticket first." },
-];
-
-const strip = [
-  { name: "fire-spinner", alt: "A fire spinner at night, the flames drawn into rings of light by a long exposure." },
-  { name: "jellyfish", alt: "A tall jellyfish sculpture made of hanging strands of colored light, with people standing under it." },
-  { name: "dome-fire-line", alt: "A DJ under a geodesic dome with a line of flames burning along the front of the booth." },
-  { name: "costume-neon", alt: "A person in a gold jacket and a flower crown walking into a camp lit in neon." },
-  { name: "fire-performer", alt: "A fire performer swinging a burning staff under purple and orange light." },
+  {
+    href: "/volunteer",
+    label: "Volunteer",
+    name: "volunteer-night",
+    alt: "Five volunteers on a utility cart at night. One makes a heart with her hands.",
+  },
 ] as const;
 
 export default function Home() {
-  // Preload the hero for the layout the device will actually use.
-  ReactDOM.preload("/img/hero-tall-960.avif", {
+  ReactDOM.preload("/img/hero-art-1122.avif", {
     as: "image",
     type: "image/avif",
-    imageSrcSet: photoSrcSet("hero-tall"),
-    imageSizes: HERO_SIZES_TALL,
-    media: "(max-aspect-ratio: 1/1)",
+    imageSrcSet: photoSrcSet("hero-art"),
+    imageSizes: ART_SIZES,
     fetchPriority: "high",
   });
-  ReactDOM.preload("/img/hero-wide-1440.avif", {
-    as: "image",
-    type: "image/avif",
-    imageSrcSet: photoSrcSet("hero-wide"),
-    imageSizes: "100vw",
-    media: "(min-aspect-ratio: 1/1)",
-    fetchPriority: "high",
-  });
-
-  const today = new Date().toISOString().slice(0, 10);
-  const nextIndex = keyDates.findIndex((d) => d.iso >= today);
 
   return (
     <>
-      {/* 1. The show */}
+      {/* 1. The bill */}
       <section className="hero band-night" aria-labelledby="hero-title">
-        <div className="hero-media">
+        <div className="hero-art">
           <picture>
-            <source media="(min-aspect-ratio: 1/1)" type="image/avif" srcSet={photoSrcSet("hero-wide")} sizes="100vw" />
-            <source media="(min-aspect-ratio: 1/1)" type="image/webp" srcSet={photoSrcSet("hero-wide", "webp")} sizes="100vw" />
-            <source type="image/avif" srcSet={photoSrcSet("hero-tall")} sizes={HERO_SIZES_TALL} />
-            <source type="image/webp" srcSet={photoSrcSet("hero-tall", "webp")} sizes={HERO_SIZES_TALL} />
+            <source type="image/avif" srcSet={photoSrcSet("hero-art")} sizes={ART_SIZES} />
+            <source type="image/webp" srcSet={photoSrcSet("hero-art", "webp")} sizes={ART_SIZES} />
             <img
-              src="/img/hero-tall-960.webp"
-              alt="Fireworks over the bay at night. Two people in hats, one hat ringed with lights, watch from the shore."
-              width={3848}
-              height={4810}
+              src="/img/hero-art-1122.webp"
+              alt="The art from Love Burn's 2027 poster: a crowd around a glowing heart sculpture with wings, a fire spinner, and aerialists above."
+              width={1122}
+              height={596}
               fetchPriority="high"
               decoding="sync"
             />
           </picture>
         </div>
-        <div className="hero-scrim" aria-hidden="true" />
-        <div className="hero-in wrap">
-          <p className="hero-kicker">
-            <span>Love Burn {event.year}</span>
-            <span className="mark-line" aria-hidden="true" />
-            <span>{event.theme}</span>
+        <div className="hero-top">
+          <img
+            className="hero-mark"
+            src="/img/mark-profile-256.webp"
+            srcSet="/img/mark-profile-256.webp 256w, /img/mark-profile-512.webp 512w"
+            sizes="(max-width: 768px) 64px, 104px"
+            width={900}
+            height={1080}
+            alt=""
+          />
+          <p className="hero-over">
+            Love Burn {event.year}
           </p>
           <h1 id="hero-title" className="hero-title">
-            <span>You are part</span> <span>of the show.</span>
+            Showtime!
           </h1>
-          <p className="hero-lede">
-            A weekend city of interactive art, built on the beach by the people who come. Not a festival. Nobody
-            attends. Everybody participates.
+          <p className="hero-line">
+            <span>You are not the audience.</span> <span>You are part of the show.</span>
           </p>
-          <dl className="hero-facts">
-            <div>
-              <dt>When</dt>
-              <dd>
-                <time dateTime={event.startISO}>Thu to Sun, {event.datesShort}</time>
-              </dd>
-            </div>
-            <div>
-              <dt>Where</dt>
-              <dd>{event.venue}, Miami</dd>
-            </div>
-            <div>
-              <dt>Tickets</dt>
-              <dd>
-                {ticket.price} <small>{ticket.priceNote}</small>
-              </dd>
-            </div>
-          </dl>
+        </div>
+        <div className="hero-foot">
+          <p className="hero-date">
+            <time dateTime={event.startISO}>February 11-14, 2027</time>
+          </p>
+          <p className="hero-place">
+            Virginia Key <Star /> Miami
+          </p>
           <div className="hero-actions">
-            <Link href={PRIMARY.href} className="btn btn-primary btn-lg in-hero">
+            <Link href={PRIMARY.href} className="btn btn-primary btn-lg">
               {PRIMARY.label}
               <Arrow />
             </Link>
-            <Link href="/new-here" className="btn btn-ghost btn-lg">
-              New here?
+            <Link href="/theme" className="btn btn-ghost btn-lg">
+              The theme
             </Link>
           </div>
-          <p className="hero-credit">Photo: theloveburn.com. Credit pending.</p>
+          <p className="hero-credit">Art: Love Burn, 2027 SHOWTIME! poster</p>
         </div>
       </section>
 
-      {/* 2. Start here */}
-      <section className="section band-paper" aria-labelledby="jobs-title">
-        <div className="wrap">
-          <Mark n="01">Start here</Mark>
-          <h2 id="jobs-title" className="h2">
-            What brings you to the bay?
+      {/* 2. What it is */}
+      <section className="what split-img band-night" aria-labelledby="what-title">
+        <figure>
+          <Photo
+            name="fire-spinner"
+            alt="A fire spinner at night, the flames drawn into rings of light by a long exposure."
+            sizes="(max-width: 960px) 100vw, 50vw"
+          />
+        </figure>
+        <div className="split-copy center">
+          <p className="script">This is not a festival.</p>
+          <h2 id="what-title" className="big">
+            <span>No vendors.</span> <span>No animals.</span> <span className="foil">No whiners.</span>
           </h2>
-          <ul className="jobs">
-            {jobs.map((j, i) => (
-              <li key={j.href}>
-                <Link href={j.href} className="job">
-                  <span className="job-n">{String(i + 1).padStart(2, "0")}</span>
-                  <span className="job-label">{j.label}</span>
-                  <span className="job-line">
-                    {j.state && <span className={`chip chip-${j.state.toLowerCase()}`}>{j.state}</span>}
-                    {j.line}
+          <Flourish />
+          <p className="lede">A mini city of art on the beach, built by the people who come.</p>
+          <div className="hero-actions">
+            <Link href="/new-here" className="btn btn-ghost btn-lg">
+              New here? Start here
+              <Arrow />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Tickets */}
+      <section className="section tix band-ember bulbs" aria-labelledby="tix-title">
+        <div className="wrap tix-grid">
+          <Link href="/theme" className="tix-poster" aria-label="The 2027 theme: SHOWTIME!">
+            <Photo
+              name="poster-showtime"
+              alt="Love Burn's 2027 poster. SHOWTIME! You are not the audience. You are part of the show. February 11-14, 2027, Miami, Florida."
+              sizes="(max-width: 960px) 64vw, 384px"
+            />
+          </Link>
+          <div>
+            <p className="script">Step into the show.</p>
+            <h2 id="tix-title" className="big">
+              Tickets on sale now
+            </h2>
+            <p className="lede">
+              <span className="tix-price">{ticket.price}</span> {ticket.priceNote}. No tickets at the gate.
+            </p>
+            <div className="hero-actions">
+              <Link href={PRIMARY.href} className="btn btn-primary btn-lg">
+                {PRIMARY.label}
+                <Arrow />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Take part */}
+      <section className="section band-night" aria-labelledby="part-title">
+        <div className="wrap">
+          <div className="center">
+            <p className="script">Nobody attends.</p>
+            <h2 id="part-title" className="big foil">
+              Everybody participates
+            </h2>
+          </div>
+          <ul className="tiles">
+            {tiles.map((t) => (
+              <li key={t.href}>
+                <Link href={t.href} className="tile">
+                  <Photo name={t.name} alt={t.alt} sizes="(max-width: 768px) 92vw, 30vw" />
+                  <span className="tile-in">
+                    <span className="tile-label">{t.label}</span>
+                    <Arrow />
                   </span>
-                  <Arrow />
                 </Link>
               </li>
             ))}
@@ -151,209 +178,22 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 3. What it is */}
-      <section className="section what band-night" aria-labelledby="what-title">
-        <div className="wrap what-grid">
-          <div className="what-copy">
-            <Mark n="02">What it is</Mark>
-            <h2 id="what-title" className="h2 h2-xl">
-              This is not a festival.
-            </h2>
-            <p className="lede">
-              {event.what}
-            </p>
-            <p>
-              Nothing is for sale. The art, the camps and the workshops are gifts from the people next to you. You
-              bring what you need to camp for the whole stay, you give at least 4 hours of your time, and you leave
-              the beach the way you found it.
-            </p>
-            <blockquote className="mission">
-              <p>{event.mission}</p>
-              <footer>The mission, in their words</footer>
-            </blockquote>
-            <Link href="/new-here" className="link-arrow">
-              First time? Read this first <Arrow />
-            </Link>
-          </div>
-          <div className="what-photos">
-            <figure className="what-photo what-photo-a">
-              <Photo
-                name="costume-neon"
-                alt="A person in a gold jacket and a flower crown walking into a camp lit in neon."
-                sizes="(max-width: 800px) 62vw, 30vw"
-              />
-            </figure>
-            <figure className="what-photo what-photo-b">
-              <Photo
-                name="dome-fire-line"
-                alt="A DJ under a geodesic dome with a line of flames burning along the front of the booth."
-                sizes="(max-width: 800px) 52vw, 24vw"
-              />
-            </figure>
-          </div>
-        </div>
-        <p className="nos wrap">
-          <span>No vendors.</span> <span>No animals.</span> <span>No whiners.</span>
-        </p>
-      </section>
-
-      {/* 4. The theme */}
-      <section className="section theme band-ember" aria-labelledby="theme-title">
-        <div className="wrap theme-grid">
-          <div>
-            <Mark n="03">The {event.year} theme</Mark>
-            <h2 id="theme-title" className="theme-title">
-              Showtime!
-            </h2>
-            <blockquote className="theme-quote">
-              <p>{event.themeLine}</p>
-              <footer>{event.themeBy}</footer>
-            </blockquote>
-            <Link href="/theme" className="link-arrow">
-              Read the theme <Arrow />
-            </Link>
-          </div>
-          <img
-            className="theme-mark"
-            src="/img/mark-profile-512.webp"
-            srcSet="/img/mark-profile-256.webp 256w, /img/mark-profile-512.webp 512w, /img/mark-profile-900.webp 900w"
-            sizes="(max-width: 800px) 56vw, 30vw"
-            width={900}
-            height={1080}
-            alt="The Love Burn 2027 mark: a heart wearing a top hat, with a ringleader in profile inside it."
-            loading="lazy"
-          />
-        </div>
-      </section>
-
-      {/* 5. Proof */}
-      <section className="section proof band-night" aria-labelledby="proof-title">
-        <div className="wrap">
-          <Mark n="04">Made by the people who come</Mark>
-          <h2 id="proof-title" className="h2">
-            Your ticket builds this.
+      {/* 5. The guide */}
+      <section className="full band-night" aria-labelledby="guide-title">
+        <Photo
+          name="fireworks"
+          alt="Fireworks over the bay at night. Two people in hats, one hat ringed with lights, watch from the shore."
+          sizes="100vw"
+        />
+        <div className="wrap full-in center">
+          <p className="script">Before you pack</p>
+          <h2 id="guide-title" className="big foil">
+            The survival guide
           </h2>
-        </div>
-        <div className="strip" role="region" aria-label="Photos from Love Burn. Scroll sideways for more." tabIndex={0}>
-          {strip.map((p) => (
-            <figure key={p.name} className="strip-item">
-              <Photo name={p.name} alt={p.alt} sizes="(max-width: 800px) 70vw, 24vw" />
-            </figure>
-          ))}
-        </div>
-        <div className="wrap">
-          <p className="strip-note">Photos from theloveburn.com. Photographer credits pending.</p>
-          <dl className="numbers">
-            {numbers.map((n) => (
-              <div key={n.value} className="number">
-                <dt>{n.value}</dt>
-                <dd>
-                  {n.label}{" "}
-                  <a href={n.source} rel="noopener" className="src">
-                    Source
-                  </a>
-                </dd>
-              </div>
-            ))}
-          </dl>
-          <Link href="/finances" className="link-arrow">
-            See where the money goes <Arrow />
-          </Link>
-        </div>
-      </section>
-
-      {/* 6. Dates, hours, rules */}
-      <section className="section band-paper" aria-labelledby="dates-title">
-        <div className="wrap split">
-          <div className="split-head">
-            <Mark n="05">Key dates</Mark>
-            <h2 id="dates-title" className="h2">
-              Put these on the fridge.
-            </h2>
-            <p className="muted">
-              All dates are 2027, Eastern time. Burn nights and the full schedule are not published yet. They will be
-              listed here when they are.
-            </p>
-            <Link href="/schedule" className="link-arrow">
-              Dates and schedule <Arrow />
-            </Link>
-          </div>
-          <ol className="dates">
-            {keyDates.map((d, i) => {
-              const past = d.iso < today && i !== nextIndex;
-              return (
-                <li key={d.when} className={past ? "date is-past" : i === nextIndex ? "date is-next" : "date"}>
-                  <time dateTime={d.iso}>{d.when}</time>
-                  <p>
-                    {i === nextIndex && <span className="chip chip-open">Next</span>}
-                    {past && <span className="chip chip-closed">Passed</span>}
-                    {d.what}
-                  </p>
-                </li>
-              );
-            })}
-          </ol>
-        </div>
-      </section>
-
-      <section className="section hours band-paper" aria-labelledby="hours-title">
-        <div className="wrap split">
-          <div className="split-head">
-            <Mark n="06">Take part</Mark>
-            <h2 id="hours-title" className="h2">
-              Everyone gives four hours.
-            </h2>
-            <p className="muted">
-              Love Burn runs on volunteers before, during and after. Give more and next year gets cheaper.
-            </p>
-            <Link href="/volunteer" className="link-arrow">
-              Pick a shift <Arrow />
-            </Link>
-          </div>
-          <ol className="ladder">
-            {volunteerLadder.map((s, i) => (
-              <li key={s.hours} className={`rung rung-${i + 1}`}>
-                <span className="rung-hours">{s.hours}</span>
-                <span className="rung-shifts">{s.shifts}</span>
-                <span className="rung-reward">{s.reward}</span>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <section className="section rules band-paper" aria-labelledby="rules-title">
-        <div className="wrap">
-          <Mark n="07">The short version</Mark>
-          <h2 id="rules-title" className="h2">
-            Eight things to know before you pack.
-          </h2>
-          <ol className="rule-list">
-            {shortVersion.map((r) => (
-              <li key={r.rule}>
-                <strong>{r.rule}</strong>
-                <span>{r.more}</span>
-              </li>
-            ))}
-          </ol>
-          <Link href="/guide" className="link-arrow">
-            The full survival guide <Arrow />
-          </Link>
-        </div>
-      </section>
-
-      {/* 7. The ask */}
-      <section className="closing band-night" aria-labelledby="closing-title">
-        <div className="wrap">
-          <p className="stamp">
-            {event.datesLong} / {event.venue}
-          </p>
-          <h2 id="closing-title" className="closing-title">
-            Welcome home.
-          </h2>
+          <p className="lede">You are camping for the entire stay. Bring everything you need.</p>
           <div className="hero-actions">
-            <Link href={PRIMARY.href} className="btn btn-primary btn-lg">
-              {PRIMARY.label}
+            <Link href="/guide" className="btn btn-ghost btn-lg">
+              Read the guide
               <Arrow />
             </Link>
           </div>

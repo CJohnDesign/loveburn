@@ -5,13 +5,14 @@ import { SOURCES, ticket } from "@/lib/facts";
 // Prices are never in a paragraph and never shown without their fees.
 export const page: PageDoc = {
   path: "/tickets",
-  lede: `The ${ticket.round} is on sale now. No tickets at the gate, and no refunds. Don't even ask.`,
+  lede: "No tickets at the gate. No refunds. Don't even ask.",
+  hero: { name: "fire-performer", alt: "A fire performer swinging a burning staff under purple and orange light." },
+  cta: { label: "Buy on the official site", href: ticket.storeUrl },
   chip: { label: "On sale", kind: "open" },
   headFacts: [
-    { k: "Adult ticket", v: `${ticket.price} ${ticket.priceNote}` },
-    { k: "Car parking", v: "$165.64 with fees" },
+    { k: "Adult ticket, with fees", v: ticket.price },
+    { k: "Car parking, with fees", v: "$165.64" },
     { k: "Dates", v: "Feb 11-14, 2027" },
-    { k: "Price read", v: ticket.readOn },
   ],
   grammar: "bands",
   sections: [
@@ -49,11 +50,7 @@ export const page: PageDoc = {
         {
           t: "cta",
           items: [{ label: "Buy on the official ticket site", href: ticket.storeUrl, kind: "primary" }],
-          note: "This opens tickets.theloveburn.com, the only official Love Burn ticket site. It runs on TicketSpice. Nothing is sold on this concept site.",
-        },
-        {
-          t: "unknown",
-          text: "Love Burn has not said whether the OMG round has an end date or a cap. Their line is: “OMG tickets will be priced based on number of tickets remaining.”",
+          note: `Opens tickets.theloveburn.com, the only official ticket site. Prices before sales tax, read ${ticket.readOn}.`,
         },
       ],
     },
@@ -61,33 +58,34 @@ export const page: PageDoc = {
       id: "path",
       title: "The path to the gate",
       band: "night",
+      image: { name: "poster-showtime", alt: "Love Burn's 2027 poster. SHOWTIME! You are not the audience. You are part of the show. February 11-14, 2027, Miami, Florida." },
       blocks: [
         {
           t: "steps",
           items: [
             {
               title: "Get your ticket",
-              text: "Have the name and email of each ticket holder ready, plus an emergency contact for each: name, relationship and phone number. Someone off site is best.",
+              text: "Have each ticket holder's name and email, plus an emergency contact for each.",
             },
             {
               title: "Sort your ride",
-              text: "Cars need a parking pass. Anything you sleep in, or anything bigger than a car, needs an RV pass by request. See [Parking, RVs and vans](/vehicles).",
+              text: "Cars need a parking pass. Anything you sleep in needs an RV pass. See [Parking, RVs and vans](/vehicles).",
             },
             {
               title: "Register your kids",
-              text: "Nobody under 18 comes in on an adult ticket. Request a child ticket after you have yours. See [Kids](/kids).",
+              text: "Nobody under 18 comes in on an adult ticket. See [Kids](/kids).",
             },
             {
               title: "Sign the waiver",
-              text: "The link comes by email from the Love Burn Ticket Team after you buy. No waiver, no entry, no refund. Read it on the [Waiver](/waiver) page.",
+              text: "The link comes by email after you buy. No waiver, no entry. See [Waiver](/waiver).",
             },
             {
               title: "Pick a volunteer shift",
-              text: "Everyone is asked for 4 hours. Shifts open to ticket holders. See [Volunteer](/volunteer).",
+              text: "Everyone is asked for 4 hours. See [Volunteer](/volunteer).",
             },
             {
               title: "Bring ID that matches",
-              text: "The name on your ticket and waiver must match your legal photo ID. Fix the name on the ticket site before you travel.",
+              text: "The name on your ticket and waiver must match your legal photo ID.",
             },
           ],
         },
@@ -98,6 +96,10 @@ export const page: PageDoc = {
       title: "The slightly dull but necessary rules",
       band: "paper",
       blocks: [
+        {
+          t: "unknown",
+          text: "Love Burn has not said whether the OMG round has an end date or a cap. Their line is: “OMG tickets will be priced based on number of tickets remaining.”",
+        },
         {
           t: "theirs",
           text: "So don your fabulous gear, adjust your reading spectacle, and get ready for some slightly dull but seemingly necessary rules and regulations.",

@@ -6,11 +6,14 @@ import { SOURCES, event, ticket } from "@/lib/facts";
 // happens on day one, where do I camp.
 export const page: PageDoc = {
   path: "/new-here",
-  lede: "A long weekend of camping, art and fire on a beach in Miami, built by the people who come. Here is the short version.",
+  lede: "Camping, art and fire on a beach in Miami, built by the people who come.",
+  hero: { name: "fire-spinner", alt: "A fire spinner at night, the flames drawn into rings of light by a long exposure." },
+  cta: { label: "Get tickets", href: "/tickets" },
+  essentials: ["Not a festival.", "Nothing is for sale.", "Bring everything you need.", "Give 4 hours.", "Leave no trace."],
   headFacts: [
     { k: "When", v: event.datesShort },
-    { k: "Where", v: `${event.venue}, Miami` },
-    { k: "Ticket", v: `${ticket.price} ${ticket.priceNote}` },
+    { k: "Where", v: "Virginia Key, Miami" },
+    { k: "Ticket, with fees", v: ticket.price },
     { k: "Since", v: String(event.since) },
   ],
   grammar: "bands",
@@ -19,6 +22,7 @@ export const page: PageDoc = {
       id: "what",
       title: "What it is",
       band: "paper",
+      image: { name: "jellyfish", alt: "A tall jellyfish sculpture made of hanging strands of colored light, with people standing under it." },
       blocks: [
         { t: "theirs", text: event.what, by: "Love Burn, home page", href: SOURCES.home },
         {
@@ -35,6 +39,7 @@ export const page: PageDoc = {
       id: "not",
       title: "What it is not",
       band: "night",
+      image: { name: "dome-fire-line", alt: "A DJ under a geodesic dome with a line of flames burning along the front of the booth." },
       blocks: [
         {
           t: "theirs",

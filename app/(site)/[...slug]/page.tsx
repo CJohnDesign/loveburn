@@ -45,7 +45,7 @@ export default async function Page({ params }: Props) {
     <>
       <section className="page-head band-night">
         <div className="wrap">
-          <Mark n={String(groups.indexOf(group) + 1).padStart(2, "0")}>{group.label}</Mark>
+          <Mark>{group.label}</Mark>
           <h1 className="h1">{page.title}</h1>
           <p className="lede">{group.blurb}</p>
         </div>

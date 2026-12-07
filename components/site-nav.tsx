@@ -22,7 +22,7 @@ export function SiteNav() {
       <header className="nav band-night">
         <Logo />
         <p className="nav-when">
-          {event.datesShort} <span aria-hidden="true">/</span> <span className="nav-where">Virginia Key, Miami</span>
+          {event.datesShort} <span aria-hidden="true">{"\u2605"}</span> <span className="nav-where">Virginia Key, Miami</span>
         </p>
         <nav className="nav-links" aria-label="Main">
           {QUICK.map((q) => (

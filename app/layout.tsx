@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { display, body, stamp } from "@/lib/fonts";
+import { display, body, script } from "@/lib/fonts";
 import { themeCss } from "@/theme.config";
 import { CONCEPT_LINE } from "@/lib/site";
 import "./globals.css";
@@ -12,20 +12,16 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#070F26",
+  themeColor: "#070504",
   width: "device-width",
   initialScale: 1,
 };
 
-// Applies the saved theme before first paint, so there is no flash.
-const themeBoot = `try{var m=document.cookie.match(/(?:^|; )lb_theme=(light|dark|system)/);if(m)document.documentElement.dataset.theme=m[1]}catch(e){}`;
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="light" className={`${display.variable} ${body.variable} ${stamp.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${display.variable} ${body.variable} ${script.variable}`} suppressHydrationWarning>
       <head>
         <style dangerouslySetInnerHTML={{ __html: themeCss }} />
-        <script dangerouslySetInnerHTML={{ __html: themeBoot }} />
       </head>
       <body>
         {children}

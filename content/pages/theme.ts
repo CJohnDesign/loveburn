@@ -2,10 +2,11 @@ import type { PageDoc } from "@/lib/content";
 import { SOURCES, event } from "@/lib/facts";
 
 // 2027 theme. Grammar: bands, poster scale. The essay is theirs and is
-// quoted exactly. Their 2027 posters are not used here (docs/DESIGN.md).
+// quoted exactly. Their 2027 poster leads the page (docs/DESIGN.md).
 export const page: PageDoc = {
   path: "/theme",
-  lede: `${event.posterLine} The 2027 theme is an homage to performance, written by ${event.themeBy}.`,
+  lede: event.posterLine,
+  hero: { name: "hero-art", alt: "The art from Love Burn's 2027 poster: a crowd around a glowing heart sculpture with wings, and a fire spinner." },
   grammar: "bands",
   sections: [
     {
@@ -28,6 +29,7 @@ export const page: PageDoc = {
       id: "why",
       title: "Why this, why now",
       band: "night",
+      image: { name: "poster-showtime", alt: "Love Burn's 2027 poster. SHOWTIME! You are not the audience. You are part of the show. February 11-14, 2027, Miami, Florida." },
       blocks: [
         {
           t: "theirs",
