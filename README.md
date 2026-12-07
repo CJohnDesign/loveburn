@@ -21,6 +21,8 @@ Built: shell, nav, footer, Home, and all 39 inner pages (LB-2). Page words live 
 
 LB-2b (2026-12-07) restyled the public site to Love Burn's own brand: black night, gold Rye lettering, their 2027 poster and photos full bleed, fewer words, long detail folded. The rule is docs/DESIGN.md. Screenshots: docs/screenshots/lb2b/ (`node scripts/shots-lb2b.mjs`).
 
+LB-4 (2026-12-07) was the QA pass and the handoff. Start with docs/WALKTHROUGH.md: the live URL, a before and after sheet for every page, the design in 10 lines, how to reach the admin, what was checked and fixed. `node scripts/qa.mjs` walks every route at desktop and phone width (status, noindex, concept line, console errors, images, alt text, side scroll, axe, every link) and writes docs/qa/lb4-qa.json. `scripts/qa-admin.mjs` does the same for the admin, signed in.
+
 ## The app behind the site (LB-3)
 
 The smallest YEA, built from `~/dev/yea` at the commit in `yea.lock.json`: forms, a CRM, an admin, roles, a log.
