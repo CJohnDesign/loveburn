@@ -6,3 +6,8 @@ node_modules
 .DS_Store
 next-env.d.ts
 *.tsbuildinfo
+
+# Legacy originals pulled by LB-2c are 306 MB: kept on disk, out of git.
+# The index, contact sheets and web sizes are committed. Re-pull with scripts/pull-legacy*.mjs.
+public/legacy/site/*
+!public/legacy/site/INDEX.json
