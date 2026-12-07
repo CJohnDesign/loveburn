@@ -95,7 +95,7 @@ export const page: PageDoc = {
             },
             {
               title: "Get your own ticket",
-              text: "Camp codes for 2027 have gone out and had to be redeemed by December 6. New members buy in the main sale. See [Tickets](/tickets).",
+              text: "Camp codes for 2027 have gone out and had to be redeemed by December 6 to get the Early Bird price. New members buy in the main sale. See [Tickets](/tickets).",
             },
             {
               title: "Or camp in Open Camping",

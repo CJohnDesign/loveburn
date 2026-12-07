@@ -50,9 +50,9 @@ export const page: PageDoc = {
         {
           t: "steps",
           items: [
-            { title: "First warning", text: "Turn it down." },
-            { title: "Second warning", text: "Turn it down and keep it down." },
-            { title: "Unplugged", text: "The handbook’s words. After two warnings the sound goes off." },
+            { title: "First warning", text: "One of two." },
+            { title: "Second warning", text: "The last one." },
+            { title: "Unplugged", text: "The handbook’s words: two warnings, then unplugged." },
           ],
         },
         {

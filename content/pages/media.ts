@@ -52,7 +52,7 @@ export const page: PageDoc = {
         },
         {
           t: "p",
-          text: "This concept uses their marks untouched: not redrawn, not recolored, not cropped. It shows none of the 2027 posters.",
+          text: "This concept uses their marks untouched: not redrawn, not recolored, not cropped. Their 2027 poster art is shown on Home, Tickets, Art grants and History.",
         },
       ],
     },

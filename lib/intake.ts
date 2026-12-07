@@ -75,7 +75,7 @@ export const kinds: IntakeKind[] = [
     department: "Placement & Gate",
     tags: ["camp_organizer"],
     title: "Register a theme camp",
-    lede: "One form per camp. Placement reviews it and comes back to the person who sent it.",
+    lede: "Theme camp registration for 2027 closed on September 30, 2026 on the official site. This form shows how the next round could work: one form per camp, reviewed by Placement.",
     submit: "Send camp registration",
     done: "Your camp registration is saved. In the real thing, Placement would review it and write back.",
     fields: [

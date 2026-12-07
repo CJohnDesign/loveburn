@@ -44,7 +44,7 @@ export const page: PageDoc = {
           t: "contacts",
           items: [
             { who: "Organizers", email: "volunteers@theloveburn.com", note: "The address their code of conduct gives for reports." },
-            { who: "Ranger reports", href: SOURCES.rangerReports, label: "tickets.loveburnrangers.org", note: "The Rangers’ own report site, linked from Love Burn’s feedback form." },
+            { who: "Ranger reports", href: "https://theloveburn.com/feedback", label: "Love Burn’s feedback form", note: "It links to the Rangers’ own report site, tickets.loveburnrangers.org. That address did not load on December 7, 2026." },
           ],
         },
         { t: "p", text: "For general notes on how the event went, use [Feedback](/feedback)." },
@@ -66,7 +66,7 @@ export const page: PageDoc = {
             { name: "contact", label: "May we contact you?", type: "select", options: ["Yes", "No"] },
           ],
           submit: "Send report",
-          done: "On the real site this would go to the queue of the Ranger and Consent leads. To report for real today, find a Ranger on site, write to [volunteers@theloveburn.com](mailto:volunteers@theloveburn.com), or use the [Ranger report site](https://tickets.loveburnrangers.org/).",
+          done: "On the real site this would go to the queue of the Ranger and Consent leads. To report for real today, find a Ranger on site, write to [volunteers@theloveburn.com](mailto:volunteers@theloveburn.com), or use [Love Burn’s feedback form](https://theloveburn.com/feedback).",
         },
       ],
     },

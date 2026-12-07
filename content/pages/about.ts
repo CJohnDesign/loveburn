@@ -70,9 +70,10 @@ export const page: PageDoc = {
           t: "list",
           items: [
             "**Arriving:** Greeters, Ticketing, Placement and Gate, Placement Concierge, Parking Navigation and Towing, Shuttles, Open Camping Maestro.",
-            "**Safety and care:** Rangers, Consent, Sanctuary, ESD medical, Fire Perimeter, FAPS, FAST, Accessibility.",
-            "**Art and play:** Art (HeARTery), DMV, Kidsville, PROBE Explorers.",
+            "**Safety and care:** Rangers, Consent, Sanctuary, ESD medical, Fire Perimeter, Accessibility.",
+            "**Art and play:** Art (HeARTery), DMV, Kidsville.",
             "**Keeping it running:** Operations, DPW, Power, Production (HOT and PA), DTF (the Digital Tech Team: NOC, WiFi and mesh networks, and Discord), Quartermaster, Boneyard, Commissary, Ice, LNT, Volunteer Headquarters.",
+            "**Also in the directory:** FAPS, FAST, PROBE Explorers.",
           ],
         },
         { t: "unknown", text: "What several of the short names stand for (FAPS, FAST, PROBE, HOT and PA). The handbook lists them without spelling them out in our notes." },

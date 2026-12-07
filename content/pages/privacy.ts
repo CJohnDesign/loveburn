@@ -15,13 +15,13 @@ export const page: PageDoc = {
           rows: [
             { k: "Analytics", v: "None." },
             { k: "Ads and tracking", v: "None." },
-            { k: "Accounts", v: "None. There is nothing to sign in to." },
+            { k: "Accounts", v: "None for visitors.", note: "The admin demo and My burn sit behind a sign-in link. Only seeded demo accounts exist." },
             {
               k: "Cookies",
-              v: "One, named lb_theme.",
-              note: "It remembers whether you picked light, dark or system in the footer. It holds that one word and nothing about you.",
+              v: "None until you sign in.",
+              note: "Signing in to the demo sets lb_session, which keeps you signed in. The admin chat panel sets lb_chat, which remembers if the panel is open.",
             },
-            { k: "Forms", v: "They send nothing and store nothing.", note: "Each form checks its fields, then tells you nothing was sent." },
+            { k: "Forms", v: "The forms under Start, Contact and News save what you type to this concept’s own database.", note: "Nothing reaches Love Burn, and no email is sent. The report and feedback forms save nothing." },
             { k: "Fonts", v: "Served from this site.", note: "No font is loaded from another company." },
             { k: "Search engines", v: "Told to stay out.", note: "Every page is marked noindex." },
           ],

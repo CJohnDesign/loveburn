@@ -125,7 +125,7 @@ export const page: PageDoc = {
           t: "facts",
           rows: [
             { k: "Price", v: "$89.52 per pumpout", note: "$85.00 + $4.52 fee. Tax and card fees are added to the total." },
-            { k: "Days", v: "Saturday or Sunday" },
+            { k: "Days", v: "Saturday, Sunday or Monday" },
             { k: "Zones", v: "Park side zones 1 to 4 and 5 to 9, Arthur Lamb Road zones 10 to 12, and zone 14 open camping." },
             { k: "Be ready", v: "Keep the pump door unlocked during your time slot.", note: "If the door is locked or nobody from your group is there, you will not be serviced. No refunds." },
             { k: "Bring", v: "The pumpout QR code from your receipt. Printing it saves time." },

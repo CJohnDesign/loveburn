@@ -48,7 +48,7 @@ export const page: PageDoc = {
             ["2020", "February 6 to 9", "Femme Futuro: The Matriarchy Reloaded"],
             ["2021", "No event", "“No Event Occurred in 2021 due to Global Pandemic.”"],
             ["2022", "February 10 to 13", "Magnificent Mythical Menagerie"],
-            ["2023", "February 16 to 19", "Carnevale: Masquerade of Fools"],
+            ["2023", "February 16 to 19", "Carnavale: Masquerade of Fools"],
             ["2024", "February 15 to 18", "Sparkle Galactica: A Space Opera"],
             ["2025", "February 13 to 16", "Realms of the Underworld"],
             ["2026", "February 5 to 8", "Island of Broken Toys"],

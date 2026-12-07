@@ -43,7 +43,7 @@ export const page: PageDoc = {
               title: "Early Bird and Directed Theme Camp",
               big: "$499.95",
               small: "$426.00 + $41.24 fees + about $32.71 tax",
-              text: "Ended December 1, 2026. Camp codes had to be redeemed by December 6.",
+              text: "Ended December 1, 2026. Camp codes had to be redeemed by December 6 to get this price.",
               chip: { label: "Closed", kind: "closed" },
             },
           ],

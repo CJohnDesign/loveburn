@@ -7,6 +7,9 @@ import { Photo } from "@/components/photo";
 import images from "@/lib/images.json";
 import { Blocks, ChipTag, rich, A } from "@/components/blocks";
 
+// Research files live in the private repo. A visitor cannot open them, so they are named, not linked.
+const PRIVATE_REPO = "https://github.com/CJohnDesign/loveburn";
+
 // The photo behind a page title when the page does not name one.
 const GROUP_HERO: Record<string, Img> = {
   burn: { name: "fire-performer", alt: "A fire performer swinging a burning staff under purple and orange light." },
@@ -70,7 +73,7 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
                 {doc.headFacts.map((f) => (
                   <div key={f.k}>
                     <dt className="fact-k">{f.k}</dt>
-                    <dd className="fact-v">{f.v}</dd>
+                    <dd className={f.v.includes("@") ? "fact-v fact-v-long" : "fact-v"}>{f.v}</dd>
                   </div>
                 ))}
               </dl>
@@ -109,11 +112,11 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
       ))}
 
       {doc.gallery && (
-        <section className={`section band-${open.length % 2 ? "paper" : "night"} gallery-band`} aria-labelledby="gallery-t">
+        <section className={`section band-${open.length % 2 ? "paper" : "night"} gallery-band`} aria-labelledby="gallery-band-t">
           <div className="wrap">
             <div className="band-head">
               {doc.gallery.kicker && <p className="mark">{doc.gallery.kicker}</p>}
-              <h2 className="h2" id="gallery-t">
+              <h2 className="h2" id="gallery-band-t">
                 {doc.gallery.title}
               </h2>
               <Flourish />
@@ -196,9 +199,13 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
               <ul>
                 {doc.sources.map((s) => (
                   <li key={s.url}>
-                    <a href={s.url} rel="noopener" className="ext">
-                      {s.label}
-                    </a>
+                    {s.url.startsWith(PRIVATE_REPO) ? (
+                      <span>{s.label} (in the project files, not public)</span>
+                    ) : (
+                      <a href={s.url} rel="noopener" className="ext">
+                        {s.label}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>

@@ -2,7 +2,8 @@ import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
 const LC = "https://services.leadconnectorhq.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/";
-const MS = "https://beta.services.msgsndr.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/";
+// Starlogs 5 to 8 are linked on their page at beta.services.msgsndr.com, which returned 502 on December 7, 2026. The same letters load from this host.
+const MS = LC;
 
 // News. Grammar: chaptered editorial. Updates in date order, the sign up,
 // the last newsletters they published, and how to send news in.

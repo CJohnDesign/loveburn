@@ -29,7 +29,7 @@ export const page: PageDoc = {
         {
           t: "list",
           items: [
-            `An issue for the Rangers has its own place: the [Ranger report site](${SOURCES.rangerReports}).`,
+            "An issue for the Rangers has its own place: the Ranger report site, tickets.loveburnrangers.org, linked from their feedback form. That address did not load on December 7, 2026.",
             "A consent or conduct problem belongs on [File a report](/report).",
             "Still at the event? Find a Ranger. That is the quickest way, every time.",
           ],
@@ -77,7 +77,6 @@ export const page: PageDoc = {
   ],
   sources: [
     { label: "Feedback form, theloveburn.com/feedback", url: SOURCES.feedback },
-    { label: "Ranger report site", url: SOURCES.rangerReports },
     { label: "Code of conduct page", url: SOURCES.consent },
   ],
   next: [
