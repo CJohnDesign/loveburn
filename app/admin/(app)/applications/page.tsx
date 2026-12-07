@@ -61,7 +61,7 @@ export default async function Applications({ searchParams }: { searchParams: Pro
         {rows.length === 0 ? (
           <p className="adm-empty">No applications yet. They come in from /start/theme-camp and /start/art-grant.</p>
         ) : (
-          <div className="adm-scroll">
+          <div className="adm-scroll" tabIndex={0}>
             <table className="adm-table">
               <thead>
                 <tr>

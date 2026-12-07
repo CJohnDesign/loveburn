@@ -19,7 +19,7 @@ export default async function Log() {
         </div>
       </div>
       <section className="adm-card flush">
-        <div className="adm-scroll">
+        <div className="adm-scroll" tabIndex={0}>
           <table className="adm-table">
             <thead>
               <tr>

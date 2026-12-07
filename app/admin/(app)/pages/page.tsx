@@ -58,7 +58,7 @@ export default async function Pages({ searchParams }: { searchParams: Promise<{ 
         </section>
       )}
       <section className="adm-card flush">
-        <div className="adm-scroll">
+        <div className="adm-scroll" tabIndex={0}>
           <table className="adm-table">
             <thead>
               <tr>
@@ -69,7 +69,7 @@ export default async function Pages({ searchParams }: { searchParams: Promise<{ 
                 <th>Department</th>
                 <th>Note</th>
                 <th>Changed</th>
-                <th></th>
+                <td></td>
               </tr>
             </thead>
             <tbody>

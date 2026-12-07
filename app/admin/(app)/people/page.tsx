@@ -52,7 +52,7 @@ export default async function People({ searchParams }: { searchParams: Promise<{
         {rows.length === 0 ? (
           <p className="adm-empty">Nobody matches.</p>
         ) : (
-          <div className="adm-scroll">
+          <div className="adm-scroll" tabIndex={0}>
             <table className="adm-table">
               <thead>
                 <tr>

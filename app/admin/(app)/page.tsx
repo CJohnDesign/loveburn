@@ -74,7 +74,7 @@ export default async function Home() {
         {runs.length === 0 ? (
           <p className="adm-empty">Nothing has come in yet. Share the Get started link: /start</p>
         ) : (
-          <div className="adm-scroll">
+          <div className="adm-scroll" tabIndex={0}>
             <table className="adm-table">
               <thead>
                 <tr>

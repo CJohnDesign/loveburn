@@ -31,7 +31,7 @@ export default async function Team({ searchParams }: { searchParams: Promise<{ s
         <Saved on={!!saved} />
       </div>
       <section className="adm-card flush">
-        <div className="adm-scroll">
+        <div className="adm-scroll" tabIndex={0}>
           <table className="adm-table">
             <thead>
               <tr>
@@ -57,7 +57,7 @@ export default async function Team({ searchParams }: { searchParams: Promise<{ s
                         <label htmlFor={`role-${u.id}`} hidden>
                           Role for {u.name ?? u.email}
                         </label>
-                        <select id={`role-${u.id}`} name="role_key" defaultValue={u.role_key ?? ""} style={{ width: "12rem" }}>
+                        <select id={`role-${u.id}`} name="role_key" aria-label={`Role for ${u.name ?? u.email}`} defaultValue={u.role_key ?? ""} style={{ width: "12rem" }}>
                           {staffRoles.map((r) => (
                             <option key={r.key} value={r.key}>
                               {r.label}
@@ -82,7 +82,7 @@ export default async function Team({ searchParams }: { searchParams: Promise<{ s
           <h2>Roles</h2>
           <p className="adm-sub">Six fixed types set the ceiling. A department role only trims it. Departments are from the volunteer handbook.</p>
         </div>
-        <div className="adm-scroll">
+        <div className="adm-scroll" tabIndex={0}>
           <table className="adm-table">
             <thead>
               <tr>

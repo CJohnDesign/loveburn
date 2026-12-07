@@ -81,7 +81,7 @@ export function ChatPanel({ on, reason, startOpen }: { on: boolean; reason: stri
 
   if (!open) {
     return (
-      <button type="button" className="chat-fab" onClick={() => toggle(true)} aria-label="Open the agent chat (Ctrl or Cmd J)" data-no-chat-pick>
+      <button type="button" className="chat-fab" onClick={() => toggle(true)} aria-label="Ask the agent: open the chat (Ctrl or Cmd J)" data-no-chat-pick>
         Ask
       </button>
     );
