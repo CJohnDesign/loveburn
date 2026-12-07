@@ -30,7 +30,7 @@ Three faces. Two are already theirs.
 |---|---|---|
 | Display | **Rye** | Their current site already sets its big words in Rye (research/current-site.md, "Fonts loaded"). It is a Western show-bill face, the same family as their "LOVE BURN 2027" wordmark and the SHOWTIME! poster lettering. One weight, caps, big words only |
 | Script | **Lobster** | Also already theirs: "Art. Wonder. Beach Magic." and "Tell me more..." on their home page. One short line per band, never more |
-| Body | **Besley** | A Clarendon, the text face of a printed show bill. It does two jobs: everything a person reads, and the spaced caps under the big words ("YOU ARE NOT THE AUDIENCE."). Open license, one variable file |
+| Body | **Montserrat** | A face Love Burn already loads on its own site; Chris asked for it on 2026-12-07 in place of Besley. It does two jobs: everything a person reads, and the spaced caps under the big words. |
 
 Dropped: Bricolage Grotesque, Instrument Sans as display, DM Mono. Also dropped from their side: Inter, Roboto, Quicksand, Fjalla One, Lato, Montserrat, Arial and the Times fallback in their nav.
 

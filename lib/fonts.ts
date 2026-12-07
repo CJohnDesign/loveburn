@@ -1,4 +1,4 @@
-import { Rye, Lobster, Besley } from "next/font/google";
+import { Rye, Lobster, Montserrat } from "next/font/google";
 
 // Three faces, fixed jobs. next/font downloads them at build time and serves
 // them from this site, so there is no request to Google at run time.
@@ -25,11 +25,11 @@ export const script = Lobster({
   fallback: ["Brush Script MT", "cursive"],
 });
 
-// Body: a Clarendon, the text face of a printed show bill. Everything a
-// person reads or acts on, and the spaced caps under the big words.
-export const body = Besley({
+// Body: Montserrat, a face Love Burn already uses (Chris, 2026-12-07).
+// Everything a person reads or acts on, and the spaced caps under the big words.
+export const body = Montserrat({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-body",
-  fallback: ["Georgia", "Times New Roman", "serif"],
+  fallback: ["Helvetica Neue", "Arial", "sans-serif"],
 });
