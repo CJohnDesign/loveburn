@@ -89,8 +89,11 @@ export const page: PageDoc = {
         },
         {
           t: "cta",
-          items: [{ label: "Open the update form", href: SOURCES.campUpdates }],
-          note: "This opens the official Love Burn site. Nothing is sent from this concept site.",
+          items: [
+            { label: "Open the update form", href: SOURCES.campUpdates },
+            { label: "Try the concept camp form", href: "/start/theme-camp", kind: "outline" },
+          ],
+          note: "The first button opens the official Love Burn site. The second is this concept's own form: it saves to the concept's database and reaches nobody at Love Burn.",
         },
       ],
     },

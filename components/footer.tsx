@@ -23,6 +23,9 @@ export function Footer() {
             <strong>Ask first, always.</strong> A hug, a photo, a costume, a climb on the art.{" "}
             <Link href="/consent">Consent and conduct</Link>
           </p>
+          <p className="footer-consent">
+            <Link href="/start">Get started: volunteer, camp, art, news, questions</Link>
+          </p>
         </div>
 
         <nav className="footer-nav" aria-label="Footer">

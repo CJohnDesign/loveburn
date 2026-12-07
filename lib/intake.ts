@@ -94,7 +94,7 @@ export const kinds: IntakeKind[] = [
     department: "Art (HeARTery)",
     tags: ["artist"],
     title: "Apply for an art grant",
-    lede: "Tell the art team what you want to build. They review every proposal.",
+    lede: "Art grants are closed for 2027 on the official site. This form shows how the next round could work.",
     submit: "Send my proposal",
     done: "Your proposal is saved. In the real thing, the art team would review it and write back.",
     fields: [

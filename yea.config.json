@@ -58,10 +58,11 @@
           "form"
         ],
         "forms": [
+          "volunteer",
+          "theme-camp",
+          "art-grant",
           "newsletter",
-          "volunteer_interest",
-          "question",
-          "report"
+          "contact"
         ]
       },
       "sample": "intake_runs"
@@ -74,6 +75,7 @@
         "kinds": [
           "question",
           "volunteer_interest",
+          "newsletter",
           "low_income_request",
           "child_ticket_request",
           "rv_request",
@@ -110,7 +112,7 @@
       "label": "Applications",
       "fields": {
         "kinds": [
-          "art_proposal",
+          "art_grant",
           "theme_camp",
           "mutant_vehicle",
           "flame_effect",

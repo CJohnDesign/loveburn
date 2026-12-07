@@ -2,13 +2,13 @@ import "server-only";
 import { redirect } from "next/navigation";
 import { cache } from "react";
 import { requireUser, type User } from "./auth";
-import { q } from "./db";
+import { q, TENANT } from "./db";
 import { findGrant, inScope, type Grant, type Rec, type Verb } from "./grants";
 
 export type { Verb } from "./grants";
 
 const loadGrants = cache(() => q<Grant>("select role, module, verb, scope, gated from role_grants"));
-const loadModules = cache(async () => (await q<{ enabled_modules: string[] }>("select enabled_modules from tenants"))[0]?.enabled_modules ?? []);
+const loadModules = cache(async () => (await q<{ enabled_modules: string[] }>("select enabled_modules from tenants where slug = $1", [TENANT]))[0]?.enabled_modules ?? []);
 
 type Who = Pick<User, "id" | "role" | "allow">;
 

@@ -107,3 +107,27 @@ Card LB-2 built all 39 inner pages from `content/pages/`. The copy was rewritten
 - **Three volunteer photos were dropped.** They are promo cards with text baked into the image.
 - **No attendance figure and no people's names** beyond Prosperity, Quantum Glen and Jack Trash, who sign or are named on Love Burn's own pages.
 - **The 2024 change of status is two dated facts** on `/about` and `/history` (official from 2015, not affiliated since October 2024), with no commentary.
+
+## Added in LB-3 (the app behind the site), 2026-12-07
+
+### For Chris
+
+| # | Question | What I built on |
+|---|---|---|
+| 59 | **The agent chat is built and switched off.** No model key exists for this project on this Mac: the fleet runs on the Claude Max login, which is not an API key, and no `ANTHROPIC_API_KEY` is in the urza env. | The panel, the round button, Cmd/Ctrl+J, Esc, pick mode, chips and page context are in. `/api/chat` answers "off" and calls nothing. Set `ANTHROPIC_API_KEY` on the Vercel project and it turns on, read-only, with no tools. That keyed path has never run, so treat it as untested. Writing through the agent (tools, approvals, Undo) is not built. |
+| 60 | **Sign-in has no mail sender, on purpose.** A link asked for on `/admin/login` is written to the Vercel log only. | Get a link with `node scripts/admin-link.mjs <email>`. Before the org ever uses this, it needs a sender (SendGrid in the config) and Chris's yes. |
+| 61 | **The public forms are live and save real submissions** from anyone who finds the preview URL. Each form says it does not reach Love Burn. | Rate limited per network, a hidden field for bots, noindex. If Chris would rather they save nothing until the org sees it, set the forms back to the "Nothing was sent" state. |
+| 62 | **Form questions are this concept's own.** Love Burn's real volunteer, camp and art forms sit on other services and were not copied. | Short forms a lead could work from. The real questions come from each department. |
+| 63 | **Art grants are closed for 2027** on the official site. | The concept form says so in its first line and stays open as a demo of the next round. |
+| 64 | **Which departments get a login.** | Seven lead roles seeded from departments that own a form or an address on their site (Art, Placement & Gate, Volunteer HQ, Ticketing, DMV) plus Rangers and Consent. The other handbook departments are in the department list but have no role yet. |
+
+### Not built in LB-3
+
+- **Settings, Inbox, Views, Goals and Board** are enabled in `yea.config.json` and have no screen yet. The nav lists only what works.
+- **Site is a register, not an editor.** It tracks each page's owner, status and a note. The words still live in `content/pages/`.
+- **Department roles trim by module and verb, not by record.** An art lead can read theme camp applications too. "Only my department" is a filter on Requests, not a wall.
+- **Multi-step forms, resume links and file uploads** from the intake spec. Every form is one step.
+- **Undo in the Log.** The log records before and after for every write. The Undo button is not built.
+- **Report and feedback forms** on the public site still send nothing. A conduct report needs its own private path, decided with the org.
+- **My burn** has a home and an account block. A burner record is linked to a login by matching email, and only a seeded demo burner can sign in.
+- **The change log keeps test rows.** The e2e script deletes its ZZTEST records, and the log keeps the fact that they existed, because nothing can delete from the log.

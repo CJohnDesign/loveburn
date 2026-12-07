@@ -72,8 +72,9 @@ export const page: PageDoc = {
           items: [
             { label: "Sign up on the official site", href: SOURCES.signup, kind: "solid" },
             { label: "Get a ticket first", href: "/tickets", kind: "outline" },
+            { label: "Try the concept signup", href: "/start/volunteer", kind: "outline" },
           ],
-          note: "The first button opens Love Burn's volunteer sign up. You keep the shifts you choose unless there is a major schedule change, and they will tell you if there is.",
+          note: "The first button opens Love Burn's volunteer sign up. You keep the shifts you choose unless there is a major schedule change, and they will tell you if there is. The third button is this concept's own form: it saves to the concept's database and reaches nobody at Love Burn.",
         },
         {
           t: "callout",

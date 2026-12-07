@@ -8,7 +8,12 @@
     "build": "next build",
     "start": "next start",
     "images": "node scripts/images.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "migrate": "node scripts/migrate.mjs",
+    "seed": "node scripts/seed.mjs",
+    "admin-link": "node scripts/admin-link.mjs",
+    "e2e": "node scripts/e2e.mjs",
+    "conformance": "sh scripts/conformance.sh"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",

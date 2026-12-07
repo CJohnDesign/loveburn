@@ -54,8 +54,11 @@ export const page: PageDoc = {
         },
         {
           t: "cta",
-          items: [{ label: "Proposal page on the official site", href: SOURCES.artProposals, kind: "outline" }],
-          note: "Closed for 2027. Linked so you know where it will reopen.",
+          items: [
+            { label: "Proposal page on the official site", href: SOURCES.artProposals, kind: "outline" },
+            { label: "Try the concept proposal form", href: "/start/art-grant", kind: "outline" },
+          ],
+          note: "Closed for 2027. Linked so you know where it will reopen. The concept form shows how a round could work here: it saves to the concept's database and reaches nobody at Love Burn.",
         },
       ],
     },
