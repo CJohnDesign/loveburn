@@ -2,29 +2,41 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Mark, Arrow } from "@/components/mark";
+import { PageView } from "@/components/page-view";
+import { docs } from "@/content";
 import { pages, groups, pagesIn, findPage, OFFICIAL_SITE, PRIMARY } from "@/lib/site";
 
-// Every page in the new sitemap that is not built yet gets this designed
-// "next up" state instead of a 404, so the nav works end to end.
-// Finished pages get their own route folder and leave this list.
+// Every page in the sitemap except Home renders here, from its content file
+// in content/pages/. A page whose file has no sections yet falls back to the
+// designed "next up" state, so the nav never hits a 404.
+// Rebuilt hourly so "next" and "passed" on date lists stay true.
 export const dynamicParams = false;
+export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return pages.filter((p) => !p.built).map((p) => ({ slug: p.path.slice(1).split("/") }));
+  return pages.filter((p) => p.path !== "/").map((p) => ({ slug: p.path.slice(1).split("/") }));
 }
 
 type Props = { params: Promise<{ slug: string[] }> };
 
+const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "");
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const page = findPage("/" + slug.join("/"));
-  return { title: page?.title ?? "Not found" };
+  const path = "/" + slug.join("/");
+  const page = findPage(path);
+  const doc = docs.get(path);
+  return { title: page?.title ?? "Not found", description: doc?.lede ? plain(doc.lede) : undefined };
 }
 
-export default async function PlannedPage({ params }: Props) {
+export default async function Page({ params }: Props) {
   const { slug } = await params;
-  const page = findPage("/" + slug.join("/"));
+  const path = "/" + slug.join("/");
+  const page = findPage(path);
   if (!page) notFound();
+  const doc = docs.get(path);
+  if (doc && doc.sections.length > 0) return <PageView page={page} doc={doc} />;
+
   const group = groups.find((g) => g.key === page.group)!;
   const siblings = pagesIn(page.group).filter((p) => p.path !== page.path);
   const live = page.from.filter((f) => /^\/[\w\-/]*$/.test(f));

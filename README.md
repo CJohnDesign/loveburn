@@ -17,4 +17,4 @@ pnpm images     # rebuild public/img from the originals in public/legacy
 
 ## State
 
-Built: shell, nav, footer, Home, and a designed "next up" state for every other page in the sitemap. Lighthouse on the live home page, 2026-12-07: mobile performance 99, accessibility 100, best practices 100; desktop 100, 100, 100. SEO is low on purpose (noindex). Screenshots: docs/screenshots/lb1/.
+Built: shell, nav, footer, Home, and all 39 inner pages (LB-2). Page words live in `content/pages/`, one typed file per page; block types are in `lib/content.ts`. Forms send nothing. Lighthouse on the live home page, 2026-12-07: mobile performance 99, accessibility 100, best practices 100; desktop 100, 100, 100. SEO is low on purpose (noindex). Screenshots: docs/screenshots/lb1/ and docs/screenshots/lb2/.

@@ -16,6 +16,10 @@ const jobs = [
   ["costume-neon", "photos/costumed-participant-neon.jpg", [480, 800, 1200]],
   ["jellyfish", "photos/jellyfish-light-art.jpg", [480, 800, 1200]],
   ["dragon-art-car", "photos/dragon-art-car-fire-dancer.jpg", [480, 800, 1026]],
+  // Added in LB-2 for the inner pages.
+  ["art-car-octopus", "photos/art-car-octopus.jpg", [480, 800, 1200]],
+  ["art-car-xuza", "photos/art-car-xuza.jpg", [480, 800, 1200]],
+  ["bike-share-rack", "photos/bike-share-rack.jpg", [480, 800, 1200]],
 ];
 const logos = [
   ["mark-ringleader", "logo/loveburn-2027-heart-tophat-mustache.png", [64, 128, 256, 512]],

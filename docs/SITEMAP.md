@@ -2,6 +2,8 @@
 
 Card LB-1, written 2026-12-07. Source of truth: `lib/sitemap.json` (this file's tables are generated from it). Current-site paths come from [research/current-site.md](research/current-site.md).
 
+**LB-2, 2026-12-07:** all 40 pages are built. Each inner page is one typed file in `content/pages/`, rendered by `app/[...slug]/page.tsx`.
+
 ## What changes
 
 - **Nine top items and a second list of 22 become five groups** and one button: The burn, Tickets, Take part, Guide, About, and Get tickets.

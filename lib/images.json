@@ -89,6 +89,39 @@
     "color": "rgb(4,4,4)",
     "source": "/legacy/photos/dragon-art-car-fire-dancer.jpg"
   },
+  "art-car-octopus": {
+    "width": 1386,
+    "height": 1282,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(11,4,11)",
+    "source": "/legacy/photos/art-car-octopus.jpg"
+  },
+  "art-car-xuza": {
+    "width": 1344,
+    "height": 1314,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(4,4,4)",
+    "source": "/legacy/photos/art-car-xuza.jpg"
+  },
+  "bike-share-rack": {
+    "width": 1749,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "color": "rgb(90,76,54)",
+    "source": "/legacy/photos/bike-share-rack.jpg"
+  },
   "mark-ringleader": {
     "width": 801,
     "height": 995,

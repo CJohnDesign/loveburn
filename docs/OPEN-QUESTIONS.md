@@ -56,3 +56,54 @@ Each one shows a neutral line on the site, or is left off. None is guessed.
 - **Display face:** Bricolage Grotesque, condensed and heavy. The Western wordmark stays as their logo in the footer and is not imitated in type.
 - **Planned pages:** every page in the sitemap that is not built yet shows a "next up" state instead of a 404.
 - **Phone nav:** a bottom dock with Menu and Get tickets.
+
+## Added in LB-2 (every public page), 2026-12-07
+
+Card LB-2 built all 39 inner pages from `content/pages/`. The copy was rewritten from Love Burn's own page text, saved in [research/pages/](research/pages/). Each row below is a gap or a conflict found while writing. The page shows a "Not published yet" line or both values, never a guess.
+
+### Conflicts between their own pages
+
+| # | Conflict | Where it shows | What the site does |
+|---|---|---|---|
+| 31 | Parking price rise: the ticket questions page says Wednesday, January 6, 2027 at 1 PM Eastern. The ticket store says January 1 | `/vehicles`, `/schedule`, `/faq`, Home key dates | Both dates stated, with "buy before January 1 to be safe". Home still lists January 6 |
+| 32 | Child tickets: `/links` says "(closed)" while the request form is live with prices | `/kids` | Shown as open, conflict stated |
+| 33 | Pumpouts: the store says "opening soon" while the pumpout page lists slots at $89.52 | `/vehicles` | Prices shown, conflict noted |
+| 34 | RV sizes leave gaps: "under 24", "25 to 39", "longer than 40" feet | `/vehicles` | Their wording kept as printed |
+| 35 | ESD medical volunteer form is "Coming Soon" in one place and linked in another | `/volunteer` | Linked, with a note |
+| 36 | Art grant counts also differ for 2023 (149 vs 149+). See 18 | `/art-grants`, `/finances` | Table shows both pages' values |
+| 37 | 2018 dates: January 26 to 28 in one press piece, January 25 to 28 in another | `/history` | Both stated |
+| 38 | Starlog 9 opens the same link as Starlog 8 | `/news` | Starlog 9 listed without a link |
+| 39 | Gate hours on `/consent` and `/contact` are from 2022 and 2023, with an old GPS address (Miami Seaquarium) and old parking (Miami Marine Stadium) | `/schedule`, `/getting-there` | Left out. `/schedule` shows the 2023 celebration pattern in a table labeled as 2023 only |
+
+### Facts the pages need and their site does not give
+
+| # | Unknown | Where it would show |
+|---|---|---|
+| 40 | Whether the low income form is still read after October, the price, and what proof is asked | `/tickets/low-income` |
+| 41 | Whether RV requests after November 30 are still read | `/vehicles` |
+| 42 | The waiver text. `/waiver` on their site redirects to a PDF we did not copy | `/waiver` |
+| 43 | The SOPP. It sits behind a Google login and was not read | `/sopp` |
+| 44 | The fire rules: fuel, gear, distances, sign-off | `/fire` |
+| 45 | The 2027 sound policy and what Small, mid-size and Large mean. The only policy in print is labeled 2026 | `/sound`, `/volunteer/handbook` |
+| 46 | Accessibility detail: where the Mobility Check-in Station is, how shuttle flags work, accessible camping, toilets, surfaces, service animal paperwork and fee, a named contact | `/accessibility` |
+| 47 | Where Rangers, the COC station, Sanctuary, the Consent team and medical sit in 2027, and what happens to a report after it is filed | `/consent`, `/report` |
+| 48 | How decisions get made, and when the Update Meetings are held | `/about`, `/finances` |
+| 49 | What FAPS, FAST, PROBE, HOT and PA stand for | `/about`, `/volunteer` |
+| 50 | When art proposals and camp registration open for 2028 | `/participate`, `/art-grants`, `/camps/organize` |
+| 51 | The 2027 date for camps to be off site, and camp check-out steps | `/camps/organize`, `/leave-no-trace` |
+| 52 | Whether 2027 listings are live in the Dust app | `/workshops` |
+| 53 | Whether zone numbers carry over to 2027 (clothing optional 5 to 8, Quartermaster in Zone 4) | `/map`, `/guide` |
+| 54 | 2017 event dates | `/history` |
+| 55 | Whether donations are tax deductible | `/donate` |
+| 56 | Reply hours for every address except tickets@ | `/contact` |
+| 57 | A real privacy policy. Theirs is a 2021 app template | `/privacy` |
+| 58 | No newsletter since the 2024 Starlogs | `/news` |
+
+### Decisions made in LB-2 that Chris may want to change
+
+- **Forms send nothing.** Report, Contact, Feedback and the news sign-up validate, show a pending state, then say "Nothing was sent" and point to Love Burn's real route. A real inbox waits for the YEA requests module.
+- **Art and camp directories hold no data** (question 2 is still open). Both pages link out to the official Airtable listings.
+- **Links out.** Only `/tickets` links to the ticket store. Request forms (child ticket, RV pass, DMV, shifts, low income) link to the official pages.
+- **Three volunteer photos were dropped.** They are promo cards with text baked into the image.
+- **No attendance figure and no people's names** beyond Prosperity, Quantum Glen and Jack Trash, who sign or are named on Love Burn's own pages.
+- **The 2024 change of status is two dated facts** on `/about` and `/history` (official from 2015, not affiliated since October 2024), with no commentary.
