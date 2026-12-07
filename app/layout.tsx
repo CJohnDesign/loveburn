@@ -1,8 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { display, body, stamp } from "@/lib/fonts";
 import { themeCss } from "@/theme.config";
-import { SiteNav } from "@/components/site-nav";
-import { Footer } from "@/components/footer";
 import { CONCEPT_LINE } from "@/lib/site";
 import "./globals.css";
 
@@ -30,14 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: themeBoot }} />
       </head>
       <body>
-        <a className="skip" href="#main">
-          Skip to content
-        </a>
-        <SiteNav />
-        <main id="main" tabIndex={-1}>
-          {children}
-        </main>
-        <Footer />
+        {children}
       </body>
     </html>
   );

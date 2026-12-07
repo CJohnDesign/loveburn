@@ -4,6 +4,8 @@ import type { Block, Chip, Rich, Cta } from "@/lib/content";
 import { Photo } from "@/components/photo";
 import { Arrow } from "@/components/mark";
 import { ConceptForm } from "@/components/concept-form";
+import { IntakeForm } from "@/components/intake-form";
+import { findKind } from "@/lib/intake";
 import { volunteerLadder } from "@/lib/facts";
 
 // Inline marks: [label](href) and **strong**. Nothing else.
@@ -331,7 +333,11 @@ function BlockView({ b }: { b: Block }) {
           ))}
         </ol>
       );
-    case "form":
+    case "form": {
+      // Contact and News write to the concept's own CRM. The rest (report, feedback) still send nothing.
+      const live = findKind(b.id === "news" ? "newsletter" : b.id);
+      if (live) return <IntakeForm kind={live} />;
       return <ConceptForm fields={b.fields} submit={b.submit} done={<Fragment>{rich(b.done)}</Fragment>} />;
+    }
   }
 }

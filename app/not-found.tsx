@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { SiteShell } from "@/components/site-shell";
 
 export default function NotFound() {
   return (
+    <SiteShell>
     <section className="page-head band-night lost">
       <div className="wrap">
         <p className="stamp">404</p>
@@ -14,5 +16,6 @@ export default function NotFound() {
         </div>
       </div>
     </section>
+    </SiteShell>
   );
 }
