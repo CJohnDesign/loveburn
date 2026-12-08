@@ -5,9 +5,9 @@ import { Embed } from "@/components/embed";
 import { Arrow, Flourish, Star } from "@/components/mark";
 import { PRIMARY } from "@/lib/site";
 import { event, ticket } from "@/lib/facts";
-import { LIVE } from "@/lib/live";
+import { LIVE, OG } from "@/lib/live";
 
-export const metadata = LIVE ? { alternates: { canonical: "/" }, openGraph: { url: "/" } } : {};
+export const metadata = LIVE ? { alternates: { canonical: "/" }, openGraph: { ...OG, url: "/" } } : {};
 
 // Home. Six bands, each one image or one big line, one short sentence, one action:
 // the bill (their 2027 poster, lettering as real text) > what it is > tickets >

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { display, body, script } from "@/lib/fonts";
 import { themeCss } from "@/theme.config";
 import { CONCEPT_LINE } from "@/lib/site";
-import { LIVE, SITE_URL } from "@/lib/live";
+import { LIVE, SITE_URL, OG } from "@/lib/live";
 import "./globals.css";
 
 const DESCRIPTION =
@@ -14,12 +14,7 @@ export const metadata: Metadata = LIVE
       metadataBase: new URL(SITE_URL),
       title: { default: "Love Burn 2027 | SHOWTIME! | February 11-14, Miami", template: "%s | Love Burn" },
       description: DESCRIPTION,
-      openGraph: {
-        type: "website",
-        siteName: "Love Burn",
-        locale: "en_US",
-        images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Love Burn 2027: SHOWTIME! February 11-14, Miami, Florida." }],
-      },
+      openGraph: OG,
       twitter: { card: "summary_large_image", images: ["/og.jpg"] },
       robots: { index: true, follow: true },
     }
