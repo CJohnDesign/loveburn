@@ -1,6 +1,6 @@
 {
- "base": "http://localhost:3111",
- "at": "2026-12-08T04:32:20.554Z",
+ "base": "https://loveburn.vercel.app",
+ "at": "2026-12-08T04:39:50.443Z",
  "summary": {
   "theirPaths": 66,
   "pathsOk": 66,
