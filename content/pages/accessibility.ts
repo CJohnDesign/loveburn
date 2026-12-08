@@ -1,71 +1,52 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
-// Accessibility. Only what Love Burn has published. The rest says so.
+// Accessibility. Only what Love Burn has published. Short and true.
 export const page: PageDoc = {
   path: "/accessibility",
-  lede: "What Love Burn has said about getting in and getting around with a disability. It is a short list, and we have not padded it.",
+  lede: "Mobility scooters and wheelchairs are welcome. Here is what Love Burn says about getting in and getting around.",
   grammar: "editorial",
   sections: [
     {
       id: "known",
-      title: "What we know",
+      title: "Getting around",
       blocks: [
         {
           t: "facts",
           rows: [
-            { k: "Wheels", v: "Mobility scooters and wheelchairs are welcome.", note: "From the survival guide, in the same line as bikes, one wheels and roller skates." },
-            { k: "Accessibility Team", v: "A volunteer team runs a Mobility Check-in Station, shuttle flags and accessible camping.", note: "From the 2027 volunteer handbook." },
-            { k: "The ground", v: "“It is flat and relatively easy to get around on 2 wheels.”", note: "From the DMV page, about bikes." },
+            { k: "Wheels", v: "Decorated bicycles, one wheels, roller skates, skateboards, mobility scooters and wheelchairs are welcome." },
+            { k: "Accessibility Team", v: "A volunteer team runs a Mobility Check-in Station, shuttle flags and accessible camping.", note: "From the [volunteer handbook](/volunteer/handbook)." },
+            { k: "The ground", v: "It is flat and relatively easy to get around on 2 wheels." },
             { k: "Speed", v: "Anything that can go faster than 5 mph keeps to 5 mph." },
           ],
         },
-        { t: "unknown", text: "Where the Mobility Check-in Station is, how shuttle flags work, and how to ask for accessible camping in 2027." },
       ],
     },
     {
       id: "vehicles",
       title: "Carts, RVs and parking",
+      fold: true,
       blocks: [
         {
           t: "list",
           items: [
-            "**Accessibility carts** go through the Love Burn DMV. Their links page lists “Mutant Vehicles & Accessibility Carts (DMV)” together. Registration closes January 11, 2027, and there is none on site. See [Mutant vehicles](/mutant-vehicles).",
+            "**Accessibility carts** go through the Love Burn DMV, with mutant vehicles. Registration closes January 11, 2027, and there is none on site. See [Mutant vehicles](/mutant-vehicles).",
             "**RV space** is limited. Participants with disabilities are on the priority list, with artists, special circumstances and essential camp vehicles. See [Parking, RVs and vans](/vehicles).",
-            "**Power** is limited and comes from generators. There are no RV hookups. If you rely on powered equipment, plan to be self-sufficient.",
+            "**Power**: there are no RV hookups and no power for RVs. RVs must be self-sufficient.",
           ],
         },
-        { t: "unknown", text: "Whether an accessibility cart needs decoration to pass DMV inspection, as golf carts do, and whether accessible parking is set aside." },
       ],
     },
     {
       id: "animals",
       title: "Service animals",
+      fold: true,
       blocks: [
         {
           t: "p",
           text: [
-            "The park does not allow animals. Service animals are the exception.",
-            "The survival guide asks for “service dogs with proper paperwork”. The ticket store adds: “Fee may apply.” Breaking the Service Animal policy is grounds for removal.",
-          ],
-        },
-        { t: "unknown", text: "What paperwork counts, and what the fee is." },
-      ],
-    },
-    {
-      id: "not-known",
-      title: "What nobody has published",
-      blocks: [
-        { t: "p", text: "The official site has no accessibility page. These are the questions it should answer, and does not yet:" },
-        {
-          t: "list",
-          items: [
-            "Surfaces: how much is sand, grass or pavement, and which paths a chair can use.",
-            "Accessible toilets and showers, and where they are.",
-            "Shuttle access between parking and the gate.",
-            "Quiet or low-sensory space.",
-            "Medication that needs to stay cold.",
-            "A named contact for access needs.",
+            "The venue does not allow animals. Only service animals are allowed. Fee may apply.",
+            "The survival guide asks for service dogs with proper paperwork.",
           ],
         },
       ],
@@ -77,7 +58,7 @@ export const page: PageDoc = {
         {
           t: "contacts",
           items: [
-            { who: "General questions", email: "volunteers@theloveburn.com", note: "Their general address. Be specific, and include your name and phone number." },
+            { who: "General questions", email: "volunteers@theloveburn.com" },
             { who: "Tickets and RV passes", email: "tickets@theloveburn.com", note: "Answered on work days from 11 AM to 11 PM Eastern." },
             { who: "Carts", email: "dmv@theloveburn.com" },
           ],

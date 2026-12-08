@@ -4,7 +4,8 @@ import { SOURCES } from "@/lib/facts";
 // Parking, RVs and vans. Passes by size, where RVs go, pumpouts.
 export const page: PageDoc = {
   path: "/vehicles",
-  lede: "Every vehicle needs a pass. Cars get a parking pass. Anything you sleep in, or anything bigger than a car, needs an RV pass by request.",
+  lede: "Every vehicle needs a pass. Cars park. Anything you sleep in, or bigger than a car, needs an RV pass.",
+  cta: { label: "RV pass request form", href: "https://airtable.com/appJecLYmP14QT8pS/shr7fCQA1foUKr1gT", kind: "solid" },
   headFacts: [
     { k: "Car parking", v: "$165.64 with fees" },
     { k: "RV passes", v: "$195 to $395 plus tax and fees" },
@@ -53,7 +54,7 @@ export const page: PageDoc = {
               title: "Car parking pass",
               big: "$165.64",
               small: "$150.00 + $15.64 fee. Sales tax is added at checkout",
-              text: "One per order. Sold on the official ticket site.",
+              text: "One per order. Sold with tickets.",
               chip: { label: "On sale", kind: "open" },
             },
             { title: "Camping van or car sleeper, under 24 feet", big: "$195", small: "Plus tax and fees", text: "By RV pass request." },
@@ -65,11 +66,11 @@ export const page: PageDoc = {
         {
           t: "callout",
           title: "The car pass price goes up in January",
-          text: "Their two pages give two dates. Ticket questions says Wednesday, January 6, 2027 at 1 PM Eastern. The ticket store says January 1. Buy before January 1 and both are true.",
+          text: "Ticket questions says Wednesday, January 6, 2027 at 1 PM Eastern. The ticket store says January 1. Order your parking pass or send your RV pass request now.",
         },
         {
           t: "p",
-          text: "No refunds on passes. Passes can be transferred up to 7 days before the event, through the official ticket site only. Buy the car pass from [Tickets](/tickets).",
+          text: "No refunds on passes. Passes can be transferred up to 7 days before the event, through the official ticket site only. Buy the car pass with your [ticket](https://tickets.theloveburn.com/2027).",
         },
       ],
     },
@@ -80,7 +81,7 @@ export const page: PageDoc = {
         {
           t: "steps",
           items: [
-            { title: "Ask for a pass", text: "Send the RV and oversized vehicle request on the official site." },
+            { title: "Ask for a pass", text: "Send the [RV pass request form](https://airtable.com/appJecLYmP14QT8pS/shr7fCQA1foUKr1gT)." },
             { title: "Wait for your code", text: "If the request is approved, a code comes by email." },
             { title: "Buy the pass for your size", text: "Use the code on the official ticket site." },
           ],
@@ -89,7 +90,6 @@ export const page: PageDoc = {
           t: "theirs",
           text: "Last year, all RV pass requests were granted.",
           by: "Love Burn, ticket store",
-          href: SOURCES.store,
         },
         {
           t: "facts",
@@ -103,23 +103,20 @@ export const page: PageDoc = {
           ],
         },
         {
-          t: "unknown",
-          text: "Their RV page asked people to apply by November 30. The request form was still up on December 7, 2026. They do not say whether late requests are read.",
-        },
-        {
           t: "cta",
-          items: [{ label: "RV pass request on the official site", href: SOURCES.rv, kind: "solid" }],
-          note: "This opens a form run by Love Burn. Their ask: do not send vehicle questions to social media. The social team does not have ticket or RV info.",
+          items: [{ label: "RV pass request form", href: "https://airtable.com/appJecLYmP14QT8pS/shr7fCQA1foUKr1gT", kind: "solid" }],
+          note: "This opens the Love Burn form on Airtable. The form asks you to apply by November 30. Please avoid asking event questions on social media. The Social Media team does not have ticket or RV info.",
         },
       ],
     },
     {
       id: "pumpouts",
+      fold: true,
       title: "Pumpouts",
       blocks: [
         {
           t: "p",
-          text: "RV pumpouts are ordered ahead on a second page of the official ticket site. You pick a day and your zone.",
+          text: "Pre-order RV pumpouts on the ticket site. You pick a day and your zone.",
         },
         {
           t: "facts",
@@ -133,28 +130,37 @@ export const page: PageDoc = {
         },
         {
           t: "cta",
-          items: [{ label: "Order a pumpout on the official site", href: SOURCES.pumpouts, kind: "outline" }],
-          note: "The main ticket page still called pumpouts “opening soon” on December 7, 2026, while this page listed prices.",
+          items: [{ label: "Pre-order a pumpout", href: "https://tickets.theloveburn.com/pumpout27", kind: "outline" }],
+          note: "The ticket page lists pumpouts as “opening soon”. The pumpout page has the prices above.",
+        },
+      ],
+    },
+    {
+      id: "ice",
+      title: "Ice",
+      fold: true,
+      blocks: [
+        {
+          t: "p",
+          text: "Order cold refreshing ice for your drinks: opening soon. On site, ice is the one thing for sale. Bring cash.",
         },
       ],
     },
     {
       id: "onsite",
+      fold: true,
       title: "Once you are parked",
       blocks: [
         {
           t: "list",
           items: [
-            "Vehicles may only enter the venue during set hours, and never during celebrations. People can walk out any time.",
+            "No new arrival vehicles may enter after Placement hours, even if check-in is still open. Hours are on [Dates and schedule](/schedule).",
             "Towed vehicles are moved to D-Lot and charged a towing fee.",
-            "Unmutated vehicles do not drive around the event. Art cars and golf carts register with the DMV first. See [Mutant vehicles](/mutant-vehicles).",
+            "Art cars and golf carts register with the DMV first. See [Mutant vehicles](/mutant-vehicles).",
             "Bring a bike. The venue is flat and easy on two wheels.",
           ],
         },
-        {
-          t: "unknown",
-          text: "Where cars park in 2027 and how the shuttle runs are not out. Their 2027 shuttle map says “coming soon”. What we do know is on [Getting there](/getting-there).",
-        },
+        { t: "p", text: "2027 maps are coming soon. See [Map](/map) and [Getting there](/getting-there)." },
       ],
     },
     {

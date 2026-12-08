@@ -1,105 +1,79 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
-// Contact. Who answers what, and when. Not an FAQ.
+// Contact. Their contact page: the ticket email, what Love Burn is, the dates, the Facebook links.
+// The who-to-email list is from their links page.
 export const page: PageDoc = {
   path: "/contact",
-  lede: "Who answers what, and when. It is a small team of volunteers, so check the [FAQ](/faq) first.",
+  lede: "Questions? Email tickets@theloveburn.com. The email team responds from 11am to 11pm EST.",
   hero: { name: "costume-hats", alt: "Two people in costume hats, one in white bunny ears and one in a green top hat, smiling." },
+  cta: { label: "Email tickets@theloveburn.com", href: "mailto:tickets@theloveburn.com" },
   grammar: "editorial",
   sections: [
     {
-      id: "first",
-      title: "Before you write",
+      id: "who",
+      title: "Who to email",
       blocks: [
         {
           t: "theirs",
           text: "Please be very specific and include your phone number, name and pertinent details when emailing any of our leads. There are thousands of participants and only a few of us.",
-          by: "Love Burn, links page",
-          href: SOURCES.links,
+          by: "Love Burn",
+          href: "/links",
         },
-        {
-          t: "list",
-          items: [
-            "Most answers are already written down. Try the [FAQ](/faq) and the [Survival guide](/guide).",
-            "Something went wrong and someone was hurt, scared or crossed? Go to [File a report](/report). At the event, find a Ranger.",
-            "Email, do not post. Their words: “Please avoid asking event questions on social media. The Social Media team does not have ticket or RV info.”",
-          ],
-        },
-      ],
-    },
-    {
-      id: "who",
-      title: "Who to contact when your show falls apart",
-      blocks: [
         {
           t: "contacts",
           items: [
-            {
-              who: "Tickets",
-              email: "tickets@theloveburn.com",
-              note: "Answered on work days from 11 AM to 11 PM Eastern. Ops and power questions go here too, and the ticket team passes them on.",
-            },
-            {
-              who: "General",
-              email: "volunteers@theloveburn.com",
-              note: "Volunteering, general questions, and the links to the WhatsApp groups. Say which camp or art project you are with.",
-            },
-            { who: "Placement", email: "placement@theloveburn.com", note: "Placement updates for camps and art." },
-            { who: "Art", email: "art@theloveburn.com", note: "Art proposals, grants and community graphics." },
-            { who: "Mutant vehicles", email: "dmv@theloveburn.com", note: "Art cars, golf carts and the Love Burn DMV." },
+            { who: "Ticket questions", email: "tickets@theloveburn.com", note: "The email team responds from 11am to 11pm EST." },
+            { who: "General questions", email: "volunteers@theloveburn.com" },
+            { who: "Placement updates", email: "placement@theloveburn.com" },
+            { who: "OPS / power questions", email: "tickets@theloveburn.com", note: "Send details and they will direct to Ops." },
+            { who: "Art", email: "art@theloveburn.com" },
+            { who: "Mutant vehicles", email: "dmv@theloveburn.com" },
           ],
         },
         {
-          t: "unknown",
-          text: "Only the ticket team publishes its hours. How fast the other addresses answer is not stated.",
+          t: "cta",
+          items: [
+            { label: "Ticket site", href: "https://loveburn.ticketspice.com/loveburn" },
+            { label: "Get updates", href: "/news#updates", kind: "outline" },
+          ],
         },
       ],
     },
     {
-      id: "form",
-      title: "Or use one form",
+      id: "what",
+      title: "What is Love Burn?",
+      fold: true,
       blocks: [
         {
           t: "p",
-          text: "On a rebuilt site, one form would send your question to the right team, so you would not need to know which address is which.",
-        },
-        {
-          t: "form",
-          id: "contact",
-          fields: [
-            {
-              name: "topic",
-              label: "What is it about?",
-              type: "select",
-              options: ["Tickets", "Volunteering", "Placement", "Art", "Mutant vehicles", "Something else"],
-              required: true,
-            },
-            { name: "name", label: "Your name", required: true },
-            { name: "email", label: "Email", type: "email", required: true },
-            { name: "phone", label: "Phone", type: "tel", hint: "They ask for one, so a lead can call you back." },
-            { name: "message", label: "Your question", type: "textarea", required: true, hint: "Be specific. Ticket name, camp name, dates." },
+          text: [
+            "The Love Burn is an annual beachfront camping event developed by Burners for Burners hosted in South Florida. We welcome creators from the United States and the World to expand the limits of imagination.",
+            "**Event dates.** February 11-14, 2027 in Miami, Florida, with final exodus on Monday, February 15th. You are welcome to hang out until sunset, but please finish your pack up and load your vehicles by 5pm Monday. Gate hours are on [Dates and schedule](/schedule).",
+            "**Mission.** To grow a happy, prosperous community that encourages small to large-scale interactive art and music.",
+            "**Volunteer-run.** Our team is made up of amazing volunteers who contribute before, during and after the event. This is NOT a festival. There are NO VENDORS. It is a community gathering of like minded people.",
           ],
-          submit: "Send my question",
-          done: "Your question did not go anywhere. To reach Love Burn today, email the address above that fits, starting with [tickets@theloveburn.com](mailto:tickets@theloveburn.com).",
         },
+        { t: "list", items: ["TICKETS REQUIRED FOR ENTRY INTO EVENT.", "NO TICKETS SOLD AT DOOR.", "NO REFUNDS."] },
+        { t: "cta", items: [{ label: "Get tickets", href: "/tickets" }] },
       ],
     },
     {
       id: "community",
       title: "Find the community",
+      fold: true,
       blocks: [
         {
           t: "contacts",
           items: [
-            { who: "Facebook group", href: SOURCES.facebookGroup, label: "Love Burn group", note: "Where people look for campmates or a camp." },
-            { who: "Facebook page", href: SOURCES.facebookPage, label: "@TheLoveBurn" },
-            { who: "Instagram", href: SOURCES.instagram, label: "@theloveburn", note: "Where their latest updates go." },
+            { who: "Join our FB community", href: "https://www.facebook.com/theloveburn", label: "@TheLoveBurn" },
+            { who: "Join our FB group", href: "https://www.facebook.com/groups/loveburngroup", label: "Love Burn group" },
+            { who: "Instagram", href: SOURCES.instagram, label: "@theloveburn" },
             { who: "YouTube", href: SOURCES.youtube, label: "Love Burn channel" },
             {
-              who: "WhatsApp",
+              who: "WhatsApp groups",
               email: "volunteers@theloveburn.com",
-              note: "Groups by zone and interest. Email to ask for the link.",
+              note: "By zone and interest. Email to get the link. Specify which camp or art project you are part of.",
             },
           ],
         },
@@ -107,13 +81,11 @@ export const page: PageDoc = {
     },
   ],
   sources: [
-    { label: "Links to everything, theloveburn.com/links", url: SOURCES.links },
-    { label: "Ticket questions (ticket team hours)", url: SOURCES.ticketQuestions },
     { label: "Contact, theloveburn.com/contact", url: SOURCES.contact },
-    { label: "RV pass request (the social media line)", url: SOURCES.rv },
+    { label: "Links to everything, theloveburn.com/links", url: SOURCES.links },
   ],
   next: [
     { label: "FAQ", href: "/faq" },
-    { label: "File a report", href: "/report" },
+    { label: "Quick links", href: "/links" },
   ],
 };

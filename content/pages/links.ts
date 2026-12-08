@@ -1,25 +1,38 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
+const SIGNUP = "https://signup.com/group/41483544022";
+const RV_FORM = "https://airtable.com/appJecLYmP14QT8pS/shr7fCQA1foUKr1gT";
+const CHILD_FORM = "https://airtable.com/appJecLYmP14QT8pS/shr6A84s5Pni9sTa3";
+const FIRE_CIRCLE = "https://docs.google.com/forms/d/e/1FAIpQLSeyN53YCLPNP0m4hUSQbjEklcilx8cHAgqyUPNGcXLAaMkoqA/viewform";
+const FIRE_PERIMETER = "https://docs.google.com/forms/d/e/1FAIpQLSe8FaBF3UPDekk7R38NadSNDwHBTSkfijjzGw09t4uXn_CC0A/viewform";
+const FLAME_EFFECTS = "https://forms.gle/o5Pi9EDYLVqkJaer5";
+const SOPP_SITE = "https://sites.google.com/theloveburn.com/loveburnsopp/sopp";
+const SPA_PASS = "https://airtable.com/appcWoxRFXu1uoCwY/shrRsLyMdH7CK4qj8";
+const ART_FORM = "https://airtable.com/appZEXWPCFtaKm6NA/pag1ytRqyhwaXdZTE/form";
+const APP_IPHONE = "https://apps.apple.com/us/app/love-burn-miami/id1448575957";
+const APP_ANDROID = "https://play.google.com/store/apps/details?id=com.app.loveburn";
+const FB_NEWBIES = "https://www.facebook.com/groups/8330977950325827/";
+
 // Quick links. The cheat sheet for returning burners.
 export const page: PageDoc = {
   path: "/links",
-  lede: "Been before and just need the link? Everything in one list, and who to write to when your show falls apart.",
+  lede: "Links to everything Love Burn, and who to contact when your show falls apart.",
   grammar: "editorial",
   sections: [
     {
       id: "tickets",
       title: "Tickets and passes",
       blocks: [
-        { t: "p", text: "No tickets at the gate. No refunds. Tickets transfer through the official ticket site only." },
+        { t: "p", text: "No tickets at the gate. No refunds. Tickets are transferable via the official ticketing site." },
         {
           t: "rows",
           items: [
-            { label: "Tickets", line: "The OMG round is on sale.", href: "/tickets", chip: { label: "Open", kind: "open" } },
-            { label: "Parking, RVs and vans", line: "Every vehicle needs a pass. RV passes are by request.", href: "/vehicles" },
-            { label: "Kids", line: "A child ticket for everyone under 18.", href: "/kids" },
-            { label: "Mutant vehicles", line: "Art cars, golf carts and accessibility carts. Register by January 11, 2027.", href: "/mutant-vehicles", chip: { label: "Open", kind: "open" } },
-            { label: "Waiver", line: "Signed before you get in.", href: "/waiver" },
+            { label: "Tickets", line: "The ticket store.", href: SOURCES.store },
+            { label: "RV parking passes", line: "The RV pass request form.", href: RV_FORM },
+            { label: "Mutant vehicles and accessibility carts (DMV)", line: "What counts and how to register.", href: "/mutant-vehicles" },
+            { label: "Children tickets (closed)", line: "Listed as closed. The child ticket request form is still up.", href: CHILD_FORM },
+            { label: "Learn about consent", line: "Ask first, always.", href: "/consent" },
           ],
         },
       ],
@@ -31,18 +44,16 @@ export const page: PageDoc = {
         {
           t: "rows",
           items: [
-            { label: "2027 theme", line: "SHOWTIME! Read the essay.", href: "/theme" },
-            { label: "Theme camps", line: "What is being built for 2027.", href: "/camps" },
-            { label: "Art", line: "The projects coming to the beach.", href: "/art" },
-            { label: "Map", line: "The 2027 map is not out yet. Past maps are here.", href: "/map" },
-            { label: "Workshops and events", line: "The live list is in the Dust app.", href: "/workshops" },
+            { label: "Artists bringing wonder", line: "Art proposals. The form is marked closed for 2027.", href: ART_FORM },
+            { label: "Theme camps", line: "The playhouses being built for 2027.", href: "/camps" },
+            { label: "Read the theme", line: "SHOWTIME!", href: "/theme" },
           ],
         },
         {
           t: "contacts",
           items: [
-            { who: "Need a camp?", href: SOURCES.facebookGroup, label: "Love Burn Facebook group", note: "Where their links page sends people looking for campmates." },
-            { who: "Camps and events", href: SOURCES.dust, label: "Dust app", note: "Camp and event listings, and maps." },
+            { who: "Need campmates or a camp?", href: SOURCES.facebookGroup, label: "Love Burn Facebook group" },
+            { who: "New to burns?", href: FB_NEWBIES, label: "FB Burgin Group for Newbies" },
           ],
         },
       ],
@@ -54,17 +65,10 @@ export const page: PageDoc = {
         {
           t: "theirs",
           text: "Love Burn is built by volunteers! You, me, us, them. Everyone is asked to volunteer at least 4 hours.",
-          by: "Love Burn, links page",
-          href: SOURCES.links,
+          by: "Love Burn",
         },
-        {
-          t: "rows",
-          items: [
-            { label: "Volunteer", line: "Pick your shifts. You need a ticket first.", href: "/volunteer", chip: { label: "Open", kind: "open" } },
-            { label: "Consent and conduct", line: "Ask first, always.", href: "/consent" },
-            { label: "Survival guide", line: "What to pack and what to leave.", href: "/guide" },
-          ],
-        },
+        { t: "p", text: "Placement, LNT, Rangers, Parking, Greeters, Fire Safety, and more." },
+        { t: "cta", items: [{ label: "Sign up to volunteer", href: SIGNUP, kind: "solid" }], note: "This opens SignUp.com." },
       ],
     },
     {
@@ -74,16 +78,16 @@ export const page: PageDoc = {
         {
           t: "rows",
           items: [
-            { label: "Run a theme camp", line: "Registration closed September 30, 2026. Updates only.", href: "/camps/organize", chip: { label: "Closed", kind: "closed" } },
-            { label: "Art grants", line: "2027 proposals are closed.", href: "/art-grants", chip: { label: "Closed", kind: "closed" } },
-            { label: "Fire and flame effects", line: "Fire circle registration, fire performers, fire safety volunteers.", href: "/fire" },
-            { label: "Site operations (SOPP)", line: "Required reading for camp organizers: power, ops, camps.", href: "/sopp" },
+            { label: "Theme camp fire circle registration", line: "Google Form.", href: FIRE_CIRCLE },
+            { label: "Fire performer and fire safety volunteer signup", line: "Google Form.", href: FIRE_PERIMETER },
+            { label: "Submit flame and fire effects", line: "Google Form.", href: FLAME_EFFECTS },
+            { label: "Read SOPP for power, ops and theme camps", line: "Site Operations Program Protocols, on a Google Site.", href: SOPP_SITE },
           ],
         },
         {
           t: "callout",
-          title: "Deliveries",
-          text: "If someone without a ticket and wristband is delivering or collecting anything, an RV included, Love Burn asks for a Service Provider Alliance Temporary Pass Request. One form per delivery and one per pickup. The form is on [their links page](https://theloveburn.com/links).",
+          title: "Deliveries of RVs or anything",
+          text: `If someone without a ticket and a wristband is making a delivery to Love Burn, fill out this form once for every delivery and once for every pickup: [Service Provider Alliance Temporary Pass Request](${SPA_PASS}).`,
         },
       ],
     },
@@ -94,17 +98,14 @@ export const page: PageDoc = {
         {
           t: "theirs",
           text: "Please be very specific and include your phone number, name and pertinent details when emailing any of our leads. There are thousands of participants and only a few of us.",
-          by: "Love Burn, links page",
-          href: SOURCES.links,
+          by: "Love Burn",
         },
         {
           t: "contacts",
           items: [
-            { who: "Tickets", email: "tickets@theloveburn.com", note: "Work days, 11 AM to 11 PM Eastern. Ops and power questions go here too, and get passed on." },
-            { who: "General", email: "volunteers@theloveburn.com" },
-            { who: "Placement", email: "placement@theloveburn.com" },
-            { who: "Art", email: "art@theloveburn.com" },
-            { who: "Mutant vehicles", email: "dmv@theloveburn.com" },
+            { who: "Ticket questions", email: "tickets@theloveburn.com", note: "OPS and power questions: send details here and they will direct to Ops." },
+            { who: "General questions", email: "volunteers@theloveburn.com" },
+            { who: "Placement updates", email: "placement@theloveburn.com" },
           ],
         },
       ],
@@ -120,15 +121,24 @@ export const page: PageDoc = {
             { who: "Facebook group", href: SOURCES.facebookGroup, label: "Love Burn group" },
             { who: "Instagram", href: SOURCES.instagram, label: "@theloveburn" },
             { who: "YouTube", href: SOURCES.youtube, label: "Love Burn channel" },
-            { who: "Dust app", href: SOURCES.dust, label: "dust.events" },
-            { who: "WhatsApp", email: "volunteers@theloveburn.com", note: "Groups by zone and interest. Write for the link, and say which camp or art project you are with." },
+            { who: "WhatsApp community groups", email: "volunteers@theloveburn.com", note: "Groups by zone and interest. Email for the link, and say which camp or art project you are part of." },
           ],
         },
+        { t: "p", text: "Tag your creations. Share your dreams. Join the groups. Build with us." },
+      ],
+    },
+    {
+      id: "apps",
+      title: "Apps",
+      blocks: [
         {
-          t: "theirs",
-          text: "Please avoid asking event questions on social media. The Social Media team does not have ticket or RV info.",
-          by: "Love Burn, RV pass request",
-          href: SOURCES.rv,
+          t: "contacts",
+          items: [
+            { who: "APP DUST. Download this!", href: SOURCES.dust, label: "dust.events" },
+            { who: "App iPhone", href: APP_IPHONE, label: "Love Burn Miami on the App Store" },
+            { who: "App Android", href: APP_ANDROID, label: "Love Burn on Google Play" },
+            { who: "Privacy Policy App", href: "/privacy", label: "Privacy" },
+          ],
         },
       ],
     },

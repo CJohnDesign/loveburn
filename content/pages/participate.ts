@@ -1,14 +1,11 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES, ticket } from "@/lib/facts";
 
-// Take part. Grammar: split stage. One row per way in, each with its state today.
+// Take part. One row per way in, each with the state Love Burn's pages show today.
 export const page: PageDoc = {
   path: "/participate",
-  lede: "You will not attend Love Burn. You participate. Here is every way in, and whether it is open today.",
-  headFacts: [
-    { k: "Asked of everyone", v: "4 volunteer hours" },
-    { k: "States read", v: "December 7, 2026" },
-  ],
+  lede: "You will not attend Love Burn. You participate. Pick your part.",
+  headFacts: [{ k: "Asked of everyone", v: "4 volunteer hours" }],
   grammar: "bands",
   sections: [
     {
@@ -21,55 +18,55 @@ export const page: PageDoc = {
           items: [
             {
               label: "Get a ticket",
-              line: `On sale now. ${ticket.price} ${ticket.priceNote}. Nothing else opens without one.`,
+              line: `On sale now. ${ticket.price} ${ticket.priceNote}. No tickets at the gate.`,
               href: "/tickets",
               chip: { label: "Open", kind: "open" },
             },
             {
               label: "Volunteer",
-              line: "Shifts are open to ticket holders. One 4 hour shift is the ask.",
+              line: "Shifts are open for ticket holders. Everyone is asked for at least 4 hours.",
               href: "/volunteer",
               chip: { label: "Open", kind: "open" },
             },
             {
               label: "Register a mutant vehicle",
-              line: "Art cars and golf carts register with the Love Burn DMV by January 11, 2027. No on-site registration.",
+              line: "Art cars and golf carts apply to the Love Burn DMV by January 11, 2027. No on-site registration.",
               href: "/mutant-vehicles",
               chip: { label: "Open to Jan 11", kind: "open" },
             },
             {
-              label: "Bring your kids",
-              line: "Child ticket requests are open. Prices double after January 1.",
-              href: "/kids",
-              chip: { label: "Open", kind: "open" },
-            },
-            {
-              label: "Spin fire or guard the burn",
-              line: "Fire circle registration for camps, and sign up for fire performers and fire safety volunteers.",
+              label: "Bring your fire magic",
+              line: "Theme camp fire circles, flame effects, fire performers and fire safety volunteers all sign up first.",
               href: "/fire",
             },
             {
               label: "Teach or perform",
-              line: "Workshops, music and talks are gifts, hosted by camps and listed in the Dust app. Connect with a camp to host yours.",
+              line: "Workshops, music and events are gifts. Nobody is paid. Listings live in the Dust app.",
               href: "/workshops",
             },
             {
+              label: "Bring your kids",
+              line: "Nobody under 18 comes in on an adult ticket. Child tickets are by request.",
+              href: "/kids",
+            },
+            {
               label: "Bring art",
-              line: "2027 proposals are closed. The early deadline was July 31, 2026 and the final one September 15, 2026.",
+              line: "2027 art proposals are CLOSED. 429+ came in.",
               href: "/art-grants",
               chip: { label: "Closed", kind: "closed" },
             },
             {
               label: "Run a theme camp",
-              line: "2027 registration closed September 30, 2026. Registered camps can still send updates.",
+              line: "Submissions closed September 30, 2026. Updates only. No new registrations.",
               href: "/camps/organize",
               chip: { label: "Closed", kind: "closed" },
             },
+            {
+              label: "Donate to the art",
+              line: "Give to the art.",
+              href: "/donate",
+            },
           ],
-        },
-        {
-          t: "unknown",
-          text: "Love Burn has not said when art proposals and theme camp registration open for 2028.",
         },
       ],
     },
@@ -82,52 +79,48 @@ export const page: PageDoc = {
           t: "theirs",
           text: "The first suggestion we offer is to change your mindset. You will not “attend” a burn, but rather, you do “participate.” Doesn’t that just feel better.",
           by: "Love Burn, ticket questions",
-          href: SOURCES.ticketQuestions,
         },
         {
-          t: "p",
-          text: [
-            "Nothing is for sale and nobody is paid to entertain you. The camps, the art, the workshops and the people at the gate are all participants who showed up early.",
-            "So bring something: a skill, a snack to share, a costume, four hours of your weekend.",
-          ],
+          t: "theirs",
+          text: "Love Burn is built by volunteers! You, me, us, them. Everyone is asked to volunteer at least 4 hours.",
+          by: "Love Burn, links to everything",
         },
       ],
     },
     {
       id: "small",
-      title: "Small ways count",
+      title: "Find your people",
       band: "paper",
       blocks: [
         {
           t: "list",
           items: [
-            "Looking for campmates or a camp? Love Burn points people to its [Facebook group](https://www.facebook.com/groups/loveburngroup).",
-            "No camp? Open Camping exists, with volunteers to help you settle in.",
-            "Pack out everything you bring. See [Leave no trace](/leave-no-trace).",
+            "Need campmates or a camp? Ask in the [Love Burn Facebook group](https://www.facebook.com/groups/loveburngroup).",
+            "WhatsApp groups run by zone and interest. Email [volunteers@theloveburn.com](mailto:volunteers@theloveburn.com) for the link and say which camp or art project you are part of.",
             "Ask first, always. See [Consent and conduct](/consent).",
-            "Give to the art fund. See [Donate to the art](/donate).",
           ],
         },
       ],
     },
     {
       id: "help",
-      title: "Who to ask",
+      title: "Who to contact when your show falls apart",
       band: "night",
       blocks: [
         {
           t: "contacts",
           items: [
-            { who: "Tickets", email: "tickets@theloveburn.com", note: "Work days from 11 AM to 11 PM Eastern." },
-            { who: "Volunteering", email: "volunteers@theloveburn.com" },
+            { who: "Ticket questions", email: "tickets@theloveburn.com" },
+            { who: "General questions", email: "volunteers@theloveburn.com" },
+            { who: "Placement updates", email: "placement@theloveburn.com" },
             { who: "Art", email: "art@theloveburn.com" },
-            { who: "Camp placement", email: "placement@theloveburn.com" },
             { who: "Mutant vehicles", email: "dmv@theloveburn.com" },
+            { who: "Ops and power", email: "tickets@theloveburn.com", note: "Send details and they will direct them to Ops." },
           ],
         },
         {
           t: "p",
-          text: "Be specific and include your name and phone number. In their words, there are thousands of participants and only a few of them.",
+          text: "Be very specific. Include your phone number, name and the details. There are thousands of participants and only a few of us.",
         },
       ],
     },
@@ -140,7 +133,6 @@ export const page: PageDoc = {
     { label: "Theme camp info", url: SOURCES.camps },
     { label: "Mutant vehicles (DMV)", url: SOURCES.dmv },
     { label: "Workshops", url: SOURCES.workshops },
-    { label: "Research notes, with the poster deadlines", url: SOURCES.research },
   ],
   next: [
     { label: "Volunteer", href: "/volunteer" },

@@ -4,7 +4,8 @@ import { SOURCES } from "@/lib/facts";
 // Kids. Child ticket prices and deadlines, the rules for minors, Kidsville.
 export const page: PageDoc = {
   path: "/kids",
-  lede: "Kids are welcome, with their own approved child ticket and a parent beside them the whole time.",
+  lede: "Kids are welcome, with their own child ticket and a parent beside them the whole time.",
+  cta: { label: "Child ticket request form", href: "https://airtable.com/appJecLYmP14QT8pS/shr6A84s5Pni9sTa3", kind: "solid" },
   chip: { label: "Requests open", kind: "open" },
   headFacts: [
     { k: "Under 13", v: "$50" },
@@ -21,7 +22,6 @@ export const page: PageDoc = {
           t: "theirs",
           text: "If your child is under 18, they may not attend Love Burn using an adult ticket.",
           by: "Love Burn, child ticket form",
-          href: SOURCES.children,
         },
         {
           t: "cards",
@@ -32,11 +32,7 @@ export const page: PageDoc = {
         },
         {
           t: "p",
-          text: "Prices double after January 1. Their ticket page gives the full range as “between $50 to $200 depending on age and when you apply”.",
-        },
-        {
-          t: "unknown",
-          text: "The form names “under 13” and “14 to 17”. It does not say what a 13-year-old pays. Ask the ticket team before you apply.",
+          text: "Prices double after January 1. Child tickets run between $50 to $200 depending on age and when you apply.",
         },
       ],
     },
@@ -48,7 +44,7 @@ export const page: PageDoc = {
           t: "steps",
           items: [
             { title: "Buy your own ticket first", text: "A parent or legal guardian must hold an adult ticket. See [Tickets](/tickets)." },
-            { title: "Send the child ticket request", text: "It is a form on the official site. Apply early: they need an accurate count to prepare." },
+            { title: "Send the child ticket request", text: "Children must be pre-registered with the request form." },
             { title: "Sign the waiver for them", text: "Parents and legal guardians sign on behalf of anyone under 18." },
             {
               title: "Pack their ID",
@@ -58,8 +54,8 @@ export const page: PageDoc = {
         },
         {
           t: "cta",
-          items: [{ label: "Child ticket request on the official site", href: SOURCES.children, kind: "solid" }],
-          note: "This opens a form run by Love Burn. Their quick links page marks child tickets “(closed)”, but the form was live with prices on December 7, 2026.",
+          items: [{ label: "Child ticket request form", href: "https://airtable.com/appJecLYmP14QT8pS/shr6A84s5Pni9sTa3", kind: "solid" }],
+          note: "This opens the Love Burn form on Airtable. The form is open. [Quick links](/links) still lists child tickets as closed.",
         },
       ],
     },
@@ -80,26 +76,20 @@ export const page: PageDoc = {
           t: "theirs",
           text: "Prepare to be with your under 18 child during the entire event by practicing Responsible Parenting.",
           by: "Love Burn, survival guide",
-          href: SOURCES.survival,
-        },
-        {
-          t: "p",
-          text: "Their tip: find friends ahead of time who will share the parenting with you, so everyone gets a break.",
         },
       ],
     },
     {
       id: "kidsville",
       title: "Kidsville",
+      fold: true,
       blocks: [
         {
           t: "p",
           text: [
             "Kidsville is the volunteer department that runs kids activities every day of the burn. Last year kids got a t-shirt and a goodie bag.",
-            "Camps mark themselves as everyone-welcome or adult-focused, so you can tell which doors are open to your family.",
           ],
         },
-        { t: "unknown", text: "The 2027 Kidsville schedule and location are not out yet." },
       ],
     },
     {

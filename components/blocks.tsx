@@ -3,6 +3,7 @@ import { Fragment } from "react";
 import type { Block, Chip, Rich, Cta } from "@/lib/content";
 import { Photo } from "@/components/photo";
 import { Arrow } from "@/components/mark";
+import { LIVE } from "@/lib/live";
 import { Embed } from "@/components/embed";
 import { ConceptForm } from "@/components/concept-form";
 import { IntakeForm } from "@/components/intake-form";
@@ -221,9 +222,11 @@ function BlockView({ b }: { b: Block }) {
                   {next && <span className="chip chip-next">Next</span>}
                   {past && <span className="chip chip-closed">Passed</span>}
                   {d.what}{" "}
-                  <a className="src" href={d.source} rel="noopener">
-                    Source
-                  </a>
+                  {!LIVE && (
+                    <a className="src" href={d.source} rel="noopener">
+                      Source
+                    </a>
+                  )}
                 </p>
               </li>
             );
@@ -281,7 +284,7 @@ function BlockView({ b }: { b: Block }) {
           {b.items.map((p) => (
             <figure key={p.name}>
               <Photo name={p.name} alt={p.alt} sizes="(max-width: 640px) 90vw, 30vw" />
-              <figcaption className="strip-note">{p.credit ?? "Photo: theloveburn.com. Credit pending."}</figcaption>
+              {(p.credit || !LIVE) && <figcaption className="strip-note">{p.credit ?? "Photo: theloveburn.com. Credit pending."}</figcaption>}
             </figure>
           ))}
         </div>
@@ -311,9 +314,11 @@ function BlockView({ b }: { b: Block }) {
               <dt>{n.value}</dt>
               <dd>
                 {n.label}
-                <a className="src" href={n.source} rel="noopener">
-                  Source
-                </a>
+                {!LIVE && (
+                  <a className="src" href={n.source} rel="noopener">
+                    Source
+                  </a>
+                )}
               </dd>
             </div>
           ))}

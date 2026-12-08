@@ -1,22 +1,17 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
-// Sound. One policy is in print, and it is last year's. Labeled as such.
+// Sound. The policy printed in the volunteer handbook, and what follows a warning.
 export const page: PageDoc = {
   path: "/sound",
-  lede: "Love Burn is loud, in a public park, in a major city. Here is the one sound policy in print, and what happens when a camp ignores it.",
+  lede: "Love Burn is loud, in a public park, in a major city. Quiet hours are 3 AM to 10 AM.",
   hero: { name: "dome-fire-line", alt: "A DJ under a geodesic dome with a line of flames burning along the front of the booth." },
   grammar: "editorial",
   sections: [
     {
       id: "policy",
-      title: "The policy in print",
+      title: "The sound policy",
       blocks: [
-        {
-          t: "callout",
-          title: "2026 policy",
-          text: "As printed in the 2027 volunteer handbook, where it is still labeled 2026. Treat it as the working rule until a 2027 version is out.",
-        },
         {
           t: "facts",
           rows: [
@@ -25,53 +20,35 @@ export const page: PageDoc = {
             { k: "Warnings", v: "Two. Then the sound is unplugged." },
           ],
         },
-        { t: "unknown", text: "The 2027 sound policy, and the limits for small and large sound camps." },
+        {
+          t: "p",
+          text: "From the [volunteer handbook](/volunteer/handbook), where the policy is labeled 2026. Failure to follow the Sound policy is among the grounds for removal. See [Consent and conduct](/consent).",
+        },
       ],
     },
     {
       id: "classes",
       title: "Sound classes for camps",
+      fold: true,
       blocks: [
-        { t: "p", text: "Theme camps register with a sound class. Pick honestly, because it sticks." },
         {
           t: "theirs",
           text: "Also, you can NOT change from a Small Sound Camp to Large Sound after approval.",
           by: "Love Burn, theme camp updates",
-          href: SOURCES.campUpdates,
         },
-        { t: "unknown", text: "How Small, mid-size and Large are defined, and where each class is placed on the 2027 map." },
         { t: "p", text: "Camp organizers: the rest is on [Run a theme camp](/camps/organize) and in the [SOPP](/sopp)." },
-      ],
-    },
-    {
-      id: "after",
-      title: "After a warning",
-      blocks: [
-        {
-          t: "steps",
-          items: [
-            { title: "First warning", text: "One of two." },
-            { title: "Second warning", text: "The last one." },
-            { title: "Unplugged", text: "The handbook’s words: two warnings, then unplugged." },
-          ],
-        },
-        {
-          t: "p",
-          text: "It can go further. The code of conduct lists failure to follow the Sound policy among the grounds for removal, at the discretion of production. See [Consent and conduct](/consent).",
-        },
       ],
     },
     {
       id: "sleep",
       title: "If you want to sleep",
+      fold: true,
       blocks: [
         {
           t: "theirs",
           text: "EARPLUGS or Ear Muffs (for visits to the dance camps, foam ones for sleeping)",
           by: "Love Burn, survival guide packing list",
-          href: SOURCES.survival,
         },
-        { t: "p", text: "Pack both. A sleep mask is on their list too." },
       ],
     },
   ],

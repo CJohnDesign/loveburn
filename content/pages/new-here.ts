@@ -6,7 +6,7 @@ import { SOURCES, event, ticket } from "@/lib/facts";
 // happens on day one, where do I camp.
 export const page: PageDoc = {
   path: "/new-here",
-  lede: "Camping, art and fire on a beach in Miami, built by the people who come.",
+  lede: "A beachfront camping event built by Burners for Burners. Not a festival.",
   hero: { name: "fire-spinner", alt: "A fire spinner at night, the flames drawn into rings of light by a long exposure." },
   cta: { label: "Get tickets", href: "/tickets" },
   essentials: ["Not a festival.", "Nothing is for sale.", "Bring everything you need.", "Give 4 hours.", "Leave no trace."],
@@ -24,13 +24,13 @@ export const page: PageDoc = {
       band: "paper",
       image: { name: "jellyfish", alt: "A tall jellyfish sculpture made of hanging strands of colored light, with people standing under it." },
       blocks: [
-        { t: "theirs", text: event.what, by: "Love Burn, home page", href: SOURCES.home },
+        { t: "theirs", text: event.what, by: "Love Burn" },
         {
           t: "p",
           text: [
-            "You camp for the whole stay. People build theme camps, art, art cars and stages, and then give them away for the weekend: classes, music, food, a place to sit. Nobody is paid and nothing is for sale.",
-            `Their mission is one line: “${event.mission}”`,
-            `${event.status} It is inspired by the [10 Principles](/principles), plus two of its own.`,
+            "An annual beachfront camping event, developed by Burners for Burners and run by volunteers. Bring everything you need for the entire stay.",
+            `The mission: “${event.mission}”`,
+            "Love Burn is no longer affiliated in any way with Burning Man Project as of 2024. It is inspired by the [10 Principles](/principles).",
           ],
         },
       ],
@@ -45,16 +45,14 @@ export const page: PageDoc = {
           t: "theirs",
           text: "Love Burn is NOT a festival. Don’t call it that. Just call it a burn, an event, a community gathering, the most amazing experience in the galaxy, or even a social experiment.",
           by: "Love Burn, ticket questions",
-          href: SOURCES.ticketQuestions,
         },
         {
           t: "list",
           items: [
-            "**No vendors.** No food, beer or anything else for sale. The one exception is ice, and it is cash.",
-            "**No paid acts.** Workshops, music and talks are gifts from camps. See [Workshops and events](/workshops).",
-            "**No spectators.** Their line: “You will not ‘attend’ a burn, but rather, you do ‘participate.’”",
-            "**No animals.** The park does not allow them. Service animals only.",
-            "**No tickets at the gate, and no refunds.**",
+            "**No vendors. No animals. No whiners.**",
+            "**No paid acts.** Nobody is paid to teach, play or speak. See [Workshops and events](/workshops).",
+            "**No spectators.** “You will not ‘attend’ a burn, but rather, you do ‘participate.’”",
+            "**No tickets sold at the door. No refunds.**",
           ],
         },
       ],
@@ -66,7 +64,7 @@ export const page: PageDoc = {
       blocks: [
         {
           t: "p",
-          text: "Anyone may be part of it. It suits you if these sound fine:",
+          text: "You will be fine if these sound fine:",
         },
         {
           t: "list",
@@ -75,7 +73,7 @@ export const page: PageDoc = {
             "You give at least 4 hours. Everyone is asked to [volunteer](/volunteer) one shift.",
             "You ask first. A hug, a photo, a costume, a climb on the art. See [Consent and conduct](/consent).",
             "You take it all home. There are no trash cans. See [Leave no trace](/leave-no-trace).",
-            "You are fine with Florida: mosquitoes, no-see-ums, wind most days and a good chance of rain.",
+            "You are fine with Florida: serious mosquitoes, sand fleas, no-see-ums and strong winds daily.",
           ],
         },
         {
@@ -95,30 +93,29 @@ export const page: PageDoc = {
             {
               k: "Adult ticket",
               v: `${ticket.price} (${ticket.breakdown})`,
-              note: `The ${ticket.round}, on sale now. Sales tax is added at checkout. Price read ${ticket.readOn}.`,
+              note: `The ${ticket.round}, on sale now. Sales tax is added at checkout.`,
             },
             {
               k: "Car parking",
               v: "$165.64 ($150.00 + $15.64 fee)",
-              note: "Only if you drive in. Every vehicle needs a pass. The price goes up in January.",
+              note: "Every vehicle requires a parking pass. The price goes up in January.",
             },
             {
               k: "RV or van",
               v: "$195, $295 or $395 by length, plus tax and fees",
-              note: "For anything you sleep in or anything bigger than a car. By request. See [Parking, RVs and vans](/vehicles).",
+              note: "By request. See [Parking, RVs and vans](/vehicles).",
             },
             {
               k: "Kids",
               v: "$50 under 13, $100 for ages 14 to 17",
               note: "Prices double after January 1. By request, after you have your own ticket.",
             },
-            { k: "On site", v: "Cash for ice. Small bills.", note: "Nothing else is sold." },
             { k: "Your time", v: "4 volunteer hours" },
           ],
         },
         {
           t: "p",
-          text: "Then your own camping gear, food and water, and the trip. The airports are Miami (14 miles) and Fort Lauderdale (30 miles). See [Getting there](/getting-there).",
+          text: "Flying? Miami airport is 14 miles away and Fort Lauderdale is 30. See [Getting there](/getting-there).",
         },
         { t: "cta", items: [{ label: "See tickets", href: "/tickets", kind: "primary" }] },
       ],
@@ -131,20 +128,19 @@ export const page: PageDoc = {
         {
           t: "steps",
           items: [
-            { title: "Arrive Thursday", text: "General entry begins Thursday, February 11 at 10 AM Eastern. Earlier than that needs approval ahead of time." },
+            {
+              title: "Arrive Thursday",
+              text: "General entry begins Thursday, February 11 at 10 AM Eastern. Early arrival must be pre-approved. Arrive before Placement closes: see the [gate hours](/schedule).",
+            },
             {
               title: "Check in",
               text: "Ticket, legal photo ID and signed waiver. The names must match. You get a wristband, and it stays on.",
             },
             { title: "Make camp", text: "Tents are the default. Bring big stakes: strong winds are common daily." },
-            { title: "Wander", text: "Bikes are welcome and the site is flat. Light yourself up at night. Their words: “don't be a darkwad”." },
-            { title: "Do your shift", text: "Pick it before you come. It is the fastest way to meet people." },
-            { title: "Be gone by Monday", text: "Everyone is off site by Monday, February 15 at 5 PM Eastern, with everything they brought." },
+            { title: "Wander", text: "Decorated bikes are welcome. Bring blinky stuff: “don't be a darkwad”." },
+            { title: "Do your shift", text: "Everyone is asked to volunteer at least 4 hours. Have your ticket in hand, then [pick a shift](/volunteer)." },
+            { title: "Be gone by Monday", text: "Finish your pack up and load your vehicle by 5 PM Monday, February 15." },
           ],
-        },
-        {
-          t: "unknown",
-          text: "Burn nights and the daily schedule for 2027 are not out yet. What is known is on [Dates and schedule](/schedule).",
         },
       ],
     },
@@ -156,8 +152,8 @@ export const page: PageDoc = {
         {
           t: "p",
           text: [
-            "You do not need to be in a theme camp. Open Camping is for people without one, and volunteers called Open Camping Maestros help there.",
-            "If you want campmates, Love Burn points people to its Facebook group. That is where camps look for members today.",
+            "No theme camp? Open Camping is for you, and Open Camping Maestros help there.",
+            "Need campmates or a camp? Ask in the Facebook group. New to burns? There is a Facebook group for newbies too.",
           ],
         },
         {
@@ -165,6 +161,8 @@ export const page: PageDoc = {
           items: [
             { label: "About theme camps", href: "/camps", kind: "solid" },
             { label: "Find campmates on Facebook", href: SOURCES.facebookGroup, kind: "outline" },
+            { label: "FB group for newbies", href: "https://www.facebook.com/groups/8330977950325827/", kind: "outline" },
+            { label: "Love Burn on Facebook", href: "https://www.facebook.com/theloveburn", kind: "outline" },
           ],
         },
       ],

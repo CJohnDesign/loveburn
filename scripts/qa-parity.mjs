@@ -21,8 +21,8 @@ const SKIP = [
   [/app\.completecoursecreator\.com/, 'stray GoHighLevel login link in their footer, not Love Burn content'],
   [/ones\.so/, 'stray "." link in their footer'],
   [/theloveburn\.com\/workshopsubmission/, '404 on their site today'],
+  [/tickets\.theloveburn\.com\/ice27/, 'their ice link dead-ends at their home page; ours says "opening soon" as their ticket page does'],
   [/instagram\.com\/theloveburn\/embed/, 'Instagram feed frame; the same profile is linked'],
-  [/assets\.cdn\.filesafe\.space|storage\.googleapis\.com\/msgsndr\/.*\.(png|jpe?g)$/, 'full-size image on their file host; the same image is shown from this site'],
   [/burningman\.org/, null], // kept, see below (null = not skipped)
 ].filter(s => s[1]);
 
@@ -46,6 +46,8 @@ export function norm(u) {
   if (host === 'docs.google.com' && path.includes('/forms/')) return 'gform:' + path.replace(/\/viewform$/, '');
   if (host === 'drive.google.com') return 'drive:' + path.replace(/\/view$/, '');
   if (host === 'dust.events') return 'dust:';
+  // Their Starlog 5 to 9 links use a host that answers 502 today; the same letters open from the other host.
+  if (host === 'beta.services.msgsndr.com' || host === 'services.leadconnectorhq.com') return 'ghl-mail:' + path;
   return host + path;
 }
 
@@ -60,6 +62,11 @@ const add = (url, from, kind) => {
   if (!theirs.has(k)) theirs.set(k, { url, on: new Set(), kind });
   theirs.get(k).on.add(from);
 };
+// Seen by eye, not by the crawler: a native GoHighLevel form on their /newsletters page
+// ("Get Updates or Have Questions?"). The same form is framed on /news.
+add('https://api.leadconnectorhq.com/widget/form/c0fksYxLa8lvzvY1Gjzp', '/newsletters', 'form');
+// Their gate hours page opens this file from a button the link reader does not see.
+add('https://files.leadconnectorhq.com/file/6b16f2fd69ff568166569d62/draft-love-burn-2027-arrival-guide.png', '/gatehours', 'file');
 for (const [p, row] of Object.entries(crawl)) {
   if (row.location) add(row.location, p, 'redirect');
   for (const l of row.links || []) add(l.href, p, 'link');
@@ -70,6 +77,8 @@ for (const [p, row] of Object.entries(crawl)) {
 // 2. What this site points at: every href and frame address in the served HTML of every page.
 const ours = new Map(); // norm -> Set(our paths)
 const appLinks = [];
+const selfLinks = []; // links to theloveburn.com itself: fine on the concept preview (sources), wrong once this IS theloveburn.com
+let live = false;
 const pages = sm.pages.map(p => p.path);
 const status = {};
 for (const p of pages) {
@@ -77,8 +86,10 @@ for (const p of pages) {
   status[p] = r.status;
   const html = await r.text();
   const found = [...html.matchAll(/(?:href|src|data-src)="([^"]+)"/g)].map(m => m[1].replace(/&amp;/g, '&'));
+  if (p === '/') live = !/Redesign concept/.test(html);
   for (const u of found) {
     if (/^\/(start|my|admin|auth|api)(\/|$|\?)/.test(u)) appLinks.push(`${p} -> ${u}`);
+    if (/^https?:\/\/(www\.)?theloveburn\.com/.test(u) && !/href="[^"]*"[^>]*rel="canonical"/.test('') && !new RegExp(`<(link|meta)[^>]+${u.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(html)) selfLinks.push(`${p} -> ${u}`);
     const abs = u.startsWith('/files/') ? u : u;
     const k = u.startsWith('/') ? u : norm(abs);
     if (!ours.has(k)) ours.set(k, new Set());
@@ -108,7 +119,7 @@ for (const [p, row] of Object.entries(crawl)) {
 const missing = targets.filter(t => t.status === 'MISSING');
 const badPaths = paths.filter(p => p.ours !== 200);
 const badPages = Object.entries(status).filter(([, s]) => s !== 200);
-const out = { base: BASE, at: new Date().toISOString(), summary: { theirPaths: paths.length, pathsOk: paths.length - badPaths.length, targets: targets.length, present: targets.filter(t => t.status.startsWith('present')).length, leftOut: targets.filter(t => t.status === 'left out on purpose').length, missing: missing.length, ourPages: pages.length, ourPagesOk: pages.length - badPages.length, appLinks: appLinks.length }, paths, targets, appLinks };
+const out = { base: BASE, at: new Date().toISOString(), summary: { theirPaths: paths.length, pathsOk: paths.length - badPaths.length, targets: targets.length, present: targets.filter(t => t.status.startsWith('present')).length, leftOut: targets.filter(t => t.status === 'left out on purpose').length, missing: missing.length, ourPages: pages.length, ourPagesOk: pages.length - badPages.length, appLinks: appLinks.length, live, selfLinks: selfLinks.length }, paths, targets, appLinks, selfLinks };
 fs.mkdirSync(OUT.replace(/\/[^/]+$/, ''), { recursive: true });
 fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
 
@@ -118,7 +129,10 @@ for (const p of badPaths) console.log(`  FAIL ${p.path} -> ${p.ours} (${p.lands}
 console.log(`their outbound targets on this site: ${out.summary.present}/${targets.length} present, ${out.summary.leftOut} left out on purpose, ${missing.length} missing`);
 for (const t of missing) console.log(`  MISSING ${t.url}  [${t.kind}, their ${t.theirPages.join(' ')}]`);
 console.log(`our pages 200: ${out.summary.ourPagesOk}/${pages.length}`);
+console.log(`mode: ${live ? 'LIVE (SITE_LIVE=1)' : 'concept preview'}`);
+console.log(`links back to theloveburn.com in page bodies: ${selfLinks.length}${live ? '' : ' (allowed on the preview: source notes and the concept line)'}`);
+if (live) for (const a of selfLinks.slice(0, 20)) console.log('  SELF LINK ' + a);
 console.log(`public links into the app (/start, /my, /admin, /auth, /api): ${appLinks.length}`);
 for (const a of appLinks) console.log('  APP LINK ' + a);
 if (process.env.VERBOSE) for (const p of paths) console.log(`  ${p.path} -> ${p.lands} ${p.ours}`);
-process.exit(missing.length || badPaths.length || appLinks.length || badPages.length ? 1 : 0);
+process.exit(missing.length || badPaths.length || appLinks.length || badPages.length || (live && selfLinks.length) ? 1 : 0);

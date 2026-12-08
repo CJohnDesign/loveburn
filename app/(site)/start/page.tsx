@@ -1,11 +1,15 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Mark } from "@/components/mark";
+import { notFound } from "next/navigation";
 import { kinds } from "@/lib/intake";
+import { LIVE } from "@/lib/live";
 
 export const metadata: Metadata = { title: "Get started", description: "Volunteer, register a theme camp, apply for an art grant, get the newsletter or ask a question." };
 
 export default function Start() {
+  // Phase 2 demo. Off the real site until the org chooses it.
+  if (LIVE) notFound();
   return (
     <>
       <section className="page-head band-night">

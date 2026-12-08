@@ -9,7 +9,7 @@ Card LB-1, written 2026-12-07. Source of truth: `lib/sitemap.json` (this file's 
 - **Nine top items and a second list of 22 become five groups** and one button: The burn, Tickets, Take part, Guide, About, and Get tickets.
 - **Labels go where they say.** Every menu item has its own page. Nothing called FAQ opens the contact page.
 - **URLs are plain words with no year or auto-generated slug.** `/themecamp2026` becomes `/camps/organize`. `/donation-998281` becomes `/donate`.
-- **Third-party embeds and redirects become pages.** Airtable directories, the Drive handbook, the login-walled SOPP site and Google maps all get a readable page. Forms move into the app in LB-3; until then the page links out.
+- **Third-party embeds and redirects become pages.** Airtable directories, the Drive handbook, the SOPP site and Google maps all get a readable page. Since LB-5 every form and directory is the same one their site uses today (Airtable, Google Forms, SignUp.com, TicketSpice, PayPal), linked or embedded. Our own forms are the optional phase 2, off the public path.
 - **One primary action.** Every "Get tickets" button goes to `/tickets`. Only that page links out to the ticket store.
 - **Every old path redirects** to its new home (table at the end), so nothing the community has bookmarked breaks.
 
@@ -112,7 +112,7 @@ Who runs it, how it is run, where the money goes.
 
 ## Every current path and its new home
 
-All 59 paths found on the current site, including redirects and the six that are 404 today. These become permanent redirects when the concept is ever put on the real domain.
+All 66 paths found on the current site (59 in LB-1, 7 more in the LB-5 crawl), including redirects and the ones that are 404 today. Every one is live as a redirect now, on the preview too: the table is `lib/redirects.json`, read by `next.config.mjs`. Paths with capital letters are lower-cased first (`proxy.ts`). They are temporary redirects until a week after go-live, see [GO-LIVE.md](GO-LIVE.md). `node scripts/qa-parity.mjs` tests each one.
 
 | Current path | What it is today | New home |
 |---|---|---|
@@ -143,7 +143,7 @@ All 59 paths found on the current site, including redirects and the six that are
 | `/discountapp` | Low income ticket request | /tickets/low-income |
 | `/rv` | Redirect to an Airtable RV form | /vehicles |
 | `/pumpouts` | Redirect to a second TicketSpice page | /vehicles |
-| `/ice` | Redirects home (dead end) | /guide |
+| `/ice` | Redirects to the ticket site, which sends it home (dead end) | /guide |
 | `/map` | Maps, past years first | /map |
 | `/zonemap`, `/2026map`, `/earthmap` | Redirects to a PNG and Google My Maps | /map |
 | `/fulldisclosure` | Finances | /finances |
@@ -155,7 +155,7 @@ All 59 paths found on the current site, including redirects and the six that are
 | `/videos` | Video archive | /media |
 | `/feedback` | Redirect to an Airtable form | /feedback |
 | `/firecircle`, `/fireperimeter` | Redirects to Google Forms | /fire |
-| `/sopp` | Redirect to a Google Site behind a login | /sopp |
+| `/sopp` | Redirect to their theme camp page since 2026-12-07 (was a Google Site behind a login) | /sopp |
 | `/waiver` | Redirect to a PDF | /waiver |
 | `/lnt` | Redirect to a Google Site, not in the menu | /leave-no-trace |
 | `/privacy_policy` | 2021 app privacy template | /privacy |
@@ -164,5 +164,10 @@ All 59 paths found on the current site, including redirects and the six that are
 | `/archive`, `/2026` | 404 | /history |
 | `/sound` | 404 | /sound |
 | `/accessibility` | 404 | /accessibility |
+| `/gatehours` | Gate, placement, shuttle and wristband hours (new on 2026-12-07) | /schedule |
+| `/dmvapp` | Redirect to the Airtable DMV application | /mutant-vehicles |
+| `/vol` | Redirect to /signup (printed on the arrival guide) | /volunteer |
+| `/workshopsubmission` | 404, still linked from /music | /workshops |
+| `/ThemeCamps`, `/DMV`, `/RV`, `/SOPP` | Capitalised forms their own pages link | the same homes as the lower-case paths |
 
 Also kept as links out, not pages: the TicketSpice store (`tickets.theloveburn.com/2027`), the Ranger report site (`tickets.loveburnrangers.org`), the Dust app, and their social channels.

@@ -4,14 +4,14 @@ import { SOURCES } from "@/lib/facts";
 // Art grants. What gets funded, deadlines, counts by year, support beyond cash.
 export const page: PageDoc = {
   path: "/art-grants",
-  lede: "2027 art proposals are closed. 429+ came in, and the Art Committee has reviewed them.",
+  lede: "Love Burn 2027 art applications are now CLOSED. We received 429+ art proposals.",
   chip: { label: "Closed for 2027", kind: "closed" },
   headFacts: [
     { k: "Proposals for 2027", v: "429+" },
     { k: "Early deadline", v: "July 31, 2026" },
     { k: "Final deadline", v: "September 15, 2026" },
   ],
-  gallery: {"title": "The call is out", "kicker": "Their 2027 poster", "items": [{"name": "poster-calling-artists", "alt": "The Love Burn 2027 SHOWTIME! Calling Artists poster: submit interactive art proposals, with deadlines and a photo of a lit ring sculpture.", "caption": "Calling Artists poster by Love Burn, 2027. For the dates, trust the text on this page."}, {"name": "art-awarded", "alt": "Four photos of funded art: a fire sculpture, a flaming figure, a unicorn of light and a striped tent with a band.", "caption": "Interactive art awarded, their collage. Photo: theloveburn.com. No credit shown."}]},
+  gallery: {"title": "The call is out", "kicker": "The 2027 poster", "items": [{"name": "poster-calling-artists", "alt": "The Love Burn 2027 SHOWTIME! Calling Artists poster: submit interactive art proposals, with deadlines and a photo of a lit ring sculpture.", "caption": "Calling Artists poster, Love Burn 2027."}, {"name": "art-awarded", "alt": "Four photos of funded art: a fire sculpture, a flaming figure, a unicorn of light and a striped tent with a band.", "caption": "Interactive art awarded."}]},
   grammar: "editorial",
   sections: [
     {
@@ -20,7 +20,7 @@ export const page: PageDoc = {
       blocks: [
         {
           t: "p",
-          text: "Love Burn's mission is to grow a happy, prosperous community that encourages small to large-scale interactive art. They ask three questions of every proposal.",
+          text: "We love interactive art! Our mission: grow a happy, prosperous community that encourages small to large-scale interactive art.",
         },
         {
           t: "facts",
@@ -33,7 +33,7 @@ export const page: PageDoc = {
         {
           t: "callout",
           title: "2027 leans toward performance",
-          text: "The theme is SHOWTIME!, and Love Burn says it is “setting aside a much-larger percentage of the art grants this year to help performance groups and live acts attend.” See the [2027 theme](/theme).",
+          text: "“Love Burn will be setting aside a much-larger percentage of the art grants this year to help performance groups and live acts attend.” See the [2027 theme](/theme).",
         },
       ],
     },
@@ -46,32 +46,25 @@ export const page: PageDoc = {
           rows: [
             { k: "Early deadline", v: "July 31, 2026", note: "Passed." },
             { k: "Final deadline", v: "September 15, 2026", note: "Passed." },
-            { k: "Status", v: "Applications closed. Offers go out by email from the Art Committee." },
+            { k: "Status", v: "CLOSED. The Art Committee reviewed the hundreds of proposals. Offers come by official email Offer Notice." },
           ],
-        },
-        {
-          t: "unknown",
-          text: "Love Burn has not said when proposals open for 2028. The proposal form stays on the official site, marked closed.",
         },
         {
           t: "cta",
-          items: [
-            { label: "Proposal page on the official site", href: SOURCES.artProposals, kind: "outline" },
-            { label: "Try the concept proposal form", href: "/start/art-grant", kind: "outline" },
-          ],
-          note: "Closed for 2027. Linked so you know where it will reopen. The concept form shows how a round could work here: it saves to the concept's database and reaches nobody at Love Burn.",
+          items: [{ label: "2027 art proposals: CLOSED", href: "https://airtable.com/appZEXWPCFtaKm6NA/pag1ytRqyhwaXdZTE/form", kind: "outline" }],
+          note: "The proposal form is on Airtable. Need help? Email the Art Lead at [art@theloveburn.com](mailto:art@theloveburn.com).",
         },
       ],
     },
     {
       id: "rule",
       title: "The one rule about offers",
+      fold: true,
       blocks: [
         {
           t: "theirs",
           text: "Even if you have communicated at great length with any Love Burn Event Organizer(s), no offer is valid on any grant amount, size, placement or approval until it has been submitted as an application on this website and then is thoroughly reviewed, approved and offered via an official email Offer Notice by the official Art Committee. There are no exceptions to the rule.",
           by: "Love Burn, art submissions",
-          href: SOURCES.art,
         },
       ],
     },
@@ -83,14 +76,13 @@ export const page: PageDoc = {
           t: "theirs",
           text: "In addition to providing Art Grants, we provide artists with additional support including propane, power, heavy equipment, transportation, food, tools, tickets, and even extra labor.",
           by: "Prosperity, Founder of Love Burn",
-          href: SOURCES.finances,
         },
         {
           t: "list",
           items: [
             "Artist Sponsor codes go by email to approved proposals. One code buys one entry ticket. It does not include parking, and it must be redeemed before event week.",
             "For 2027 artist tickets and general tickets cost the same, so artists can focus on their art.",
-            "Need heavy equipment? Asking is the first step and does not guarantee access. Their request form said “coming soon” on December 7, 2026. See [Run a theme camp](/camps/organize).",
+            "Need heavy equipment? The request form is coming soon. See [Run a theme camp](/camps/organize#heavy).",
           ],
         },
       ],
@@ -102,19 +94,19 @@ export const page: PageDoc = {
         {
           t: "numbers",
           items: [
-            { value: "1,000", label: "projects granted, out of more than 1,584 proposals", source: SOURCES.finances },
-            { value: "$1.42M", label: "in art grant value, cash and tickets, to 210 artists in the 2024 report", source: SOURCES.report2024 },
-            { value: "$440K", label: "of that was cash art grants in the 2024 report", source: SOURCES.report2024 },
+            { value: "1,000", label: "projects granted, out of more than 1,584 proposals", source: "/finances" },
+            { value: "$1.42M", label: "in art grant value, cash and tickets, to 210 artists in the 2024 report", source: "/files/finances-2024.pdf" },
+            { value: "$440K", label: "of that was cash art grants in the 2024 report", source: "/files/finances-2024.pdf" },
           ],
         },
         {
           t: "p",
-          text: "Two of Love Burn's own pages print the yearly counts, and they do not agree for 2025, 2026 and 2027. Both are shown here as printed.",
+          text: "The yearly counts, as printed on the art page and on the finances page.",
         },
         {
           t: "table",
-          caption: "Proposals received and projects granted, as printed on the art submissions page and the finances page. Read December 7, 2026.",
-          head: ["Year", "Art submissions page", "Finances page"],
+          caption: "Proposals received and projects granted, by year.",
+          head: ["Year", "Art page", "Finances page"],
           rows: [
             ["2020", "Not listed", "140+ proposals, 84+ granted"],
             ["2022", "185+ proposals, 108+ granted", "185+ proposals, 108+ granted"],
@@ -122,12 +114,8 @@ export const page: PageDoc = {
             ["2024", "351+ proposals, 210+ granted", "351+ proposals, 210+ granted"],
             ["2025", "310+ proposals, 210+ granted", "300+ proposals, 210+ granted"],
             ["2026", "326+ proposals, 226+ granted", "365+ proposals, 235+ granted"],
-            ["2027", "429+ proposals. “Offered 277+ Grants” and “229+ Granted”", "Not listed yet"],
+            ["2027", "429+ proposals. “Offered 277+ Grants” and “229+ Granted”", "Not listed"],
           ],
-        },
-        {
-          t: "unknown",
-          text: "Which 2025, 2026 and 2027 counts are right is for Love Burn to say. There was no event in 2021.",
         },
       ],
     },
@@ -137,8 +125,16 @@ export const page: PageDoc = {
       blocks: [
         {
           t: "p",
-          text: "HeARTery is the art team. Their sign up page lists art tours at 2 PM and 4 PM on Friday and Saturday. What is coming in 2027 is on [Art](/art).",
+          text: "See art from Love Burn 2027. What is coming is on [Art](/art), with the [2027 art spreadsheet](https://airtable.com/appZEXWPCFtaKm6NA/shrmC2c2rhYNK4v0V).",
         },
+        {
+          t: "embed",
+          title: "Love Burn Art Gallery: 429+ proposals received, 229+ granted",
+          src: "https://airtable.com/embed/appZEXWPCFtaKm6NA/shr1OeKiEhpUKIwkf?viewControls=on",
+          open: "https://airtable.com/appZEXWPCFtaKm6NA/shr1OeKiEhpUKIwkf",
+          height: 640,
+        },
+        { t: "videos", items: [{ id: "rbZUW7awZ6Q", title: "Love Burn 2024: Day 4: Friday Night Parade and Celebration" }] },
         {
           t: "photos",
           items: [
@@ -146,13 +142,13 @@ export const page: PageDoc = {
             {
               name: "art-car-xuza",
               alt: "A mutant vehicle shaped like a huge skeletal creature's head with a glowing orange eye, lit in blue and purple at night.",
-              credit: "XUZA by Mike Ceragioli. Photo: theloveburn.com.",
+              credit: "XUZA by Mike Ceragioli.",
             },
           ],
         },
         {
           t: "contacts",
-          items: [{ who: "Art lead", email: "art@theloveburn.com", note: "Questions about proposals and grants." }],
+          items: [{ who: "Art lead", email: "art@theloveburn.com", note: "Questions about art." }],
         },
       ],
     },
@@ -164,7 +160,6 @@ export const page: PageDoc = {
     { label: "2024 profit and loss report (PDF)", url: SOURCES.report2024 },
     { label: "2027 theme", url: SOURCES.theme },
     { label: "Ticket questions", url: SOURCES.ticketQuestions },
-    { label: "Research notes, with the poster deadlines", url: SOURCES.research },
   ],
   next: [
     { label: "Art", href: "/art" },

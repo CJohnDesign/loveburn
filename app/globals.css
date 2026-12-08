@@ -580,3 +580,6 @@ a.ext::after { content: "\2009\2197"; font-size: 0.85em; white-space: nowrap; }
 .videos figure { margin: 0; }
 .videos .embed { margin: 0; }
 .videos .embed-out { display: none; }
+.home-movie { max-width: 60rem; margin: 2rem auto 0; }
+.home-movie .embed-out { text-align: center; }
+.home-movie + .hero-actions { justify-content: center; margin-top: 1rem; }

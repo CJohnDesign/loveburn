@@ -7,14 +7,14 @@ export const page: PageDoc = {
   path: "/tickets",
   lede: "No tickets at the gate. No refunds. Don't even ask.",
   hero: { name: "fire-performer", alt: "A fire performer swinging a burning staff under purple and orange light." },
-  cta: { label: "Buy on the official site", href: ticket.storeUrl },
+  cta: { label: "Buy tickets", href: ticket.storeUrl },
   chip: { label: "On sale", kind: "open" },
   headFacts: [
     { k: "Adult ticket, with fees", v: ticket.price },
     { k: "Car parking, with fees", v: "$165.64" },
     { k: "Dates", v: "Feb 11-14, 2027" },
   ],
-  gallery: {"title": "On the bill", "kicker": "Their 2027 posters", "items": [{"name": "poster-early-bird", "alt": "Poster: SHOWTIME! Early bird tickets now available, over a photo of a lit geodesic dome full of people.", "caption": "Early bird poster by Love Burn, 2027. For prices and rounds, trust the text on this page."}, {"name": "poster-ticket-sales", "alt": "Poster: Love Burn 2027 SHOWTIME! Ticket sales open soon, over a photo of a costumed crowd lit by fire.", "caption": "Ticket sales poster by Love Burn, 2027."}]},
+  gallery: {"title": "On the bill", "kicker": "The 2027 posters", "items": [{"name": "poster-early-bird", "alt": "Poster: SHOWTIME! Early bird tickets now available, over a photo of a lit geodesic dome full of people.", "caption": "Early bird poster by Love Burn, 2027."}, {"name": "poster-ticket-sales", "alt": "Poster: Love Burn 2027 SHOWTIME! Ticket sales open soon, over a photo of a costumed crowd lit by fire.", "caption": "Ticket sales poster by Love Burn, 2027."}]},
   grammar: "bands",
   sections: [
     {
@@ -50,8 +50,8 @@ export const page: PageDoc = {
         },
         {
           t: "cta",
-          items: [{ label: "Buy on the official ticket site", href: ticket.storeUrl, kind: "primary" }],
-          note: `Opens tickets.theloveburn.com, the only official ticket site. Prices before sales tax, read ${ticket.readOn}.`,
+          items: [{ label: "Buy tickets", href: ticket.storeUrl, kind: "primary" }],
+          note: "Opens tickets.theloveburn.com, the only official ticket site. Prices are before sales tax.",
         },
       ],
     },
@@ -98,18 +98,14 @@ export const page: PageDoc = {
       band: "paper",
       blocks: [
         {
-          t: "unknown",
-          text: "Love Burn has not said whether the OMG round has an end date or a cap. Their line is: “OMG tickets will be priced based on number of tickets remaining.”",
-        },
-        {
           t: "theirs",
           text: "So don your fabulous gear, adjust your reading spectacle, and get ready for some slightly dull but seemingly necessary rules and regulations.",
-          by: "Love Burn, ticket questions",
-          href: SOURCES.ticketQuestions,
+          by: "Love Burn",
         },
         {
           t: "facts",
           rows: [
+            { k: "OMG round", v: "OMG tickets will be priced based on number of tickets remaining." },
             { k: "At the gate", v: "No tickets are sold at the gate.", note: "You will be turned away and told they look forward to seeing you next year." },
             { k: "Refunds", v: "None. Not for tickets, not for parking passes." },
             {
@@ -124,10 +120,6 @@ export const page: PageDoc = {
           ],
         },
         {
-          t: "unknown",
-          text: "The last day to transfer is given as “up to 7 days before the event”, with no date. We have not worked one out for them.",
-        },
-        {
           t: "callout",
           title: "Watch for ticket scammers",
           text: "Do not sell your ticket to someone you don't know. Do not send money to a stranger. Do not post your ticket bar code. Use the official transfer, or write to [tickets@theloveburn.com](mailto:tickets@theloveburn.com).",
@@ -137,6 +129,7 @@ export const page: PageDoc = {
     {
       id: "more",
       title: "Other ways in",
+      fold: true,
       band: "night",
       blocks: [
         {
@@ -145,6 +138,9 @@ export const page: PageDoc = {
             { label: "Low income tickets", line: "For people who need a hand, in return for 8 volunteer hours.", href: "/tickets/low-income" },
             { label: "Kids", line: "A child ticket for everyone under 18. Prices double after January 1.", href: "/kids", chip: { label: "Open", kind: "open" } },
             { label: "Parking, RVs and vans", line: "Car pass, RV pass by size, pumpouts.", href: "/vehicles" },
+            { label: "Art project", line: "Artist Sponsor codes come with approved art proposals.", href: "/art-grants" },
+            { label: "Art car", line: "Register with the Love Burn DMV first.", href: "/mutant-vehicles" },
+            { label: "Theme camp", line: "Camp codes come from your camp organizer.", href: "/camps/organize" },
           ],
         },
         {
@@ -173,11 +169,10 @@ export const page: PageDoc = {
           t: "theirs",
           text: "Everyone buys a ticket to help cover the many event production costs. We like having bathrooms and a nice venue, we bet you do too. It's like splitting a meal with friends, everyone pitches in.",
           by: "Love Burn, ticket policy",
-          href: SOURCES.consent,
         },
         {
           t: "p",
-          text: "Their list: art, production costs, venue rental, insurance, equipment, security, power and bathrooms. Nobody gets a free volunteer ticket, so please don't ask. Every year's profit and loss report is on [Where the money goes](/finances).",
+          text: "Art, production costs, venue rental, insurance, equipment, security, power, bathrooms and so much more. Every year's report is on [Where the money goes](/finances).",
         },
       ],
     },
@@ -196,7 +191,7 @@ export const page: PageDoc = {
             },
           ],
         },
-        { t: "p", text: "More answers are in the [FAQ](/faq)." },
+        { t: "p", text: "More answers are in the [FAQ](/faq). The values behind all of it are on [Principles](/principles)." },
       ],
     },
   ],

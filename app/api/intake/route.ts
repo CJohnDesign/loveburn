@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { type NextRequest } from "next/server";
 import { one, TENANT } from "@/lib/yea/db";
+import { LIVE } from "@/lib/live";
 import { CONSENT_NEWS, findKind, KIND_LABELS, topicDepartment, validate } from "@/lib/intake";
 
 /** Most submissions one network can make in ten minutes. Loose enough for a camp on one wifi. */
@@ -13,6 +14,8 @@ const json = (body: unknown, status = 200) => Response.json(body, { status, head
  * consent, so a failure leaves nothing half-saved. Nothing is emailed and nothing leaves this database.
  */
 export async function POST(req: NextRequest) {
+  // The intake forms are the phase 2 demo. On the real site they are off until the org turns them on.
+  if (LIVE) return json({ ok: false, message: "Not found." }, 404);
   const body = (await req.json().catch(() => null)) as { kind?: string; values?: Record<string, unknown>; website?: string; path?: string } | null;
   const kind = findKind(String(body?.kind ?? ""));
   if (!body || !kind) return json({ ok: false, message: "Unknown form." }, 400);

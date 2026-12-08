@@ -5,7 +5,7 @@ import { SOURCES, ticket } from "@/lib/facts";
 // each pointing to the page with the full story.
 export const page: PageDoc = {
   path: "/faq",
-  lede: "Short answers to the questions people ask most. Each one points to the page with the rest. Please read these before you email, text, post or call.",
+  lede: "Short answers, each pointing to the page with the rest. Please read before you email, text, post or call.",
   grammar: "editorial",
   sections: [
     {
@@ -17,11 +17,11 @@ export const page: PageDoc = {
           items: [
             {
               q: "Can I buy a ticket at the gate?",
-              a: "No. No tickets are sold at the gate, ever. Buy ahead on the official ticket site. Start at [Tickets](/tickets).",
+              a: "No. No tickets sold at the gate. Buy ahead. Start at [Tickets](/tickets).",
             },
             {
               q: "What does a ticket cost right now?",
-              a: `The ${ticket.round} adult ticket is ${ticket.price} (${ticket.breakdown}), and sales tax is added at checkout. That was the price on ${ticket.readOn}. It does not include parking.`,
+              a: `The ${ticket.round} adult ticket is ${ticket.price} (${ticket.breakdown}), and sales tax is added at checkout. It does not include parking.`,
             },
             {
               q: "Can I get a refund?",
@@ -36,7 +36,7 @@ export const page: PageDoc = {
             },
             {
               q: "Can I volunteer for a free ticket?",
-              a: "Not for this year. Everyone buys a ticket and everyone is asked to volunteer 4 hours. Give 20 hours and next year's ticket is discounted. Give 28 and it is free. See [Volunteer](/volunteer).",
+              a: "Not for this year. Everyone buys a ticket and everyone is asked to volunteer at least 4 hours. 20 hours earns a discounted ticket next year. 28 earns a free one. See [Volunteer](/volunteer).",
             },
             {
               q: "Is there a low income ticket?",
@@ -56,6 +56,7 @@ export const page: PageDoc = {
     },
     {
       id: "camping",
+      fold: true,
       title: "Camping",
       blocks: [
         {
@@ -67,7 +68,7 @@ export const page: PageDoc = {
             },
             {
               q: "Do I need to be in a theme camp?",
-              a: `No. Open Camping is there for people without a camp. If you want one, their answer is to ask in the [Love Burn Facebook group](${SOURCES.facebookGroup}).`,
+              a: `No. Open Camping is there for people without a camp. Looking for one? Ask in the [Love Burn Facebook group](${SOURCES.facebookGroup}).`,
             },
             {
               q: "Is there food or drink for sale?",
@@ -75,15 +76,15 @@ export const page: PageDoc = {
             },
             {
               q: "Is there power?",
-              a: "A little. Generators around the event give enough for phones and small devices, if you bring a long, labeled, outdoor extension cord. There are no RV hookups.",
+              a: "Bring an outdoor-rated extension cord to power things from distant generators. There are no RV hookups and no power for RVs.",
             },
             {
               q: "What about bugs and weather?",
-              a: "Serious mosquitoes, sand fleas and no-see-ums. Wind every day. Rain is likely. Pack bug spray, real tent stakes and a poncho. The full list is in the [Survival guide](/guide).",
+              a: "Serious mosquitoes, sand fleas and no-see-ums. Pack bug repellant. The full list is in the [Survival guide](/guide).",
             },
             {
               q: "Where do I throw away trash?",
-              a: "You don't. There are no trash cans. Bring bags and take everything home. See [Leave no trace](/leave-no-trace).",
+              a: "You don't. Bring trash and recycle bags and take everything home. See [Leave no trace](/leave-no-trace).",
             },
           ],
         },
@@ -91,6 +92,7 @@ export const page: PageDoc = {
     },
     {
       id: "kids",
+      fold: true,
       title: "Kids",
       blocks: [
         {
@@ -110,14 +112,11 @@ export const page: PageDoc = {
             },
           ],
         },
-        {
-          t: "unknown",
-          text: "Their form gives a price for under 13 and for 14 to 17. It does not say what a 13-year-old pays.",
-        },
       ],
     },
     {
       id: "vehicles",
+      fold: true,
       title: "Vehicles",
       blocks: [
         {
@@ -129,7 +128,7 @@ export const page: PageDoc = {
             },
             {
               q: "When does parking go up?",
-              a: "In early January. Their ticket questions page says Wednesday, January 6, 2027 at 1 PM Eastern. The ticket store says January 1. Buy before January 1 to be safe.",
+              a: "In early January. Ticket questions says Wednesday, January 6, 2027 at 1 PM Eastern. The ticket store says January 1.",
             },
             {
               q: "Can I sleep in my car or van?",
@@ -141,7 +140,7 @@ export const page: PageDoc = {
             },
             {
               q: "Are there RV hookups?",
-              a: "No hookups and no power for RVs. Come self-sufficient. Pumpouts can be ordered ahead.",
+              a: "No hookups and no power for RVs. RVs must be self-sufficient. Pumpouts can be pre-ordered.",
             },
             {
               q: "Can I bring a golf cart or an art car?",
@@ -149,7 +148,7 @@ export const page: PageDoc = {
             },
             {
               q: "Do bikes need anything?",
-              a: "No tag. Bring one, light it up and lock it. Keep to 5 mph on anything faster.",
+              a: "No tag. Decorate it, light it up and lock it. Anything that can go faster than 5 mph keeps to 5 mph.",
             },
           ],
         },
@@ -157,6 +156,7 @@ export const page: PageDoc = {
     },
     {
       id: "rules",
+      fold: true,
       title: "Rules",
       blocks: [
         {
@@ -180,11 +180,11 @@ export const page: PageDoc = {
             },
             {
               q: "Is this a festival?",
-              a: "No, and they would like you to stop calling it that. Call it a burn, an event or a community gathering. You do not attend. You participate.",
+              a: "No. This is NOT a festival. It is a community gathering of like-minded people. You do not attend. You participate.",
             },
             {
               q: "Is Love Burn part of Burning Man?",
-              a: "No. Love Burn is independent and is not affiliated with Burning Man Project. It is inspired by the 10 Principles. See [Principles](/principles).",
+              a: "No. Love Burn is no longer affiliated in any way with Burning Man Project as of 2024. It is inspired by the 10 Principles. See [Principles](/principles).",
             },
             {
               q: "What if I lose something?",
@@ -196,6 +196,7 @@ export const page: PageDoc = {
     },
     {
       id: "getting-there",
+      fold: true,
       title: "Getting there",
       blocks: [
         {
@@ -203,15 +204,15 @@ export const page: PageDoc = {
           items: [
             {
               q: "Where is it?",
-              a: "Historic Virginia Key Beach Park, on Virginia Key in Miami. The check-in address is on [Getting there](/getting-there), and Love Burn marks it as pending an update.",
+              a: "Historic Virginia Key Beach Park, on Virginia Key in Miami. The check-in address is on [Getting there](/getting-there).",
             },
             {
               q: "When can I arrive?",
-              a: "General entry begins Thursday, February 11, 2027 at 10 AM Eastern. Arriving earlier must be approved ahead of time.",
+              a: "General entry begins Thursday, February 11, 2027 at 10 AM Eastern. Early arrivals must be pre-approved. Check-in, placement, shuttle and gate hours are on [Dates and schedule](/schedule).",
             },
             {
               q: "When do I have to leave?",
-              a: "Everyone is off site by Monday, February 15, 2027 at 5 PM Eastern.",
+              a: "Campers packed up by 2 PM and off site by 5 PM Eastern on Monday, February 15, 2027.",
             },
             {
               q: "How far is the airport?",
@@ -219,7 +220,7 @@ export const page: PageDoc = {
             },
             {
               q: "Is there a shuttle from parking?",
-              a: "Not announced for 2027. The shuttle map is listed as coming soon.",
+              a: "Yes. Shuttle hours are on [Dates and schedule](/schedule). The 2027 maps are coming soon.",
             },
           ],
         },
@@ -242,7 +243,7 @@ export const page: PageDoc = {
         },
         {
           t: "p",
-          text: "Please do not ask event questions on social media. The social team does not have ticket or RV info. More addresses are on [Contact](/contact).",
+          text: "Please avoid asking event questions on social media. The Social Media team does not have ticket or RV info. More addresses are on [Contact](/contact).",
         },
       ],
     },

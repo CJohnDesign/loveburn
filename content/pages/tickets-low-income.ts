@@ -4,7 +4,8 @@ import { SOURCES } from "@/lib/facts";
 // Low income tickets. Who it is for, the hours it carries, when requests open.
 export const page: PageDoc = {
   path: "/tickets/low-income",
-  lede: "Love Burn offers discount tickets so money is not the thing that keeps you out. In return you give 8 volunteer hours.",
+  lede: "Discount tickets make the event more accessible. In return you give 8 volunteer hours.",
+  cta: { label: "Discount ticket request form", href: "https://airtable.com/appJecLYmP14QT8pS/shrbfmG6xHwe93zVd", kind: "solid" },
   headFacts: [
     { k: "The trade", v: "8 volunteer hours, minimum" },
     { k: "Request window", v: "August to October" },
@@ -18,18 +19,17 @@ export const page: PageDoc = {
         {
           t: "theirs",
           text: "We offer Discount Tickets to make the event more accessible. In return, we ask that recipients contribute to the event by volunteering a minimum of 8 hours in one of our many departments (such as Placement, Greeters, Perimeter, etc.) helping to co-create this incredible experience.",
-          by: "Love Burn, ticket questions",
-          href: SOURCES.ticketQuestions,
+          by: "Love Burn",
         },
         {
           t: "p",
-          text: "Everyone at Love Burn is asked for 4 hours. A discount ticket asks for double that. You pick the department, and the shifts work the same way as for everyone else. See [Volunteer](/volunteer).",
+          text: "Everyone is asked to volunteer at least 4 hours. A discount ticket asks for 8. See [Volunteer](/volunteer).",
         },
       ],
     },
     {
       id: "when",
-      title: "When to ask",
+      title: "Discount ticket request form",
       blocks: [
         {
           t: "facts",
@@ -37,37 +37,39 @@ export const page: PageDoc = {
             {
               k: "Window",
               v: "“Low Income Tickets will be open for registration on this website from August to October.”",
-              note: "That is their wording for the 2027 event. No exact days are given.",
             },
-            { k: "How", v: "One request form on the official site.", note: "Their note: for best results, fill out the form only one time." },
+            { k: "How", v: "For best results, fill out the form only one time, by the link or below on this page." },
           ],
         },
         {
-          t: "unknown",
-          text: "The window they name has passed, but the request form was still on their page on December 7, 2026. They do not say whether late requests are read, what a discount ticket costs, or what they ask you to show.",
+          t: "cta",
+          items: [{ label: "Open the request form", href: "https://airtable.com/appJecLYmP14QT8pS/shrbfmG6xHwe93zVd", kind: "solid" }],
         },
         {
-          t: "cta",
-          items: [{ label: "Request form on the official site", href: SOURCES.lowIncome, kind: "solid" }],
-          note: "This opens theloveburn.com. Nothing is collected on this concept site.",
+          t: "embed",
+          title: "Discount Ticket Request Form",
+          src: "https://airtable.com/embed/appJecLYmP14QT8pS/shrbfmG6xHwe93zVd",
+          open: "https://airtable.com/appJecLYmP14QT8pS/shrbfmG6xHwe93zVd",
+          height: 900,
         },
       ],
     },
     {
       id: "after",
       title: "If you get one",
+      fold: true,
       blocks: [
         {
           t: "list",
           items: [
-            "The same rules apply as for any ticket: no refunds, legal ID that matches, a signed waiver.",
+            "No refunds. Legal ID that matches. A signed waiver.",
             "A ticket does not include parking. Every vehicle needs its own pass. See [Parking, RVs and vans](/vehicles).",
-            "Sign up for your 8 hours once you have your ticket. Shifts open to ticket holders.",
+            "All volunteers must have ticket in hand before selecting volunteer shifts.",
           ],
         },
         {
           t: "p",
-          text: "Missed the window? The regular rounds are on [Tickets](/tickets). And 20 volunteer hours this year earns a discounted ticket for next year.",
+          text: "The regular rounds are on [Tickets](/tickets).",
         },
       ],
     },

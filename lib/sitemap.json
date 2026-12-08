@@ -12,7 +12,7 @@
 
     { "path": "/new-here", "title": "New here?", "group": "burn", "nav": true, "built": true, "isNew": true, "from": ["/contact (the 'What is Love Burn' text)"], "holds": "What it is and is not, who it is for, what it costs in total, what a first day looks like, how to find a camp." },
     { "path": "/theme", "title": "2027 theme: SHOWTIME!", "group": "burn", "nav": true, "built": true, "from": ["/theme"], "holds": "The theme essay by the Art Director, the performance focus for 2027, the theme graphics." },
-    { "path": "/schedule", "title": "Dates and schedule", "group": "burn", "nav": true, "built": true, "isNew": true, "from": [], "holds": "Gate hours, key deadlines, burn nights, quiet hours, exodus. One timeline, and the next deadline at the top." },
+    { "path": "/schedule", "title": "Dates and schedule", "group": "burn", "nav": true, "built": true, "from": ["/gatehours"], "holds": "Gate hours, key deadlines, burn nights, quiet hours, exodus. One timeline, and the next deadline at the top." },
     { "path": "/map", "title": "Map", "group": "burn", "nav": true, "built": true, "from": ["/map", "/zonemap", "/2026map", "/earthmap"], "holds": "The current year's map first, as a page that fits a phone. Past maps in an archive below." },
     { "path": "/art", "title": "Art", "group": "burn", "nav": true, "built": true, "from": ["/artists", "/artsheet"], "holds": "A searchable directory of art projects as real pages, with photos and artist credit." },
     { "path": "/camps", "title": "Theme camps", "group": "burn", "nav": true, "built": true, "from": ["/themecamps"], "holds": "A searchable directory of camps, with what each one gifts and how to join." },
@@ -52,6 +52,6 @@
     { "path": "/donate", "title": "Donate to the art", "group": "about", "nav": true, "built": true, "from": ["/donation-998281"], "holds": "What a donation funds and the button out to the giving rail." },
     { "path": "/contact", "title": "Contact", "group": "about", "nav": true, "built": true, "from": ["/contact"], "holds": "Who answers what, and when. Not an FAQ." },
     { "path": "/feedback", "title": "Feedback", "group": "about", "nav": false, "built": true, "from": ["/feedback"], "holds": "The after-event feedback form." },
-    { "path": "/privacy", "title": "Privacy", "group": "about", "nav": false, "built": true, "from": ["/privacy_policy"], "holds": "A privacy policy for this site, not the 2021 app template." }
+    { "path": "/privacy", "title": "Privacy", "group": "about", "nav": false, "built": true, "from": ["/privacy_policy"], "holds": "Their privacy policy as it stands, effective January 7, 2021." }
   ]
 }

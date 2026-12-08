@@ -21,7 +21,6 @@ export const page: PageDoc = {
           t: "theirs",
           text: "Love Burn 2027's theme \"Showtime!\" is an homage to the dynamic energy of performance. Bring your too-small tap shoes, your flaming torches, your sparkly showgirl vests, your dirty jazz hands and show us what you got.",
           by: event.themeBy,
-          href: SOURCES.theme,
         },
       ],
     },
@@ -38,19 +37,12 @@ export const page: PageDoc = {
             "Do not give up the stage, my friends, for the world needs your performances and stories.",
           ],
           by: event.themeBy,
-          href: SOURCES.theme,
-        },
-        {
-          t: "p",
-          text: "The essay is about people making things for each other, by hand and in person, in a year when machines offer to do it for us. Its answer is a stage, and you on it.",
         },
         {
           t: "theirs",
           text: "These are times when we must show each other that human creativity lies in the simple act of performance, both the high aspirational and the lowly gutter, the classical and the \"so new it is still moist\".",
           by: event.themeBy,
-          href: SOURCES.theme,
         },
-        { t: "cta", items: [{ label: "Read the full essay", href: SOURCES.theme, kind: "outline" }] },
       ],
     },
     {
@@ -62,9 +54,8 @@ export const page: PageDoc = {
           t: "theirs",
           text: "Love Burn will be setting aside a much-larger percentage of the art grants this year to help performance groups and live acts attend. We are not a music festival, yet every year we relish the increase of live music and staged acts amongst us. Let's get more this year.",
           by: event.themeBy,
-          href: SOURCES.theme,
         },
-        { t: "p", text: "What they are asking for, in their words:" },
+        { t: "p", text: "On the wish list:" },
         {
           t: "list",
           items: [
@@ -79,42 +70,74 @@ export const page: PageDoc = {
         },
         {
           t: "p",
-          text: "Art proposals for 2027 are closed. Nobody is paid to perform: acts come as gifts, most of them hosted by a camp. See [Art grants](/art-grants) and [Workshops and events](/workshops).",
+          text: "2027 art proposals are closed. Nobody is paid for workshops, music time, talks or classes. See [Art grants](/art-grants) and [Workshops and events](/workshops).",
         },
       ],
     },
     {
-      id: "bring",
-      title: "How to show up for it",
-      band: "night",
+      id: "essay",
+      title: "The whole essay",
+      fold: true,
       blocks: [
         {
-          t: "steps",
-          items: [
-            { title: "Pack a costume", text: "Theme, camp, or anything fun. Clothing is required outside the clothing optional zones. See the [Survival guide](/guide)." },
-            { title: "Bring an act, however small", text: "A song, a monologue, a card trick. Find a camp with a stage and ask." },
-            { title: "Be a good audience", text: "Their phrase is “active audience support”. Clap loudly. Ask before you film." },
+          t: "theirs",
+          text: [
+            "The world has become strange as the advent of the machine intelligentsia takes away creativity, attention spans shrink, algorithms whisper what we should watch, think, buy, and become, leaving humanity to wonder through all the noise, “What to do, what to do...?”",
+            "Do we lay back and passively accept our fate, an inevitable malaise that slowly extinguishes the flames of creativity and collaborative fun efforts....or do we collectively gather our friends, find a nice corner of the world, and together create an experience where we can shout... \"SHOWTIME!!!\"",
+            "We must find our voices, sing to the heights, cajole and dance, and celebrate what it means to be alive and human. From the first campfires of conscious man, where hairy Gruk made fun of upright Muk, and the others warm-heartedly pointed and laughed, humanity has performed for each other, told stories, performed epic poems, recalled stories, made films and shows, and for those fleeting moments amongst friends and family, escaped together.",
+            "Do not give up the stage, my friends, for the world needs your performances and stories. The upcoming tsunami of forced artificial creativity does not know anything about the nuances of humor, the anti-hero, or how to play an inspirational guitar solo that makes you cry, smile, and think horny thoughts at the same time. We still, for the moment, are the keepers of that self-inspired and shared flame, so keep it alight, feed it with your creative energy, and hold that torch high to illuminate the machine-made darkness we fear lies ahead.",
+            "Beware of the LLM dragons deep inside the cave who tell you a better-worded prompt will make life easier. These are times when we must show each other that human creativity lies in the simple act of performance, both the high aspirational and the lowly gutter, the classical and the \"so new it is still moist\".",
+            "Love Burn 2027's theme \"Showtime!\" is an homage to the dynamic energy of performance. Bring your too-small tap shoes, your flaming torches, your sparkly showgirl vests, your dirty jazz hands and show us what you got. We are the all-spectating, all-participating crap of the world, and in these tired and stressful times we need the outlet of both performing and active audience support. Find a performance art form you love, and push it into a strange and wonderful new place.",
+            "Love Burn will be setting aside a much-larger percentage of the art grants this year to help performance groups and live acts attend. We are not a music festival, yet every year we relish the increase of live music and staged acts amongst us. Let's get more this year. Live acoustic music, edgy Shakespeare, lousy Broadway showtunes around a keyboard at 2am, risqué circus acts...did someone say Beckett? Dust off that high school soliloquy that impressed the cute red-head, put some slide oil on that pawn shop trombone, gather your campmates and throw down some Bollywood dance moves - it is all about putting your inner drama queen on stage for this burn.",
+            "So with the rising drumroll, the bass drum kick, the cymbal crash, and limelights flooding the first act, join us on the greatest stage ever created by you - Love Burn 2027 \"Showtime!\" welcomes you to Virginia Key astride beautiful Miami, Florida this February 11th-14th, 2027.",
           ],
+          by: event.themeBy,
+        },
+        { t: "p", text: "Need some help? Email [tickets@theloveburn.com](mailto:tickets@theloveburn.com)." },
+      ],
+    },
+    {
+      id: "schedules",
+      title: "Theme camp schedules, workshops, music and dance",
+      fold: true,
+      blocks: [
+        { t: "p", text: "What camps have shared so far. Filter and sort inside each list." },
+        {
+          t: "embed",
+          title: "Theme Camp Schedules",
+          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrmQDr19qdKK4Stu?backgroundColor=cyan&viewControls=on",
+          open: "https://airtable.com/appymoMM8GAdlplDS/shrmQDr19qdKK4Stu",
         },
         {
-          t: "photos",
-          items: [
-            { name: "fire-performer", alt: "A fire performer swinging a burning staff under purple and orange light." },
-            { name: "dome-fire-line", alt: "A DJ under a geodesic dome with a line of flames burning along the front of the booth." },
-          ],
+          t: "embed",
+          title: "Workshops Gallery",
+          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk?backgroundColor=cyan&viewControls=on",
+          open: "https://airtable.com/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk",
+        },
+        {
+          t: "embed",
+          title: "Music and Dance",
+          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrlutwNgZeM3to7D?backgroundColor=cyan&viewControls=on",
+          open: "https://airtable.com/appymoMM8GAdlplDS/shrlutwNgZeM3to7D",
+        },
+        {
+          t: "embed",
+          title: "Music and Dance Calendar",
+          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrL5fyowTQ7LzWxZ?backgroundColor=cyan&viewControls=on",
+          open: "https://airtable.com/appymoMM8GAdlplDS/shrL5fyowTQ7LzWxZ",
         },
       ],
     },
     {
       id: "mark",
-      title: "A new mark every year",
-      band: "paper",
+      title: "Logos and past themes",
+      fold: true,
       blocks: [
         {
           t: "p",
           text: [
-            "The logo changes with the theme. For 2027 it is a heart in a top hat. Love Burn shares its logos and theme graphics for gifts and art projects only, never for anything sold.",
-            "Past themes named on their site: Island of Broken Toys (2026), Realms of the Underworld (2025) and Sparkle Galactica (2024).",
+            "Logos and graphics can be used on gifts and art projects only. They CANNOT be used on any products for sale.",
+            "Past themes: Island of Broken Toys (2026), Realms of the Underworld (2025) and Sparkle Galactica (2024).",
           ],
         },
         {

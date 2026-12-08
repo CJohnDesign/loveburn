@@ -1,5 +1,5 @@
 import type { PageDoc, Section } from "@/lib/content";
-import { SOURCES, event } from "@/lib/facts";
+import { SOURCES } from "@/lib/facts";
 
 // Principles. Grammar: a typographic poster, one principle per screen.
 // The ten are printed as Love Burn prints them. Zero and eleven are theirs.
@@ -48,27 +48,19 @@ const ten: { title: string; text: string }[] = [
   },
 ];
 
-// What this site adds under a principle: where it shows up at Love Burn.
+const VOLUNTEERING = "https://signup.com/go/aiDcCuM";
+
+// Under a principle: where it shows up at Love Burn, in lines from their own pages.
 const here: Record<string, Section["blocks"]> = {
-  "Radical Inclusion": [
-    {
-      t: "theirs",
-      text: "We welcome and respect strangers. No matter how weird they are.",
-      by: "Love Burn volunteer handbook, 2027",
-      href: SOURCES.handbook,
-    },
-  ],
-  Gifting: [{ t: "p", text: "Workshops, music and classes cost nothing. Nobody is paid to teach or play. See [Workshops and events](/workshops)." }],
-  Decommodification: [{ t: "p", text: "No vendors. Nothing is for sale except ice, and that is cash." }],
+  Decommodification: [{ t: "p", text: "There are NO VENDORS. Nothing is for sale except ice." }],
   "Radical Self-reliance": [{ t: "p", text: "Bring everything you need for the whole stay. The [Survival guide](/guide) has the list." }],
-  "Communal Effort": [{ t: "p", text: "Everyone is asked to volunteer at least 4 hours. See [Volunteer](/volunteer)." }],
-  "Leaving No Trace": [{ t: "p", text: "There are no trash cans. What you bring goes home with you. See [Leave no trace](/leave-no-trace)." }],
+  "Communal Effort": [{ t: "p", text: `Everyone is asked to volunteer at least 4 hours. [Volunteering](${VOLUNTEERING}).` }],
+  "Leaving No Trace": [{ t: "p", text: "There are no trash cans. See [Leave no trace](/leave-no-trace)." }],
   Participation: [
     {
       t: "theirs",
       text: "You will not “attend” a burn, but rather, you do “participate.” Doesn’t that just feel better.",
       by: "Love Burn, ticket questions",
-      href: SOURCES.ticketQuestions,
     },
   ],
 };
@@ -84,7 +76,7 @@ const posters: Section[] = ten.map((p, i) => ({
 
 export const page: PageDoc = {
   path: "/principles",
-  lede: "Ten principles Love Burn is inspired by, and two it added: Radical Accountability and Consent. You are held to them from gate to exodus.",
+  lede: "Love Burn honors the Principles year round. Ten it is inspired by, and two it added: Radical Accountability and Consent.",
   grammar: "bands",
   sections: [
     {
@@ -96,17 +88,26 @@ export const page: PageDoc = {
         {
           t: "theirs",
           text: "As a camping event for friends, at Love Burn, we were inspired by the following principles and then some. As an event participant, you are upheld to hold the same concepts listed below, at least during the time you are at the event.",
-          by: "Love Burn, principles page",
-          href: SOURCES.principles,
+          by: "Love Burn",
         },
         {
           t: "p",
           text: [
-            `Larry Harvey, one of the founders of Burning Man, wrote the 10 Principles in 2004. Love Burn's page is headed “Inspired by the 10 Principles of Burning Man”, and prints them in full. The originals are at [burningman.org](${TEN}).`,
-            `${event.status}`,
-            "Their ticket page warns: “There will be a quiz. Seriously.”",
+            `Inspired by the 10 Principles of Burning Man: [burningman.org/about/10-principles](${TEN}). One of the Burning Man founders, Larry Harvey, wrote the 10 Principles in 2004 as guidelines for what became the Regional Network.`,
+            "They were crafted not as a dictate of how people should be and act, but as a reflection of the community's ethos and culture as it had organically developed since the event's inception.",
+            "**NOTICE:** Love Burn is no longer affiliated in any way with Burning Man as of 2024.",
           ],
         },
+      ],
+    },
+    {
+      id: "video",
+      title: "Watch: the principles, with Prosperity",
+      kicker: "Video",
+      band: "night",
+      blocks: [
+        { t: "p", text: "Please ignore the Dates and Theme in video. This was produced a few years back and we need to update it." },
+        { t: "videos", items: [{ id: "M06QNlY8IcA", title: "Love Burn applies the Ten Principles of Burning Man (with Prosperity)" }] },
       ],
     },
     {
@@ -123,7 +124,8 @@ export const page: PageDoc = {
             "This means that as a community we each individually strive to be self-moderating to the same high standard of behavior of respect and support for one another without personal bias.",
           ],
         },
-        { t: "p", text: "Added by Love Burn, as “Principle Zero”." },
+        { t: "p", text: "In support of this goal we are, collectively and individually, committed to transparently providing the necessary resources to achieve that goal." },
+        { t: "p", text: "Proposed by Love Burn as “Principle Zero”." },
       ],
     },
     ...posters,
@@ -141,7 +143,7 @@ export const page: PageDoc = {
             "We believe that consent plays a vital part in our connectivity and community. Our vision is that all parties feel empowered to participate as they feel comfortable, by “opting in” from a place of enthusiasm and autonomy.",
           ],
         },
-        { t: "p", text: "Added by Love Burn. The full version, with the code of conduct, is on [Consent and conduct](/consent)." },
+        { t: "p", text: "More Principles have emerged since the original 10. The full version, with the Code of Conduct, is on [Consent and conduct](/consent)." },
       ],
     },
     {
@@ -153,8 +155,28 @@ export const page: PageDoc = {
         {
           t: "theirs",
           text: "If you choose to live by similar concepts, you may learn like us and our amazing friends, that these principles make life more fun, more powerful and just more exciting in general. Bring what you have experienced to your local community.",
-          by: "Love Burn, principles page",
-          href: SOURCES.principles,
+          by: "Love Burn",
+        },
+      ],
+    },
+    {
+      id: "flashback",
+      title: "Flashback videos",
+      kicker: "Love Burns in the past",
+      fold: true,
+      blocks: [
+        {
+          t: "videos",
+          items: [
+            { id: "f23H2u5D7cE", title: "GET LUCKY! Love Burn 2015 Community Dance Video" },
+            { id: "LACJo8uUkbw", title: "Love Burn Art Build: THE SKY BAR" },
+          ],
+        },
+        { t: "cta", items: [{ label: "Watch flashback videos", href: SOURCES.youtube, kind: "outline" }, { label: "Volunteering", href: VOLUNTEERING, kind: "solid" }] },
+        {
+          t: "theirs",
+          text: "We are so grateful to everyone volunteering in so many ways for our team of Rangers, Medic, ESD, DPW, FAPS, DMV, FART, Kitchen, Placement, Porto crew aka SHIT HEADS, LNT, Leave No Trace, Gate, Fire Perimeter and many more.",
+          by: "Love Burn",
         },
       ],
     },

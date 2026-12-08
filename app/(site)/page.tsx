@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ReactDOM from "react-dom";
 import { Photo, photoSrcSet } from "@/components/photo";
+import { Embed } from "@/components/embed";
 import { Arrow, Flourish, Star } from "@/components/mark";
 import { PRIMARY } from "@/lib/site";
 import { event, ticket } from "@/lib/facts";
@@ -181,7 +182,33 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. The guide */}
+      {/* 5. The after movie, the same one their home page plays */}
+      <section className="section band-paper" aria-labelledby="movie-title">
+        <div className="wrap">
+          <div className="center">
+            <p className="script">A history of magic</p>
+            <h2 id="movie-title" className="big">
+              Love Burn 2025 after movie
+            </h2>
+          </div>
+          <div className="home-movie">
+            <Embed
+              src="https://www.youtube-nocookie.com/embed/M_yBYiPMBMg"
+              title="Love Burn After Movie 2025"
+              open="https://www.youtube.com/watch?v=M_yBYiPMBMg"
+              ratio="16 / 9"
+            />
+          </div>
+          <div className="hero-actions">
+            <Link href="/media#videos" className="btn btn-outline btn-lg">
+              Watch more videos
+              <Arrow />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. The guide */}
       <section className="full band-night" aria-labelledby="guide-title">
         <Photo
           name="fireworks"

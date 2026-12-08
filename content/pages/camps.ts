@@ -1,13 +1,13 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
-// Theme camps. Grammar: bands, photos on night. The searchable directory
-// waits on a decision (docs/OPEN-QUESTIONS.md, question 2).
+// Theme camps. Grammar: bands, photos on night. The directory is the same
+// public Airtable view their /themecamps page embeds.
 export const page: PageDoc = {
   path: "/camps",
   lede: "Friends build a place, then open it to everyone. Walk in.",
   hero: { name: "costume-neon", alt: "A person in a gold jacket and a flower crown walking into a camp lit in neon." },
-  gallery: {"title": "Camps on the sand", "kicker": "From their site", "items": [{"name": "drone-camps", "alt": "A drone view of camps: buses, RVs, shade tents and a tall painted banner, with people gathering below.", "caption": "Camps from the air, a still from their video. Photo: theloveburn.com. No credit shown."}, {"name": "camp-tent-night", "alt": "A white camp tent on the sand at night, its doorway lit in warm light and hung with lanterns.", "caption": "A camp front at night. Photo: theloveburn.com. No credit shown."}]},
+  gallery: {"title": "Camps on the sand", "kicker": "Love Burn", "items": [{"name": "drone-camps", "alt": "A drone view of camps: buses, RVs, shade tents and a tall painted banner, with people gathering below.", "caption": "Camps from the air, a still from their video. Photo: Love Burn."}, {"name": "camp-tent-night", "alt": "A white camp tent on the sand at night, its doorway lit in warm light and hung with lanterns.", "caption": "A camp front at night. Photo: Love Burn."}]},
   grammar: "bands",
   sections: [
     {
@@ -29,54 +29,47 @@ export const page: PageDoc = {
             "When you visit a Theme Camp, they are welcoming you into their personal creations. Keep them clean, be respectful and try to play their games.",
           ],
           by: "Love Burn, theme camp page",
-          href: SOURCES.camps,
-        },
-        {
-          t: "p",
-          text: "Each camp is led by a Theme Camp Organizer, or TCO. What a camp offers is a gift. Nobody there is paid and nothing is for sale.",
-        },
-      ],
-    },
-    {
-      id: "visit",
-      title: "Being a good guest",
-      band: "paper",
-      image: { name: "fire-performer", alt: "A fire performer swinging a burning staff under purple and orange light." },
-      blocks: [
-        {
-          t: "list",
-          items: [
-            "**Bring your own reusable cup.** Their words: “Bring your cups.”",
-            "**Ask first.** Before a photo, a hug, or a seat on something that looks like art.",
-            "**Read the room.** Some camps welcome all ages. Some are for adults. Kids go only to family-friendly camps and areas.",
-            "**Leave it cleaner.** Take your trash with you. There are no trash cans.",
-            "**Lost something?** Camps keep found items and hand them to Quartermaster.",
-          ],
         },
       ],
     },
     {
       id: "directory",
-      title: "The 2027 camps",
-      band: "night",
+      title: "Check if your theme camp was submitted",
+      band: "paper",
       blocks: [
         {
           t: "p",
-          text: "The list of camps submitted for 2027 lives on the official site today, as an Airtable list. In this concept it becomes a directory you can search, with what each camp gifts and how to join.",
+          text: [
+            "**Theme Camp Submissions are now CLOSED.** These theme camps submitted applications, pending Placement review and approval.",
+            "Not on this list? Please check twice before reaching out. Then email [Placement@theloveburn.com](mailto:placement@theloveburn.com) with your theme camp name, your name and phone number, and specific questions.",
+          ],
         },
         {
-          t: "unknown",
-          text: "The directory is not filled in here. Showing camps' submissions on a concept site needs a yes first.",
+          t: "embed",
+          title: "2027 theme camps that submitted applications",
+          src: "https://airtable.com/embed/appPFpEUsroLJZiWX/shr7zB5ch5Gp7TZsz?viewControls=on",
+          open: "https://airtable.com/appPFpEUsroLJZiWX/shr7zB5ch5Gp7TZsz",
+          height: 720,
         },
         {
           t: "p",
           text: "On site, camp listings, events and music are in the Dust app.",
         },
+        { t: "cta", items: [{ label: "Get the Dust app", href: SOURCES.dust, kind: "outline" }] },
+      ],
+    },
+    {
+      id: "visit",
+      title: "Being a good guest",
+      fold: true,
+      blocks: [
         {
-          t: "cta",
+          t: "list",
           items: [
-            { label: "2027 camps on the official site", href: SOURCES.campDirectory, kind: "outline" },
-            { label: "Get the Dust app", href: SOURCES.dust, kind: "outline" },
+            "**Keep them clean, be respectful and try to play their games.**",
+            "**Bring your cups.** Reusable.",
+            "**Kids** are only allowed in family-friendly camps and designated family-friendly areas.",
+            "**Lost something?** Lost and Found is at Quartermaster in Zone 4.",
           ],
         },
       ],
@@ -84,22 +77,22 @@ export const page: PageDoc = {
     {
       id: "join",
       title: "Find a camp, or go without",
-      band: "paper",
+      fold: true,
       blocks: [
         {
           t: "steps",
           items: [
             {
               title: "Ask in the group",
-              text: "Love Burn's answer to “Need Campmates or a Camp?” is its [Facebook group](https://www.facebook.com/groups/loveburngroup). Camps look for members there.",
+              text: "Need campmates or a camp? Ask in the [Facebook group](https://www.facebook.com/groups/loveburngroup).",
             },
             {
               title: "Get your own ticket",
-              text: "Camp codes for 2027 have gone out and had to be redeemed by December 6 to get the Early Bird price. New members buy in the main sale. See [Tickets](/tickets).",
+              text: "Everyone buys a ticket. See [Tickets](/tickets).",
             },
             {
               title: "Or camp in Open Camping",
-              text: "It is for anyone without a camp. Volunteers called Open Camping Maestros help there. Members who join a camp late will most likely be placed here too.",
+              text: "Open Camping Maestros help there. Members added to a camp later will most likely be placed in Open Camping.",
             },
           ],
         },
@@ -108,11 +101,11 @@ export const page: PageDoc = {
     {
       id: "run",
       title: "Run one",
-      band: "ember",
+      fold: true,
       blocks: [
         {
           t: "p",
-          text: "Registration for 2027 closed on September 30, 2026. Registered camps can still send updates. Everything for organizers is on one page.",
+          text: "Registration closed September 30, 2026. Registered camps can still send updates.",
         },
         { t: "cta", items: [{ label: "Run a theme camp", href: "/camps/organize", kind: "solid" }] },
       ],

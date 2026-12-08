@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Mark } from "@/components/mark";
 import { IntakeForm } from "@/components/intake-form";
 import { findKind, kinds } from "@/lib/intake";
+import { LIVE } from "@/lib/live";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -19,7 +20,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function StartKind({ params }: Props) {
   const kind = findKind((await params).kind);
-  if (!kind) notFound();
+  // Phase 2 demo. Off the real site until the org chooses it.
+  if (!kind || LIVE) notFound();
   return (
     <>
       <section className="page-head band-night">

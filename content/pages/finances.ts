@@ -1,18 +1,20 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
-const PDF = "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/";
-
 // Where the money goes. Grammar: chaptered editorial with numbers.
-// Every figure is copied from their finances page or from a report PDF.
+// Every word and figure is from their Full Disclosure page or a report PDF it links.
+// The PDFs are copies of their files (lib/files.json).
+const F = "/files/finances-";
+
 export const page: PageDoc = {
   path: "/finances",
-  lede: "Love Burn has published a profit and loss report for every event since 2014. Here they are, with the founder's letter and the art grant counts.",
+  lede: "Full disclosure. A financial report for every Love Burn since 2014.",
   grammar: "editorial",
+  essentials: ["1,584+ art proposals", "1,000 projects granted", "Every year's report, 2014 on"],
   sections: [
     {
       id: "letter",
-      title: "The founder's letter",
+      title: "Full disclosure",
       blocks: [
         {
           t: "theirs",
@@ -21,36 +23,81 @@ export const page: PageDoc = {
             "Thank you for making every Love Burn event an extraordinary experience for all who participate. We look forward to creating even more magic in the coming years.",
             "We are proud to be fully transparent with our finances, which you can review here for every year. As you will see, Love Burn is dedicated to fostering, sharing, and celebrating Interactive Art in all its forms.",
             "In addition to providing Art Grants, we provide artists with additional support including propane, power, heavy equipment, transportation, food, tools, tickets, and even extra labor. Our commitment to transparency reflects our dedication to making art and creativity the heart of the event.",
+            "The ticket funds are used to create a great community camping event. These funds provide participants like you that travel from nearby and around the world with power, trash services, a beautiful venue, parking, convenience to 2 nearby airports, security, fire teams, medical support, bathrooms, showers, memorable shwag, and countless other services that make the event not only possible but enjoyable.",
+            "We invite you to continue co-creating this magical event with us, year after year, and for decades to come.",
             "With Unconditional Love,",
           ],
           by: "Prosperity, Founder of Love Burn",
-          href: SOURCES.finances,
-        },
-      ],
-    },
-    {
-      id: "ticket",
-      title: "What a ticket pays for",
-      blocks: [
-        {
-          t: "theirs",
-          text: "The ticket funds are used to create a great community camping event. These funds provide participants like you that travel from nearby and around the world with power, trash services, a beautiful venue, parking, convenience to 2 nearby airports, security, fire teams, medical support, bathrooms, showers, memorable shwag, and countless other services that make the event not only possible but enjoyable.",
-          by: "Love Burn, Full Disclosure",
-          href: SOURCES.finances,
         },
         {
           t: "p",
-          text: "Everyone buys a ticket, and the event is run by volunteers. Today's prices, with fees, are on [Tickets](/tickets).",
+          text: "Love Burn's Mission is to grow a happy, prosperous community that encourages small to large-scale interactive art.",
         },
       ],
     },
     {
       id: "reports",
-      title: "The two newest reports we could read",
+      title: "Financial reports",
+      fold: false,
+      blocks: [
+        {
+          t: "facts",
+          rows: [
+            { k: "2026", v: `[2026 Event Finances PDF](${F}2024.pdf)`, note: "1 event, held in February (weekend camping). This link opens the 2024 file." },
+            { k: "2025", v: `[2025 Event Finances PDF](${F}2023.pdf)`, note: "1 event, held in February (weekend camping). This link opens the 2023 file." },
+            { k: "2024", v: `[2024 Event Finances PDF](${F}2024.pdf)`, note: "1 event, held in February (weekend camping)." },
+            { k: "2023", v: `[2023 Event Finances PDF](${F}2023.pdf)`, note: "1 event, held in February (weekend camping)." },
+            { k: "2022", v: `[2022 Event Finances PDF](${F}2022.pdf)`, note: "1 event, held in February (weekend camping)." },
+            { k: "2021", v: "No Event Occurred in 2021 due to Global Pandemic." },
+            { k: "2020", v: `[2020 Event Finances PDF](${F}2020.pdf)`, note: "1 event, held in February (weekend camping)." },
+            { k: "2019", v: `[2019 Event Finances PDF](${F}2019.pdf)`, note: "1 event, held in January (weekend camping)." },
+            { k: "2018", v: `[2018 Event Finances PDF](${F}2018.pdf)`, note: "2 events, held in January (weekend camping) and April (1-day)." },
+            { k: "2017", v: `[2017 Event Finances PDF](${F}2017.pdf)`, note: "1 event, held in January 2017." },
+            { k: "2016", v: `[2016 Event Finances PDF](${F}2016.pdf)`, note: "1 event, held in January 2016." },
+            {
+              k: "2015",
+              v: `[2015 Event Finances PDF](${F}2015.pdf)`,
+              note: `1 event, held in February 2015. Also [Fundraiser Finances 2015 PDF](${F}2015-fundraiser.pdf): the December 2014 and January 2015 FUNdraisers, designed to help build the local community and help subsidize the Art Grants for Love Burn 2015.`,
+            },
+            { k: "2014", v: `[2014 Budget](${F}2014-budget.pdf)`, note: "1 Love Burn 2014 and its two fundraising events." },
+          ],
+        },
+      ],
+    },
+    {
+      id: "grants",
+      title: "Art impact",
+      fold: true,
+      blocks: [
+        {
+          t: "theirs",
+          text: ["WE LOVE INTERACTIVE ART!", "WE HAVE RECEIVED MORE THAN 1,584 ART PROPOSALS AND GRANTED 1,000 PROJECTS!", "Let’s create even more art and magic for years to come!"],
+          by: "Love Burn, Full Disclosure",
+        },
+        {
+          t: "table",
+          caption: "Art proposals received and projects granted, as printed here and on Art grants.",
+          head: ["Year", "Proposals", "Granted"],
+          rows: [
+            ["2020", "140+", "84+"],
+            ["2022", "185+", "108+"],
+            ["2023", "243+", "149+"],
+            ["2024", "351+", "210+"],
+            ["2025", "300+ here, 310+ on [Art grants](/art-grants)", "210+"],
+            ["2026", "365+ here, 326+ on [Art grants](/art-grants)", "235+ here, 226+ on [Art grants](/art-grants)"],
+            ["2027", "429+", "“Offered 277+ Grants” and “229+ Granted”, both on [Art grants](/art-grants)"],
+          ],
+        },
+      ],
+    },
+    {
+      id: "numbers",
+      title: "Inside the 2023 and 2024 reports",
+      fold: true,
       blocks: [
         {
           t: "p",
-          text: `Figures are copied from the reports titled “The Love Burn Inc. Profit & Loss”: [Love Burn 2023](${SOURCES.report2023}) covers May 2022 to April 2023, and [Love Burn 2024](${SOURCES.report2024}) covers May 2023 to April 2024.`,
+          text: `From “The Love Burn Inc. Profit & Loss”: [Love Burn 2023](${F}2023.pdf), May 2022 to April 2023, and [Love Burn 2024](${F}2024.pdf), May 2023 to April 2024.`,
         },
         {
           t: "table",
@@ -69,93 +116,27 @@ export const page: PageDoc = {
             ["Savings reserved for future events", "$66,768.93", "$209,285.88"],
           ],
         },
-        {
-          t: "unknown",
-          text: "The 2025 and 2026 reports could not be read. On December 7, 2026 the links labeled 2026 and 2025 on their finances page opened the 2024 and 2023 files.",
-        },
       ],
     },
     {
-      id: "grants",
-      title: "Art grants by year",
+      id: "participate",
+      title: "Participate",
+      fold: true,
       blocks: [
         {
           t: "theirs",
-          text: "WE HAVE RECEIVED MORE THAN 1,584 ART PROPOSALS AND GRANTED 1,000 PROJECTS!",
+          text: [
+            "You are welcome to attend or call in to our Update Meetings to learn more. The meetings are used to discuss art projects, costs, volunteer opportunities, principle education workshops, and upcoming events.",
+            "Thanks for helping us build an amazing community and bring great art to South Florida!",
+          ],
           by: "Love Burn, Full Disclosure",
-          href: SOURCES.finances,
         },
+        { t: "contacts", items: [{ who: "Any questions", email: "volunteers@theloveburn.com" }] },
         {
           t: "p",
-          text: `Two of their pages print the counts: [Full Disclosure](${SOURCES.finances}) and [Art Awarded](${SOURCES.art}). They agree for most years. Where they differ, both figures are shown.`,
+          text: "WE LOVE YOU! As a volunteer-based event, volunteering is greatly appreciated. We are so grateful to everyone volunteering for our team of Rangers, Medic, ESD, DPW, FAPS, DMV, FART, Kitchen, Placement, Porto crew aka SHIT HEADS, LNT, Leave No Trace, Gate, Fire Perimeter and many more.",
         },
-        {
-          t: "table",
-          caption: "Art proposals received and projects granted, as printed on their two pages.",
-          head: ["Year", "Proposals", "Granted"],
-          rows: [
-            ["2020", "140+", "84+"],
-            ["2022", "185+", "108+"],
-            ["2023", "243+", "149 on one page, 149+ on the other"],
-            ["2024", "351+", "210+"],
-            ["2025", "300+ on one page, 310+ on the other", "210+"],
-            ["2026", "365+ on one page, 326+ on the other", "235+ on one page, 226+ on the other"],
-            ["2027", "429+", "“Offered 277+ Grants” and “229+ Granted”, both on the same page"],
-          ],
-        },
-        {
-          t: "p",
-          text: "Grants are more than cash. Their list of extra support: propane, power, heavy equipment, transportation, food, tools, tickets and extra labor. How grants work is on [Art grants](/art-grants).",
-        },
-      ],
-    },
-    {
-      id: "every-year",
-      title: "A report for every year",
-      blocks: [
-        {
-          t: "facts",
-          rows: [
-            { k: "2026", v: "Not readable on December 7, 2026.", note: "The link labeled 2026 opens the 2024 file." },
-            { k: "2025", v: "Not readable on December 7, 2026.", note: "The link labeled 2025 opens the 2023 file." },
-            { k: "2024", v: `[2024 event finances, PDF](${SOURCES.report2024})`, note: "One event, held in February." },
-            { k: "2023", v: `[2023 event finances, PDF](${SOURCES.report2023})`, note: "One event, held in February." },
-            { k: "2022", v: `[2022 event finances, PDF](${PDF}6390e80a5c70341e14ff3d67.pdf)`, note: "One event, held in February." },
-            { k: "2021", v: "No report.", note: "Their line: “No Event Occurred in 2021 due to Global Pandemic.”" },
-            { k: "2020", v: `[2020 event finances, PDF](${PDF}6390e82cf267e23cc941a357.pdf)`, note: "One event, held in February." },
-            { k: "2019", v: `[2019 event finances, PDF](${PDF}6390e8ae93f0ab06a1d64c53.pdf)`, note: "One event, held in January." },
-            {
-              k: "2018",
-              v: `[2018 event finances, PDF](${PDF}6390e84e5c703409acff3d89.pdf)`,
-              note: "Two events: a weekend camping event in January and a one-day event in April.",
-            },
-            { k: "2017", v: `[2017 event finances, PDF](${PDF}6390e868f267e200be41a381.pdf)`, note: "One event, held in January." },
-            { k: "2016", v: `[2016 event finances, PDF](${PDF}6390e87b93f0ab0ec9d64c13.pdf)`, note: "One event, held in January." },
-            {
-              k: "2015",
-              v: `[2015 event finances, PDF](${PDF}6390e88c93f0abb6a1d64c29.pdf)`,
-              note: `One event, held in February. Also a [fundraiser report](${PDF}6390e96ef267e2997941a482.pdf) for December 2014 and January 2015, which helped pay for the 2015 art grants.`,
-            },
-            { k: "2014", v: `[2014 budget, PDF](${PDF}6390e89993f0ab74bcd64c2d.pdf)`, note: "The first Love Burn and its two fundraising events." },
-          ],
-        },
-      ],
-    },
-    {
-      id: "ask",
-      title: "Ask about the numbers",
-      blocks: [
-        {
-          t: "theirs",
-          text: "You are welcome to attend or call in to our Update Meetings to learn more. The meetings are used to discuss art projects, costs, volunteer opportunities, principle education workshops, and upcoming events.",
-          by: "Love Burn, Full Disclosure",
-          href: SOURCES.finances,
-        },
-        {
-          t: "contacts",
-          items: [{ who: "Questions", email: "volunteers@theloveburn.com", note: "The address their finances page gives for any question." }],
-        },
-        { t: "unknown", text: "When and where the update meetings happen is not on their site." },
+        { t: "cta", items: [{ label: "Volunteering", href: "https://signup.com/go/aiDcCuM" }] },
       ],
     },
   ],

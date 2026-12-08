@@ -1,13 +1,13 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES, numbers } from "@/lib/facts";
 
-// Art. Grammar: bands, photos on night. The searchable directory waits on a
-// decision (docs/OPEN-QUESTIONS.md, question 2), so no project data is shown.
+// Art. Grammar: bands, photos on night. The directory is the same public
+// Airtable view their /artists page embeds.
 export const page: PageDoc = {
   path: "/art",
-  lede: "Art you can climb, ride, light up and play with. Encouraging it is Love Burn's whole mission.",
+  lede: "Interactive art, small to large-scale. See what is coming in 2027.",
   hero: { name: "sphere-sculpture", alt: "A round metal sculpture with goggle eyes and teeth sitting on the sand at dusk." },
-  gallery: {"title": "On the ground", "kicker": "Art at Love Burn", "items": [{"name": "night-shore", "alt": "A long night view of the shore: a winged sculpture lit in blue and a line of pink and purple lights along the water.", "caption": "Lit art along the shore. Photo: theloveburn.com. No credit shown.", "wide": true}, {"name": "arts-2024", "alt": "A grid of twenty small photos of art pieces from 2024: domes, light sculptures, fire and art cars.", "caption": "Love Burn 2024 interactive arts, their collage. Photo: theloveburn.com. No credit shown."}, {"name": "heart-sculpture", "alt": "A tall faceted red heart sculpture lit from inside, against the sky at dusk.", "caption": "Heart sculpture at dusk, a still from their video. Photo: theloveburn.com. No credit shown."}]},
+  gallery: {"title": "On the ground", "kicker": "Art at Love Burn", "items": [{"name": "night-shore", "alt": "A long night view of the shore: a winged sculpture lit in blue and a line of pink and purple lights along the water.", "caption": "Lit art along the shore. Photo: Love Burn.", "wide": true}, {"name": "arts-2024", "alt": "A grid of twenty small photos of art pieces from 2024: domes, light sculptures, fire and art cars.", "caption": "Love Burn 2024 interactive arts, their collage. Photo: Love Burn."}, {"name": "heart-sculpture", "alt": "A tall faceted red heart sculpture lit from inside, against the sky at dusk.", "caption": "Heart sculpture at dusk, a still from their video. Photo: Love Burn."}]},
   grammar: "bands",
   sections: [
     {
@@ -34,7 +34,7 @@ export const page: PageDoc = {
         },
         {
           t: "p",
-          text: "Love Burn's mission is to encourage “small to large-scale interactive art”. The art team asks three things of every proposal:",
+          text: "The mission: encourage “small to large-scale interactive art”. Three questions for every piece:",
         },
         {
           t: "facts",
@@ -44,47 +44,63 @@ export const page: PageDoc = {
             { k: "Inspire", v: "Does the art offer innovative concepts that inspire others?" },
           ],
         },
-        { t: "p", text: "Interactive does not mean help yourself. Ask before you climb. See [Consent and conduct](/consent)." },
+      ],
+    },
+    {
+      id: "directory",
+      title: "Art coming to Love Burn 2027",
+      kicker: "SHOWTIME!",
+      band: "paper",
+      blocks: [
+        {
+          t: "p",
+          text: [
+            "These amazing art projects are coming to Love Burn. Your ticket helps fund the creation, shipping and sharing of these art pieces! Thank you!",
+            "In the menu, you can filter by name or sort by offering. Want to see the entire page? Scroll to the bottom right of the chart and click “Larger Version”.",
+          ],
+        },
+        {
+          t: "embed",
+          title: "Art coming to Love Burn 2027",
+          src: "https://airtable.com/embed/appZEXWPCFtaKm6NA/shr2eIKY9OLiaDAMa?viewControls=on",
+          open: "https://airtable.com/appZEXWPCFtaKm6NA/shr2eIKY9OLiaDAMa",
+          height: 720,
+        },
+        {
+          t: "p",
+          text: "The art descriptions were directly submitted by the artists through our website. We respected the artists' creative integrity by leaving the descriptive texts they provided intact.",
+        },
+        {
+          t: "cta",
+          items: [
+            { label: "2027 art spreadsheet", href: "https://airtable.com/appZEXWPCFtaKm6NA/shrmC2c2rhYNK4v0V", kind: "outline" },
+            { label: "Videos", href: "https://www.youtube.com/@Loveburn", kind: "outline" },
+          ],
+        },
       ],
     },
     {
       id: "numbers",
       title: "How much art",
-      band: "paper",
+      fold: true,
       blocks: [
         { t: "numbers", items: numbers.slice(0, 3) },
         {
           t: "p",
-          text: "Grants come with more than cash. Their list: propane, power, heavy equipment, transportation, food, tools, tickets, and even extra labor. Every year's report is on [Where the money goes](/finances).",
+          text: "Grants come with more than cash: propane, power, heavy equipment, transportation, food, tools, tickets, and even extra labor. Every year's report is on [Where the money goes](/finances).",
         },
-      ],
-    },
-    {
-      id: "directory",
-      title: "What is coming in 2027",
-      band: "night",
-      blocks: [
-        {
-          t: "p",
-          text: "The list of 2027 projects lives on the official site today, as an Airtable gallery. In this concept it becomes a directory you can search, with a page, photos and artist credit for each project.",
-        },
-        {
-          t: "unknown",
-          text: "The directory is not filled in here. Showing their artists' submissions on a concept site needs a yes first.",
-        },
-        { t: "cta", items: [{ label: "2027 art on the official site", href: SOURCES.artDirectory, kind: "outline" }] },
       ],
     },
     {
       id: "see",
       title: "Ways to see it",
-      band: "paper",
+      fold: true,
       blocks: [
         {
           t: "facts",
           rows: [
             { k: "Art tours", v: "2 PM and 4 PM, Friday and Saturday.", note: "Led by HeARTery, the art team." },
-            { k: "Effigy and Temple", v: "Both are built to burn.", note: "Each has a fire perimeter. The burn nights for 2027 are not out. See [Dates and schedule](/schedule)." },
+            { k: "Effigy and Temple", v: "Both are built to burn.", note: "Each has a fire perimeter. The 2027 ceremony and performance schedule is to be announced. See [Dates and schedule](/schedule)." },
             { k: "Art cars", v: "Mutant vehicles roam the site at 5 mph and welcome riders.", note: "See [Mutant vehicles](/mutant-vehicles)." },
             { k: "Live acts", v: "A larger share of 2027 art grants goes to performance.", note: "See the [2027 theme](/theme)." },
           ],
@@ -94,11 +110,11 @@ export const page: PageDoc = {
     {
       id: "bring",
       title: "Bring art",
-      band: "ember",
+      fold: true,
       blocks: [
         {
           t: "p",
-          text: "Proposals for 2027 are closed. 429+ came in. To see how grants work and when the next round opens, go to Art grants. You can also give to the art fund.",
+          text: "2027 art proposals are CLOSED. 429+ came in. You can still donate to the art.",
         },
         {
           t: "cta",

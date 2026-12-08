@@ -1,5 +1,6 @@
 import { SiteNav } from "@/components/site-nav";
 import { Footer } from "@/components/footer";
+import { Analytics } from "@/components/analytics";
 
 // The public site's frame: skip link, nav, main, footer. The admin has its own shell.
 export function SiteShell({ children }: { children: React.ReactNode }) {
@@ -13,6 +14,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
         {children}
       </main>
       <Footer />
+      <Analytics />
     </>
   );
 }

@@ -1,11 +1,16 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
+const GUIDE_DRIVE = "https://drive.google.com/file/d/122q3ToAZJw1MxvR1ILmsTGRaEei59Wuj/view?usp=sharing";
+const GUIDE_PDF = "/files/love-burn-dmv-guide.pdf";
+const APP_FORM = "https://airtable.com/appcWoxRFXu1uoCwY/pag2nt1aZA9vkbtOu/form";
+
 // Mutant vehicles. Grammar: bands. The state up top, four steps, then the small wheels.
 export const page: PageDoc = {
   path: "/mutant-vehicles",
-  lede: "Art cars, mutant vehicles and golf carts all register with the Love Burn DMV before the burn. There is no registration on site.",
-  chip: { label: "Open", kind: "open" },
+  lede: "Welcome to the Love Burn Department of Mutant Vehicles. 2027 applications are open to January 11, 2027. No on-site registration.",
+  chip: { label: "Applications open", kind: "open" },
+  cta: { label: "Fill out the DMV application", href: "#apply" },
   headFacts: [
     { k: "Apply by", v: "Mon, Jan 11, 2027" },
     { k: "On site", v: "No registration" },
@@ -13,7 +18,7 @@ export const page: PageDoc = {
     { k: "Questions", v: "dmv@theloveburn.com" },
   ],
   hero: { name: "poof-dragon", alt: "A dragon art car lit in purple and orange at night, breathing a jet of fire." },
-  gallery: {"title": "Art cars at Love Burn", "kicker": "From their DMV page", "items": [{"name": "scrubby-bubbles", "alt": "An art car shaped like a purple dome with a glowing red brim, parked at night.", "caption": "Scrubby Bubbles by Eddy Bullock. Photo by Chris Pelletier."}, {"name": "art-car-steampunkin", "alt": "A card showing the Steampunkin art car: a pumpkin-shaped carriage lit green and purple at night.", "caption": "Steampunkin MV. Artist Stacey McGuyver, @thesteampunkin."}, {"name": "dmv-badge", "alt": "A round badge in marquee bulbs reading Love Burn 2027, SHOWTIME!, DMV.", "caption": "The 2027 DMV badge. Graphic by Love Burn, not a photo."}]},
+  gallery: {"title": "Art cars at Love Burn", "kicker": "From the DMV", "items": [{"name": "scrubby-bubbles", "alt": "An art car shaped like a purple dome with a glowing red brim, parked at night.", "caption": "Scrubby Bubbles by Eddy Bullock. Photo by Chris Pelletier."}, {"name": "art-car-steampunkin", "alt": "A card showing the Steampunkin art car: a pumpkin-shaped carriage lit green and purple at night.", "caption": "Steampunkin MV. Artist Stacey McGuyver, @thesteampunkin."}, {"name": "dmv-badge", "alt": "A round badge in marquee bulbs reading Love Burn 2027, SHOWTIME!, DMV.", "caption": "The 2027 DMV badge."}]},
   grammar: "bands",
   sections: [
     {
@@ -25,19 +30,19 @@ export const page: PageDoc = {
           t: "theirs",
           text: "Our mission at the Love Burn Department of Mutant Vehicles is to foster artistic locomotion safely and responsibly.",
           by: "Love Burn DMV",
-          href: SOURCES.dmv,
         },
         {
           t: "p",
           text: [
             "A mutant vehicle or art car is a highly mutated, modified or decorated vehicle that drives around the event and welcomes people to ride or interact.",
-            "A plain vehicle may not drive around the event. That includes golf carts, and electric cycles without pedals.",
+            "Unmutated vehicles are not permitted to drive around the event. That includes golf carts, and electric cycles without human-powered pedals.",
+            "All of them pre-register with the DMV and pass inspection at the event to get an LBDMV tag.",
           ],
         },
         {
           t: "callout",
-          title: "No tag, no driving",
-          text: "Unregistered vehicles driven during the event are impounded until it ends.",
+          title: "No on-site registration",
+          text: "Unregistered vehicles driven during the event will be impounded for the duration of the event.",
         },
       ],
     },
@@ -71,42 +76,68 @@ export const page: PageDoc = {
       id: "steps",
       title: "Four steps to a tag",
       band: "paper",
+      fold: false,
       blocks: [
         {
           t: "steps",
           items: [
             {
               title: "Read the guide",
-              text: `The [Love Burn DMV Info Guide](${SOURCES.dmvGuide}) says what the DMV looks for.`,
+              text: `Read the [DMV Info Guide 2027](${GUIDE_DRIVE}) in its entirety. Or [download the PDF guide](${GUIDE_PDF}).`,
             },
             {
-              title: "Apply",
-              text: "Applications are open from October 2026 to January 11, 2027. Send yours early so the volunteers have time to review it.",
+              title: "Apply by January 11, 2027",
+              text: "Complete the online 2027 DMV Registration Application. Applications are open from October 2026. Submit sooner so the team has time to review.",
             },
             {
-              title: "Mutate it",
-              text: "The vehicle has to be decorated before it rolls. A bare golf cart does not pass.",
+              title: "Stop by the LBDMV at the event",
+              text: "Show your driver's license and sign the Love Burn Driving Agreement. Open Wednesday 6pm-9pm, Thursday 12pm-8pm, Friday 12pm-5pm.",
             },
             {
-              title: "Pass inspection on site",
-              text: "The DMV inspects the vehicle at the event and gives it an LBDMV tag. Then you can drive.",
+              title: "Pass inspection",
+              text: "Your MV or art car must pass an inspection that ensures the intent of your application was carried out safely.",
             },
           ],
         },
         {
           t: "cta",
           items: [
-            { label: "Apply on the official site", href: SOURCES.dmvApplication },
-            { label: "Read the DMV guide", href: SOURCES.dmvGuide },
+            { label: "Read the DMV guide", href: GUIDE_DRIVE },
+            { label: "Fill out the DMV application", href: "#apply", kind: "outline" },
           ],
-          note: "Both open the official Love Burn site. Nothing is sent from this concept site.",
+          note: "You must apply online BEFORE the deadline.",
         },
       ],
     },
     {
-      id: "golf-carts",
-      title: "Golf carts",
+      id: "apply",
+      title: "DMV application",
       band: "night",
+      fold: true,
+      blocks: [
+        {
+          t: "p",
+          text: [
+            "No mailed-in applications. None accepted at the event. The form takes about 1 hour, less if your vehicle is simple (a single layer, no trailers, lasers or flame effects).",
+            "Put your best foot forward! Better pictures and a complete description give you a better chance. You must pull off what you submit to pass on site.",
+            "ALL non-emergency vehicles, golf carts included, MUST be mutated so that no branding or advertisements are visible, and be well lit AT ALL TIMES. Vehicles that fall short are subject to immediate impound or a lock and key until they are suitably mutated.",
+          ],
+        },
+        {
+          t: "embed",
+          title: "Love Burn DMV application",
+          src: "https://airtable.com/embed/appcWoxRFXu1uoCwY/pag2nt1aZA9vkbtOu/form",
+          open: APP_FORM,
+          height: 760,
+        },
+        { t: "p", text: `Having form issues? [Open the DMV application in Airtable directly](${APP_FORM}).` },
+      ],
+    },
+    {
+      id: "golf-carts",
+      title: "What about golf carts?",
+      band: "night",
+      fold: true,
       blocks: [
         {
           t: "facts",
@@ -129,8 +160,9 @@ export const page: PageDoc = {
     },
     {
       id: "small-wheels",
-      title: "Bikes, e-bikes and Onewheels",
+      title: "What about Onewheels and bikes?",
       band: "paper",
+      fold: true,
       blocks: [
         {
           t: "facts",
@@ -145,18 +177,22 @@ export const page: PageDoc = {
             { k: "Speed", v: "5 mph for anything that can go faster." },
           ],
         },
-        { t: "p", text: "Sleeping in a vehicle is a different pass. See [Parking, RVs and vans](/vehicles)." },
+        {
+          t: "p",
+          text: "RV or large vehicle? That is a different pass: [Yes, I need an RV Pass](https://airtable.com/appJecLYmP14QT8pS/shr7fCQA1foUKr1gT). See [Parking, RVs and vans](/vehicles).",
+        },
       ],
     },
     {
       id: "help",
       title: "Need some help?",
       band: "night",
+      fold: true,
       blocks: [
         { t: "contacts", items: [{ who: "DMV volunteers", email: "dmv@theloveburn.com" }] },
         {
           t: "p",
-          text: "Unsafe driving, in an art car, on a golf cart or on a bike, is grounds for removal from the event. So is ignoring the DMV rules.",
+          text: "Unsafe biking or driving, art cars, bikes and golf carts included, and failure to comply with DMV regulations are grounds for removal from the event.",
         },
       ],
     },

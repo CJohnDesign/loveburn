@@ -1,47 +1,46 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
-// Fire and flame effects. Only what the sources say. The fire rules
-// themselves are not in anything we could read.
+const FIRE_CIRCLE = "https://docs.google.com/forms/d/e/1FAIpQLSeyN53YCLPNP0m4hUSQbjEklcilx8cHAgqyUPNGcXLAaMkoqA/viewform";
+const FIRE_PERIMETER = "https://docs.google.com/forms/d/e/1FAIpQLSe8FaBF3UPDekk7R38NadSNDwHBTSkfijjzGw09t4uXn_CC0A/viewform";
+const FLAME_EFFECTS = "https://forms.gle/o5Pi9EDYLVqkJaer5";
+
+// Fire and flame effects. The three sign-ups from Love Burn's menu and links
+// page, and the fire lines from the code of conduct.
 export const page: PageDoc = {
   path: "/fire",
-  lede: "Fire is part of the show here, and all of it is signed up ahead of time: fire circles, flame effects, performers and the people who hold the perimeter.",
+  lede: "These links help you bring your fire magic to the island. Tell us first, before you try to just bring it.",
   grammar: "bands",
   sections: [
     {
       id: "register",
-      title: "Tell them first",
+      title: "Bring your fire magic",
       band: "paper",
       blocks: [
-        {
-          t: "theirs",
-          text: "Tell us first, before you try to just bring it. Please register asap your Theme Camp, Art Car, Golf Cart, Flame Effect, Toy, and/or fantastic Art Project for approval and/or placement.",
-          by: "Love Burn, ticket questions",
-          href: SOURCES.ticketQuestions,
-        },
         {
           t: "rows",
           items: [
             {
-              label: "Camp fire circle",
-              line: "Theme camps register their fire circle.",
-              href: SOURCES.fireCircle,
+              label: "Theme camp fire circle",
+              line: "Theme Camp Fire Circle Registration.",
+              href: FIRE_CIRCLE,
             },
             {
               label: "Perform or keep it safe",
-              line: "One sign-up for fire performers and fire safety volunteers.",
-              href: SOURCES.firePerimeter,
+              line: "Fire Performer and Fire Safety Volunteer Signup.",
+              href: FIRE_PERIMETER,
             },
             {
-              label: "Flame effects",
-              line: "Flame and fire effects are submitted by form. The link is on their links page.",
-              href: SOURCES.links,
+              label: "Flame and fire effects",
+              line: "Submit Flame and Fire Effects.",
+              href: FLAME_EFFECTS,
             },
           ],
         },
         {
-          t: "p",
-          text: "All three open the official Love Burn site. Nothing is sent from this concept site.",
+          t: "theirs",
+          text: "Tell us first, before you try to just bring it. Please register asap your Theme Camp, Art Car, Golf Cart, Flame Effect, Toy, and/or fantastic Art Project for approval and/or placement.",
+          by: "Love Burn, ticket questions",
         },
       ],
     },
@@ -66,57 +65,33 @@ export const page: PageDoc = {
       ],
     },
     {
-      id: "burns",
-      title: "The burns",
+      id: "rules",
+      title: "From the code of conduct",
       band: "paper",
+      fold: true,
       blocks: [
         {
-          t: "p",
-          text: [
-            "Love Burn builds an Effigy and a Temple, and burns both. Each burn has a fire perimeter, held by volunteers.",
-            "Stay behind the line. Their code of conduct lists “behavioral violations involving the Effigy, Temple, or other Burn Perimeter violations” among the reasons a person can be removed.",
+          t: "list",
+          items: [
+            "Unsafe art installations or fires should be promptly reported to Rangers or anyone with an event radio.",
+            "Grounds for removal include failure to comply with Love Burn policies: Sound, Laser, Fire and Service Animal.",
+            "So do behavioral violations involving the Effigy, Temple, or other Burn Perimeter violations.",
           ],
         },
-        {
-          t: "unknown",
-          text: "The burn nights and times for 2027 have not been announced. When they are, they belong on [Dates and schedule](/schedule).",
-        },
-      ],
-    },
-    {
-      id: "rules",
-      title: "The fire rules",
-      band: "night",
-      blocks: [
-        {
-          t: "p",
-          text: "Love Burn has a Fire policy, and breaking it is grounds for removal. Their code of conduct names it beside the Sound, Laser and Service Animal policies.",
-        },
-        {
-          t: "unknown",
-          text: "The fire rules are not on any page we could read. In this concept they would be printed here in full: fuel, safety gear, distances, who signs off.",
-        },
-        {
-          t: "callout",
-          title: "See something unsafe?",
-          text: "Report an unsafe fire or art installation right away to a Ranger or anyone with an event radio.",
-        },
+        { t: "p", text: "The full code is on [Consent and conduct](/consent)." },
       ],
     },
     {
       id: "volunteer",
-      title: "Hold the line",
-      band: "paper",
+      title: "Volunteer for fire safety",
+      band: "night",
+      fold: true,
       blocks: [
         {
           t: "p",
-          text: "Fire Perimeter and Fire Safety are volunteer teams, and they count toward the 4 hours everyone is asked to give. See [Volunteer](/volunteer).",
+          text: "Fire Safety and Fire Perimeter are volunteer teams. Everyone is asked to volunteer at least 4 hours. See [Volunteer](/volunteer).",
         },
-        {
-          t: "cta",
-          items: [{ label: "Sign up for fire perimeter", href: SOURCES.firePerimeter }],
-          note: "This opens a Love Burn form. You need a ticket before you pick volunteer shifts.",
-        },
+        { t: "cta", items: [{ label: "Fire performer and fire safety signup", href: FIRE_PERIMETER }] },
       ],
     },
   ],
@@ -124,7 +99,6 @@ export const page: PageDoc = {
     { label: "Links to everything", url: SOURCES.links },
     { label: "Ticket questions", url: SOURCES.ticketQuestions },
     { label: "Code of conduct", url: SOURCES.consent },
-    { label: "Volunteer handbook", url: SOURCES.handbook },
   ],
   next: [
     { label: "Mutant vehicles", href: "/mutant-vehicles" },

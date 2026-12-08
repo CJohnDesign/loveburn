@@ -1,14 +1,19 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
+const UPDATE_FORM = "https://airtable.com/appPFpEUsroLJZiWX/pag3DaYcRKlEtyEhn/form";
+const REG_FORM = "https://airtable.com/appPFpEUsroLJZiWX/pagLWYyown8JH8Vwh/form";
+const SOPP = "https://sites.google.com/theloveburn.com/loveburnsopp/sopp";
+
 // Run a theme camp. Grammar: split stage. The state on the left, the action on the right.
 export const page: PageDoc = {
   path: "/camps/organize",
-  lede: "2027 theme camp registration closed on September 30, 2026. If your camp is in, this page is for updates, tickets, sound and the build.",
+  lede: "2027 theme camp submissions closed September 30, 2026. Updates only. No new registrations.",
+  cta: { label: "2027 theme camp update form", href: UPDATE_FORM },
   chip: { label: "Closed", kind: "closed" },
   headFacts: [
     { k: "Registration", v: "Closed Sep 30, 2026" },
-    { k: "Updates", v: "Open, by form" },
+    { k: "Updates", v: "Updates only, by form" },
     { k: "Builders arrive", v: "Wed, Feb 10, 2027" },
     { k: "Questions", v: "placement@theloveburn.com" },
   ],
@@ -28,154 +33,142 @@ export const page: PageDoc = {
             "When you visit a Theme Camp, they are welcoming you into their personal creations. Keep them clean, be respectful and try to play their games.",
           ],
           by: "Love Burn, theme camp info",
-          href: SOURCES.camps,
         },
         {
           t: "p",
-          text: "Every camp is led by a TCO, a Theme Camp Organizer. The TCO registers the camp, speaks for it, and gets the camp's ticket codes.",
+          text: "Theme Camps are guided by their amazing TCOs. TCO = Theme Camp Organizer. You help bring the magic and we cannot thank you enough for herding cats, er, we mean campers.",
         },
-        {
-          t: "theirs",
-          text: "You help bring the magic and we cannot thank you enough for herding cats, er, we mean campers.",
-          by: "Love Burn, to camp organizers",
-          href: SOURCES.campUpdates,
-        },
-      ],
-    },
-    {
-      id: "status",
-      title: "Where 2027 stands",
-      band: "night",
-      blocks: [
-        {
-          t: "facts",
-          rows: [
-            { k: "New camps", v: "Closed. Submissions ended September 30, 2026.", note: "No new registrations for 2027." },
-            {
-              k: "Is my camp in?",
-              v: `Check the [list of submitted camps](${SOURCES.campDirectory}) on the official site.`,
-            },
-            {
-              k: "Changes",
-              v: `Updates only, through the [theme camp update form](${SOURCES.campUpdates}).`,
-            },
-          ],
-        },
-        { t: "unknown", text: "Love Burn has not said when registration opens for the next year." },
       ],
     },
     {
       id: "updates",
-      title: "Send an update",
-      band: "paper",
+      title: "2027 updates only",
+      band: "night",
       blocks: [
-        { t: "p", text: "Use the update form when one of these is true:" },
+        {
+          t: "theirs",
+          text: "TCOs are the best. We LOVE Theme Camp Organizers! You are the voice of your camp and we totally appreciate you! Please let us know how we can best help you in this form.",
+          by: "Love Burn, to camp organizers",
+        },
         {
           t: "list",
           items: [
-            "Your number of campers changed.",
-            "You need more or fewer camp ticket codes.",
-            "Your site map changed a lot.",
-            "You are adding art to your camp.",
-            "You need to withdraw.",
-          ],
-        },
-        {
-          t: "callout",
-          title: "What the form cannot do",
-          text: [
-            "The Placement volunteers do not have time to change your camp description or small details like a logo. Plan ahead.",
-            "You cannot change from a Small Sound camp to Large Sound after approval.",
-            "Members you add later will most likely be placed in Open Camping.",
+            "Did your number of campers change?",
+            "Do you need more or less DTCs?",
+            "Did your site map dramatically change?",
+            "Do you need to withdraw?",
+            "Are you adding art to your camp?",
           ],
         },
         {
           t: "cta",
           items: [
-            { label: "Open the update form", href: SOURCES.campUpdates },
-            { label: "Try the concept camp form", href: "/start/theme-camp", kind: "outline" },
+            { label: "Theme camp updates only", href: UPDATE_FORM },
+            { label: "Zone map", href: "/map", kind: "outline" },
+            { label: "Read the SOPP", href: SOPP, kind: "outline" },
           ],
-          note: "The first button opens the official Love Burn site. The second is this concept's own form: it saves to the concept's database and reaches nobody at Love Burn.",
+          note: `Theme camp registration: SUBMISSIONS CLOSED, September 30, 2026. The [theme camp registration form](${REG_FORM}) is still linked for reference.`,
+        },
+        {
+          t: "callout",
+          title: "Please plan ahead",
+          text: [
+            "Our team of dedicated Placement volunteers does NOT have time to change your camp description or small details like logo changes.",
+            "You can NOT change from a Small Sound Camp to Large Sound after approval.",
+            "If you are adding members later, they will most likely be placed in Open Camping.",
+          ],
         },
       ],
     },
     {
+      id: "list",
+      title: "Was your theme camp submitted?",
+      band: "paper",
+      fold: true,
+      blocks: [
+        { t: "p", text: "Check here, or on [Theme camps](/camps)." },
+        {
+          t: "embed",
+          title: "Registered 2027 theme camp list",
+          src: "https://airtable.com/embed/appPFpEUsroLJZiWX/shr7zB5ch5Gp7TZsz?viewControls=on",
+          open: "https://airtable.com/appPFpEUsroLJZiWX/shr7zB5ch5Gp7TZsz",
+          height: 640,
+        },
+        {
+          t: "embed",
+          title: "Registered 2027 theme camp spreadsheet",
+          src: "https://airtable.com/embed/appPFpEUsroLJZiWX/shrmiTuHTK1LEIFQj?viewControls=on",
+          open: "https://airtable.com/appPFpEUsroLJZiWX/shrmiTuHTK1LEIFQj",
+          height: 640,
+        },
+        { t: "videos", items: [{ id: "WALbrflh6_0", title: "Theme camp video" }] },
+      ],
+    },
+    {
       id: "tickets",
-      title: "Camp ticket codes",
+      title: "DTCs: Directed Ticket Codes",
       band: "night",
+      fold: true,
       blocks: [
         {
           t: "theirs",
-          text: "Returning Theme Camps in good standing (which was almost everyone) were awarded most if not all of their Directed Theme Camp Tickets.",
+          text: "Returning Theme Camps in good standing (which was almost everyone) were awarded most if not all of their Directed Theme Camp Tickets. DTC Ticket Codes were released in October based on applications received. We rely on you accurately estimating your camp needs for DTCs and do not include expected artist tickets.",
           by: "Love Burn, theme camp info",
-          href: SOURCES.camps,
         },
         {
           t: "facts",
           rows: [
-            { k: "What a DTC is", v: "A Directed Theme Camp code. One code buys one entry ticket.", note: "Parking is separate." },
-            { k: "Who has them", v: "Codes went by email to registered camp organizers in October, based on the applications received." },
-            { k: "Early Bird price", v: "Codes had to be redeemed by December 6, 2026 to get it.", note: "That date has passed." },
-            { k: "Placement", v: "Camp placement is based on the camp tickets registered.", note: "Their advice: secure your tickets so your camp gets placed." },
+            { k: "What a DTC is", v: "Each DTC code buys 1 entry ticket only.", note: "Does not include a parking pass." },
+            { k: "Who has them", v: "Codes are with your Theme Camp Organizer." },
+            { k: "Early Bird price", v: "Redeem by Sunday, December 6, 2026 before midnight." },
           ],
         },
-        { t: "p", text: "Prices and the rest of the ticket rules are on [Tickets](/tickets)." },
+        {
+          t: "cta",
+          items: [{ label: "Redeem DGS now", href: "https://loveburn.ticketspice.com/loveburn", kind: "outline" }],
+          note: "The rest of the ticket rules are on [Tickets](/tickets).",
+        },
       ],
     },
     {
       id: "build",
       title: "Before you build",
       band: "paper",
+      fold: true,
       blocks: [
         {
-          t: "steps",
+          t: "list",
           items: [
-            {
-              title: "Read the SOPP",
-              text: "The Site Operations Program Protocols are required reading for every organizer. See [Site operations](/sopp).",
-            },
-            {
-              title: "Know your sound class",
-              text: "It is set at approval and does not go up. Quiet hours and what happens after a warning are on [Sound](/sound).",
-            },
-            {
-              title: "Register fire",
-              text: "Fire circles and flame effects are registered ahead of time. See [Fire and flame effects](/fire).",
-            },
-            {
-              title: "Ask for heavy equipment",
-              text: `Tell the Heavy Equipment leads what you need. Asking does not guarantee access. Today their [heavy equipment page](${SOURCES.heavyEquipment}) says the form is coming soon.`,
-            },
-            {
-              title: "Flag your deliveries",
-              text: `Anyone delivering or picking up without a ticket and wristband needs a temporary pass, one request per delivery and per pickup. The request form is on their [links page](${SOURCES.links}).`,
-            },
-            {
-              title: "List your camp and events",
-              text: `Love Burn uses the Dust app for camp and event listings. Organizers add their own. Start from the [workshops page](${SOURCES.workshops}).`,
-            },
+            `**Read the SOPP.** All TCOs read the Operations [Site Operations Program Protocols (SOPP)](${SOPP}). See [Site operations](/sopp).`,
+            "**Fire.** Theme camp fire circles and flame effects register first. See [Fire and flame effects](/fire).",
+            "**Deliveries of RVs or anything.** If a delivery is made by someone without a ticket and a wristband, fill out the [Service Provider Alliance Temporary Pass Request](https://airtable.com/appcWoxRFXu1uoCwY/shrRsLyMdH7CK4qj8) once for every delivery and every pickup.",
+            "**Dust.** Add your [theme camp listing](https://edit.dust.events/loveburn/camps) and your [events](https://edit.dust.events/loveburn/events) in Dust. See [Workshops and events](/workshops).",
+            "**Builders.** Builders listed on your camp application do not need a Work Access Pass to arrive on Wednesday, February 10. Builders only. Everyone else arrives Thursday, February 11, 2027 at General Entry. Hours are on [Dates and schedule](/schedule).",
           ],
         },
+      ],
+    },
+    {
+      id: "heavy",
+      title: "Need heavy equipment?",
+      band: "night",
+      fold: true,
+      blocks: [
         {
-          t: "facts",
-          rows: [
-            {
-              k: "Builders",
-              v: "Builders named on your camp application can arrive Wednesday, February 10, 2027.",
-              note: "They do not need a Work Access Pass. Builders only. Everyone else comes in at general entry on Thursday, February 11.",
-            },
+          t: "p",
+          text: [
+            "Does your art project or theme camp need heavy equipment? **Form coming soon.**",
+            "The form notifies the Heavy Equipment leads of your desires and plans. Filling it out does NOT guarantee you access to anything, but it is the first step.",
           ],
         },
-        {
-          t: "unknown",
-          text: "The 2027 date by which camps must have their structures off site is not on the pages we read. The gate hours shown on the official site are from past years.",
-        },
+        { t: "cta", items: [{ label: "Read SOPP", href: SOPP, kind: "outline" }] },
       ],
     },
     {
       id: "help",
       title: "Who to ask",
       band: "night",
+      fold: true,
       blocks: [
         {
           t: "contacts",
@@ -190,7 +183,7 @@ export const page: PageDoc = {
         },
         {
           t: "p",
-          text: "Be specific. Include your name, phone number and camp. There are thousands of participants and only a few leads.",
+          text: "Be very specific. Include your phone number, name and the details. There are thousands of participants and only a few of us.",
         },
       ],
     },

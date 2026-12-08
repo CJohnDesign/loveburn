@@ -1,13 +1,13 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
-// Workshops and events. Grammar: editorial. Love Burn does not program
-// these: camps do, and the live list is in the Dust app.
+// Workshops and events. Grammar: bands. Mirrors their /workshops page: Dust
+// listing links for organizers, the three Airtable lists, their FAQ answers.
 export const page: PageDoc = {
   path: "/workshops",
-  lede: "Classes, music, talks and strange little shows, all weekend, all free. Camps host them. The live list is in the Dust app.",
+  lede: "We love events, music and workshops. All free. Listings live in the Dust app.",
   hero: { name: "performer-shakti", alt: "A performer standing in dark water with both arms raised, head thrown back." },
-  grammar: "editorial",
+  grammar: "bands",
   sections: [
     {
       id: "cost",
@@ -20,64 +20,77 @@ export const page: PageDoc = {
             "Nada.",
             "Love Burn celebrates the gifting economy. Participants bring their talents, skills, stories, music, ideas, and creative sparks to share with the community.",
           ],
-          by: "Love Burn, workshops page",
-          href: SOURCES.workshops,
+          by: "Love Burn",
         },
       ],
     },
     {
-      id: "list",
-      title: "What is on, and when",
+      id: "dust",
+      title: "Theme camp organizers: get listed in Dust",
       blocks: [
         {
           t: "p",
-          text: "Love Burn does not write the program. Theme camps do, and they post their events, music and workshops in the Dust app. Download it before you arrive.",
-        },
-        { t: "cta", items: [{ label: "Get the Dust app", href: SOURCES.dust, kind: "solid" }] },
-        {
-          t: "unknown",
-          text: "We could not confirm whether the 2027 listings are in Dust yet. The ticket store says the app link opens “around November/December”.",
+          text: "Love Burn is using the app called DUST for events and camp listings. Get listed and share your workshops there.",
         },
         {
-          t: "facts",
-          rows: [
-            { k: "Art tours", v: "2 PM and 4 PM, Friday and Saturday.", note: "Led by HeARTery, the art team." },
-            { k: "Kids", v: "Kidsville runs kids activities daily.", note: "See [Kids](/kids)." },
-            { k: "Burn nights", v: "Not published for 2027.", note: "See [Dates and schedule](/schedule)." },
+          t: "cta",
+          items: [
+            { label: "TC listing in DUST", href: "https://edit.dust.events/loveburn/camps", kind: "solid" },
+            { label: "TC events in DUST", href: "https://edit.dust.events/loveburn/events", kind: "solid" },
+            { label: "Get the Dust app", href: SOURCES.dust, kind: "outline" },
           ],
+        },
+      ],
+    },
+    {
+      id: "lists",
+      title: "Workshops, music and dance",
+      fold: true,
+      blocks: [
+        {
+          t: "embed",
+          title: "Workshops Gallery",
+          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk?backgroundColor=cyan&viewControls=on",
+          open: "https://airtable.com/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk/tblkSTcICj8wfcYWj?backgroundColor=cyan&viewControls=on",
+        },
+        {
+          t: "embed",
+          title: "Music and Dance",
+          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrlutwNgZeM3to7D?backgroundColor=cyan&viewControls=on",
+          open: "https://airtable.com/appymoMM8GAdlplDS/shrlutwNgZeM3to7D",
+        },
+        {
+          t: "embed",
+          title: "Music and Dance Calendar",
+          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrL5fyowTQ7LzWxZ?backgroundColor=cyan&viewControls=on",
+          open: "https://airtable.com/appymoMM8GAdlplDS/shrL5fyowTQ7LzWxZ",
         },
       ],
     },
     {
       id: "teach",
       title: "Have something to teach?",
+      fold: true,
       blocks: [
         {
           t: "theirs",
           text: "Bring it. Connect with a Theme Camp to host it.",
-          by: "Love Burn, workshops page",
-          href: SOURCES.workshops,
+          by: "Love Burn",
         },
         {
-          t: "steps",
+          t: "rows",
           items: [
-            { title: "Find a host", text: "A camp with the space and the hours. See [Theme camps](/camps)." },
-            {
-              title: "Get it listed",
-              text: "The camp's organizer adds it to Dust. Organizers: [camp listing](https://edit.dust.events/loveburn/camps) and [events and music](https://edit.dust.events/loveburn/events).",
-            },
-            { title: "Say what is in it", text: "If you serve food or hand out gifts, tell people the ingredients. Ask before you touch or film anyone." },
+            { label: "Non-TC events: workshops or music", line: "Not with a theme camp? Share it here.", href: "/history#music" },
+            { label: "Want to bring a performance art piece?", line: "Submit an art proposal.", href: "/art-grants" },
+            { label: "Find a host", line: "The 2027 theme camps.", href: "/camps" },
           ],
-        },
-        {
-          t: "p",
-          text: "A bigger performance piece is art, and goes through an art proposal. Those are closed for 2027. See [Art grants](/art-grants).",
         },
       ],
     },
     {
       id: "paid",
-      title: "Does anyone get paid?",
+      title: "Do teachers, musicians, artists or speakers get paid?",
+      fold: true,
       blocks: [
         {
           t: "theirs",
@@ -85,14 +98,27 @@ export const page: PageDoc = {
             "Not for workshops, music time, talks, or classes.",
             "As an art-focused event, Love Burn does not pay participants to teach classes, play music, speak, or host workshops. Love Burn is a participatory event built around gifting, creativity, and shared effort.",
             "The event provides the venue, the people, the environment, and the opportunity for expression.",
+            "Love Burn does award many art grants to help fund the building, shipping, and installation of interactive art projects. Over the last several years, Love Burn has awarded millions of dollars in support to more than a thousand interactive art projects.",
           ],
-          by: "Love Burn, workshops page",
-          href: SOURCES.workshops,
+          by: "Love Burn",
         },
+      ],
+    },
+    {
+      id: "tickets",
+      title: "Does everyone buy a ticket?",
+      fold: true,
+      blocks: [
         {
-          t: "p",
-          text: "What Love Burn does fund is interactive art: building it, shipping it and installing it. For 2027 a larger share of those grants goes to performance groups and live acts. See the [2027 theme](/theme).",
+          t: "theirs",
+          text: [
+            "Everyone buys a ticket to help cover event production costs.",
+            "Bathrooms cost money. Power grids cost money. Venue costs money. Infrastructure costs money. Keeping the event safe, clean, and functional costs money.",
+            "Love Burn is volunteer-run. Everyone helps bring the magic.",
+          ],
+          by: "Love Burn",
         },
+        { t: "cta", items: [{ label: "Tickets", href: "/tickets", kind: "primary" }] },
       ],
     },
   ],

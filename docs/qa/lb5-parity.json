@@ -1,0 +1,2643 @@
+{
+ "base": "http://localhost:3111",
+ "at": "2026-12-08T04:32:20.554Z",
+ "summary": {
+  "theirPaths": 66,
+  "pathsOk": 66,
+  "targets": 137,
+  "present": 132,
+  "leftOut": 5,
+  "missing": 0,
+  "ourPages": 40,
+  "ourPagesOk": 40,
+  "appLinks": 0,
+  "live": false,
+  "selfLinks": 242
+ },
+ "paths": [
+  {
+   "path": "/",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/",
+   "hops": []
+  },
+  {
+   "path": "/tickets",
+   "theirs": "301 -> https://tickets.theloveburn.com/2027",
+   "ours": 200,
+   "lands": "/tickets",
+   "hops": []
+  },
+  {
+   "path": "/ticketquestions",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/tickets",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/theme",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/theme",
+   "hops": []
+  },
+  {
+   "path": "/artsubmissions",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/art-grants",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/artproposals",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/art-grants",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/art",
+   "theirs": "301 -> https://theloveburn.com/artproposals",
+   "ours": 200,
+   "lands": "/art",
+   "hops": []
+  },
+  {
+   "path": "/artists",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/art",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/artsheet",
+   "theirs": "301 -> https://airtable.com/appZEXWPCFtaKm6NA/shrmC2c2rhYNK4v0V",
+   "ours": 200,
+   "lands": "/art",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/themecamps",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/camps",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/themecamp2026",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/camps/organize",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/themecamps2026",
+   "theirs": "301 -> https://theloveburn.com/themecamp2026",
+   "ours": 200,
+   "lands": "/camps/organize",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/themecampupdates",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/camps/organize",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/tcupdate",
+   "theirs": "301 -> https://airtable.com/appPFpEUsroLJZiWX/pag3DaYcRKlEtyEhn/form",
+   "ours": 200,
+   "lands": "/camps/organize",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/heavyequipment",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/camps/organize",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/dmv",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/mutant-vehicles",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/dmvguide",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/mutant-vehicles",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/dmvapplication",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/mutant-vehicles",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/workshops",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/workshops",
+   "hops": []
+  },
+  {
+   "path": "/music",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/history",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/volunteer",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/volunteer",
+   "hops": []
+  },
+  {
+   "path": "/signup",
+   "theirs": "301 -> https://signup.com/group/41483544022",
+   "ours": 200,
+   "lands": "/volunteer",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/handbook",
+   "theirs": "301 -> https://drive.google.com/file/d/1P3_-HH-SxEIuaMP_w3bfo0CDAnOjk4Kw/view?usp=sharing",
+   "ours": 200,
+   "lands": "/volunteer/handbook",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/esd",
+   "theirs": "301 -> https://docs.google.com/forms/d/e/1FAIpQLSfwsRWHr-gARUnRSFpf_9M4H1ip3S-J1NlR997qDRwxsxiSTw/viewform",
+   "ours": 200,
+   "lands": "/volunteer",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/volunteer-team",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/about",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/survivalguide",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/guide",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/principles",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/principles",
+   "hops": []
+  },
+  {
+   "path": "/consent",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/consent",
+   "hops": []
+  },
+  {
+   "path": "/children",
+   "theirs": "301 -> https://airtable.com/appJecLYmP14QT8pS/shr6A84s5Pni9sTa3",
+   "ours": 200,
+   "lands": "/kids",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/discountapp",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/tickets/low-income",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/rv",
+   "theirs": "301 -> https://airtable.com/appJecLYmP14QT8pS/shr7fCQA1foUKr1gT",
+   "ours": 200,
+   "lands": "/vehicles",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/pumpouts",
+   "theirs": "301 -> https://tickets.theloveburn.com/pumpout27",
+   "ours": 200,
+   "lands": "/vehicles",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/ice",
+   "theirs": "301 -> https://tickets.theloveburn.com/ice27",
+   "ours": 200,
+   "lands": "/guide",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/map",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/map",
+   "hops": []
+  },
+  {
+   "path": "/zonemap",
+   "theirs": "301 -> https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/69235aead94c466cf8c72281.png",
+   "ours": 200,
+   "lands": "/map",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/2026map",
+   "theirs": "301 -> https://www.google.com/maps/d/u/0/edit?mid=1vxScg_HJkn9lQFnljYaUjMY092cigAI&usp=sharing",
+   "ours": 200,
+   "lands": "/map",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/earthmap",
+   "theirs": "301 -> https://www.google.com/maps/d/edit?mid=1JlzBspUpqaBXdOvTPSMEqLmY4a6al8U&usp=sharing",
+   "ours": 200,
+   "lands": "/map",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/fulldisclosure",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/finances",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/donation-998281",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/donate",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/contact",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/contact",
+   "hops": []
+  },
+  {
+   "path": "/links",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/links",
+   "hops": []
+  },
+  {
+   "path": "/logos",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/media",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/graphics",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/media",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/newsletters",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/news",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/newsletter-submissions",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/news",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/videos",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/media",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/feedback",
+   "theirs": "301 -> https://airtable.com/appLcEusZjNNvB0mi/shrIP4597hYhHed1Q",
+   "ours": 200,
+   "lands": "/feedback",
+   "hops": []
+  },
+  {
+   "path": "/firecircle",
+   "theirs": "301 -> https://docs.google.com/forms/d/e/1FAIpQLSeyN53YCLPNP0m4hUSQbjEklcilx8cHAgqyUPNGcXLAaMkoqA/viewform?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExVnpvNHZFRmVWb245aFU3VXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR5jZ9plqoN0yFkAMrHP0qc4fkOWzhHmaWOHMVq1jL4K5CcAZW4o_FJ9yp2-MA_aem_1_5AO2-BAPFT_rzZD3FMHg",
+   "ours": 200,
+   "lands": "/fire",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/fireperimeter",
+   "theirs": "301 -> https://docs.google.com/forms/d/e/1FAIpQLSe8FaBF3UPDekk7R38NadSNDwHBTSkfijjzGw09t4uXn_CC0A/viewform",
+   "ours": 200,
+   "lands": "/fire",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/sopp",
+   "theirs": "301 -> https://theloveburn.com/themecamp2026",
+   "ours": 200,
+   "lands": "/sopp",
+   "hops": []
+  },
+  {
+   "path": "/waiver",
+   "theirs": "301 -> https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/66fc90f80d8afbaa3d3bebac.pdf",
+   "ours": 200,
+   "lands": "/waiver",
+   "hops": []
+  },
+  {
+   "path": "/lnt",
+   "theirs": "301 -> https://sites.google.com/view/moop-map-check-out/home",
+   "ours": 200,
+   "lands": "/leave-no-trace",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/privacy_policy",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/privacy",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/faq",
+   "theirs": "404",
+   "ours": 200,
+   "lands": "/faq",
+   "hops": []
+  },
+  {
+   "path": "/about",
+   "theirs": "404",
+   "ours": 200,
+   "lands": "/about",
+   "hops": []
+  },
+  {
+   "path": "/archive",
+   "theirs": "404",
+   "ours": 200,
+   "lands": "/history",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/2026",
+   "theirs": "404",
+   "ours": 200,
+   "lands": "/history",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/sound",
+   "theirs": "404",
+   "ours": 200,
+   "lands": "/sound",
+   "hops": []
+  },
+  {
+   "path": "/accessibility",
+   "theirs": "404",
+   "ours": 200,
+   "lands": "/accessibility",
+   "hops": []
+  },
+  {
+   "path": "/gatehours",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/schedule",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/ThemeCamps",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/camps",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/dmvapp",
+   "theirs": "301 -> https://airtable.com/appcWoxRFXu1uoCwY/pag2nt1aZA9vkbtOu/form",
+   "ours": 200,
+   "lands": "/mutant-vehicles",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/DMV",
+   "theirs": "200",
+   "ours": 200,
+   "lands": "/mutant-vehicles",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/workshopsubmission",
+   "theirs": "404",
+   "ours": 200,
+   "lands": "/workshops",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/RV",
+   "theirs": "301 -> https://airtable.com/appJecLYmP14QT8pS/shr7fCQA1foUKr1gT",
+   "ours": 200,
+   "lands": "/vehicles",
+   "hops": [
+    307
+   ]
+  },
+  {
+   "path": "/SOPP",
+   "theirs": "301 -> https://theloveburn.com/themecamp2026",
+   "ours": 200,
+   "lands": "/sopp",
+   "hops": [
+    307
+   ]
+  }
+ ],
+ "targets": [
+  {
+   "url": "https://api.leadconnectorhq.com/widget/form/c0fksYxLa8lvzvY1Gjzp",
+   "kind": "form",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://files.leadconnectorhq.com/file/6b16f2fd69ff568166569d62/draft-love-burn-2027-arrival-guide.png",
+   "kind": "file",
+   "theirPages": [
+    "/gatehours"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/schedule",
+    "/getting-there"
+   ],
+   "file": "/files/love-burn-2027-arrival-guide.png"
+  },
+  {
+   "url": "https://forms.gle/o5Pi9EDYLVqkJaer5",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/fire",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://facebook.com/theloveburn",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/new-here",
+    "/links",
+    "/news",
+    "/media",
+    "/contact"
+   ]
+  },
+  {
+   "url": "https://www.facebook.com/groups/loveburngroup/",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/new-here",
+    "/camps",
+    "/participate",
+    "/faq",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://www.instagram.com/theloveburn/",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/links",
+    "/news",
+    "/contact"
+   ]
+  },
+  {
+   "url": "https://youtube.com/c/loveburn",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/art",
+    "/links",
+    "/principles",
+    "/history",
+    "/news"
+   ]
+  },
+  {
+   "url": "https://apps.apple.com/us/app/love-burn-miami/id1448575957",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/links"
+   ]
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.app.loveburn&fbclid=IwAR3VOt4gXoqZrfe9nd6wjeNibFj5jyjK8hcyVrTbYoxUcnnJXAfth76qe5o",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/links"
+   ]
+  },
+  {
+   "url": "https://tickets.theloveburn.com/2027",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/tickets",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/new-here",
+    "/schedule",
+    "/workshops",
+    "/tickets",
+    "/vehicles"
+   ]
+  },
+  {
+   "url": "https://dust.events/",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/map",
+    "/camps",
+    "/workshops",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://www.facebook.com/groups/8330977950325827/",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/new-here",
+    "/links"
+   ]
+  },
+  {
+   "url": "http://ones.so/",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "left out on purpose",
+   "ours": [],
+   "why": "stray \".\" link in their footer"
+  },
+  {
+   "url": "mailto:volunteers@theloveburn.com",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "present",
+   "ours": [
+    "/",
+    "/new-here",
+    "/theme",
+    "/schedule",
+    "/map"
+   ]
+  },
+  {
+   "url": "https://app.completecoursecreator.com/",
+   "kind": "link",
+   "theirPages": [
+    "/",
+    "/ticketquestions",
+    "/theme",
+    "/artsubmissions",
+    "/artproposals",
+    "/artists"
+   ],
+   "onEveryPage": true,
+   "status": "left out on purpose",
+   "ours": [],
+   "why": "stray GoHighLevel login link in their footer, not Love Burn content"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=M_yBYiPMBMg",
+   "kind": "video",
+   "theirPages": [
+    "/",
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/",
+    "/media"
+   ]
+  },
+  {
+   "url": "mailto:tickets@theloveburn.com",
+   "kind": "link",
+   "theirPages": [
+    "/ticketquestions",
+    "/links"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/",
+    "/new-here",
+    "/theme",
+    "/schedule",
+    "/map"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/appymoMM8GAdlplDS/shrmQDr19qdKK4Stu?backgroundColor=cyan&viewControls=on",
+   "kind": "embed",
+   "theirPages": [
+    "/theme"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/theme"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk?backgroundColor=cyan&viewControls=on",
+   "kind": "embed",
+   "theirPages": [
+    "/theme",
+    "/workshops"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/theme"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/appymoMM8GAdlplDS/shrlutwNgZeM3to7D?backgroundColor=cyan&viewControls=on",
+   "kind": "embed",
+   "theirPages": [
+    "/theme",
+    "/workshops"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/theme",
+    "/workshops"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/appymoMM8GAdlplDS/shrL5fyowTQ7LzWxZ?backgroundColor=cyan&viewControls=on",
+   "kind": "embed",
+   "theirPages": [
+    "/theme",
+    "/workshops"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/theme",
+    "/workshops"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appZEXWPCFtaKm6NA/shr1OeKiEhpUKIwkf",
+   "kind": "link",
+   "theirPages": [
+    "/artsubmissions"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/art-grants"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rbZUW7awZ6Q",
+   "kind": "video",
+   "theirPages": [
+    "/artsubmissions",
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/art-grants",
+    "/media"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appZEXWPCFtaKm6NA/pag1ytRqyhwaXdZTE/form",
+   "kind": "link",
+   "theirPages": [
+    "/artproposals"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/art-grants",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/appZEXWPCFtaKm6NA/shr2eIKY9OLiaDAMa?viewControls=on",
+   "kind": "embed",
+   "theirPages": [
+    "/artists"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/art"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appZEXWPCFtaKm6NA/shrmC2c2rhYNK4v0V",
+   "kind": "redirect",
+   "theirPages": [
+    "/artsheet"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/art",
+    "/art-grants"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/appPFpEUsroLJZiWX/shr7zB5ch5Gp7TZsz?viewControls=on",
+   "kind": "embed",
+   "theirPages": [
+    "/themecamps",
+    "/themecamp2026",
+    "/ThemeCamps"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/camps",
+    "/camps/organize"
+   ]
+  },
+  {
+   "url": "https://loveburn.ticketspice.com/loveburn",
+   "kind": "link",
+   "theirPages": [
+    "/themecamp2026",
+    "/contact"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/camps/organize",
+    "/contact"
+   ]
+  },
+  {
+   "url": "https://sites.google.com/theloveburn.com/loveburnsopp/sopp",
+   "kind": "link",
+   "theirPages": [
+    "/themecamp2026",
+    "/heavyequipment"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/camps/organize",
+    "/sopp",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/appPFpEUsroLJZiWX/shrmiTuHTK1LEIFQj?viewControls=on",
+   "kind": "embed",
+   "theirPages": [
+    "/themecamp2026"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/camps/organize"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WALbrflh6_0",
+   "kind": "video",
+   "theirPages": [
+    "/themecamp2026"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/camps/organize"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appPFpEUsroLJZiWX/pagLWYyown8JH8Vwh/form",
+   "kind": "link",
+   "theirPages": [
+    "/themecampupdates"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/camps/organize"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appPFpEUsroLJZiWX/pag3DaYcRKlEtyEhn/form",
+   "kind": "link",
+   "theirPages": [
+    "/themecampupdates",
+    "/tcupdate"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/camps/organize"
+   ]
+  },
+  {
+   "url": "https://drive.google.com/file/d/122q3ToAZJw1MxvR1ILmsTGRaEei59Wuj/view?usp=sharing",
+   "kind": "link",
+   "theirPages": [
+    "/dmv",
+    "/dmvguide",
+    "/DMV"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/mutant-vehicles"
+   ]
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/68db1e4181411518a6dcc61e.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/dmv",
+    "/DMV"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/mutant-vehicles"
+   ],
+   "file": "/files/love-burn-dmv-guide.pdf"
+  },
+  {
+   "url": "https://airtable.com/embed/appcWoxRFXu1uoCwY/pag2nt1aZA9vkbtOu/form",
+   "kind": "embed",
+   "theirPages": [
+    "/dmvapplication",
+    "/dmvapp"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/mutant-vehicles"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk/tblkSTcICj8wfcYWj?backgroundColor=cyan&viewControls=on",
+   "kind": "link",
+   "theirPages": [
+    "/workshops"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/workshops"
+   ]
+  },
+  {
+   "url": "https://edit.dust.events/loveburn/camps",
+   "kind": "link",
+   "theirPages": [
+    "/workshops"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/workshops",
+    "/camps/organize"
+   ]
+  },
+  {
+   "url": "https://edit.dust.events/loveburn/events",
+   "kind": "link",
+   "theirPages": [
+    "/workshops",
+    "/music"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/workshops",
+    "/camps/organize",
+    "/history"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appBVGHrE40qo2kh5/shrOxv5r8eO4hVVsI",
+   "kind": "link",
+   "theirPages": [
+    "/music"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/history"
+   ]
+  },
+  {
+   "url": "https://theloveburn.com/workshopsubmission",
+   "kind": "link",
+   "theirPages": [
+    "/music"
+   ],
+   "onEveryPage": false,
+   "status": "left out on purpose",
+   "ours": [],
+   "why": "404 on their site today"
+  },
+  {
+   "url": "https://airtable.com/appymoMM8GAdlplDS/shrtU2NJP5CbeeNog",
+   "kind": "link",
+   "theirPages": [
+    "/music"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/history"
+   ]
+  },
+  {
+   "url": "https://drive.google.com/file/d/13Kl4xLchmX47i6QT4zXoG_0lA7ptCMxc/view?usp=sharing",
+   "kind": "link",
+   "theirPages": [
+    "/volunteer"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/volunteer"
+   ]
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfwsRWHr-gARUnRSFpf_9M4H1ip3S-J1NlR997qDRwxsxiSTw/viewform?usp=send_form",
+   "kind": "link",
+   "theirPages": [
+    "/volunteer",
+    "/esd"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/volunteer"
+   ]
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/69646c3fc7683ba3f7bd30a1.jpg",
+   "kind": "link",
+   "theirPages": [
+    "/volunteer"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/volunteer"
+   ],
+   "file": "/files/volunteer-signup-instructions.jpg"
+  },
+  {
+   "url": "https://forms.gle/rw3mFteDeaUq97so8",
+   "kind": "link",
+   "theirPages": [
+    "/volunteer"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/volunteer"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/app295LFBgSXYdxuQ/pagq09hpV66wRQKuc/form",
+   "kind": "embed",
+   "theirPages": [
+    "/volunteer"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/volunteer"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/shrvRDugnDzc6bYmm?backgroundColor=blue",
+   "kind": "embed",
+   "theirPages": [
+    "/volunteer",
+    "/volunteer-team"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/volunteer",
+    "/about"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6ETquq0kips",
+   "kind": "video",
+   "theirPages": [
+    "/volunteer",
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/volunteer",
+    "/media"
+   ]
+  },
+  {
+   "url": "https://signup.com/group/41483544022",
+   "kind": "redirect",
+   "theirPages": [
+    "/signup"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/volunteer",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://drive.google.com/file/d/1P3_-HH-SxEIuaMP_w3bfo0CDAnOjk4Kw/view?usp=sharing",
+   "kind": "redirect",
+   "theirPages": [
+    "/handbook"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/volunteer",
+    "/volunteer/handbook"
+   ]
+  },
+  {
+   "url": "https://docs.google.com/document/d/e/2PACX-1vSHDsMktDvZ_zXE_6rBkbWTmkLCISkBSVjL-jhmPF2bkGXGD9cyYotTB8I0j6WF1qen2Mka7vWr2FkE/pub",
+   "kind": "link",
+   "theirPages": [
+    "/survivalguide"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/guide"
+   ]
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJW3QVPLe12YgR0KU7s72boRI",
+   "kind": "link",
+   "theirPages": [
+    "/survivalguide"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/guide",
+    "/getting-there"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Tpotg8u-wrA",
+   "kind": "video",
+   "theirPages": [
+    "/survivalguide"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/guide"
+   ]
+  },
+  {
+   "url": "https://burningman.org/about/10-principles/",
+   "kind": "link",
+   "theirPages": [
+    "/principles"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/principles"
+   ]
+  },
+  {
+   "url": "https://signup.com/go/aiDcCuM",
+   "kind": "link",
+   "theirPages": [
+    "/principles",
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/principles",
+    "/finances"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=M06QNlY8IcA",
+   "kind": "video",
+   "theirPages": [
+    "/principles"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/principles"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=f23H2u5D7cE",
+   "kind": "video",
+   "theirPages": [
+    "/principles"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/principles"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=LACJo8uUkbw",
+   "kind": "video",
+   "theirPages": [
+    "/principles"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/principles"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Exobo1GmYjs",
+   "kind": "video",
+   "theirPages": [
+    "/consent"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/consent"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appJecLYmP14QT8pS/shr6A84s5Pni9sTa3",
+   "kind": "redirect",
+   "theirPages": [
+    "/children"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/kids",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appJecLYmP14QT8pS/shrbfmG6xHwe93zVd",
+   "kind": "link",
+   "theirPages": [
+    "/discountapp"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/tickets/low-income"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appJecLYmP14QT8pS/shr7fCQA1foUKr1gT",
+   "kind": "redirect",
+   "theirPages": [
+    "/rv",
+    "/RV"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/vehicles",
+    "/mutant-vehicles",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://tickets.theloveburn.com/pumpout27",
+   "kind": "redirect",
+   "theirPages": [
+    "/pumpouts"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/map",
+    "/vehicles"
+   ]
+  },
+  {
+   "url": "https://tickets.theloveburn.com/ice27",
+   "kind": "redirect",
+   "theirPages": [
+    "/ice"
+   ],
+   "onEveryPage": false,
+   "status": "left out on purpose",
+   "ours": [],
+   "why": "their ice link dead-ends at their home page; ours says \"opening soon\" as their ticket page does"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/69235aea2463d741c24a8f2b.png",
+   "kind": "link",
+   "theirPages": [
+    "/map"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/map"
+   ],
+   "file": "/files/maps/2026-context-map.png"
+  },
+  {
+   "url": "https://earth.google.com/web/data=MigKJgokCiAxUEZxeExTcHRhSXJTYnZrc3NBMGlRRGJaOW90QTY4RSAC",
+   "kind": "link",
+   "theirPages": [
+    "/map"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/map"
+   ]
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/65c530a58e19e12250c023a6.jpeg",
+   "kind": "link",
+   "theirPages": [
+    "/map"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/map"
+   ],
+   "file": "/files/maps/2024-graphics-map.jpeg"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/65b3fc27e8c6bc510d58ddca.jpeg",
+   "kind": "link",
+   "theirPages": [
+    "/map"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/map"
+   ],
+   "file": "/files/maps/2024-shuttle-map.jpeg"
+  },
+  {
+   "url": "https://earth.google.com/web/data=MjUKMwoxCiAxVlNfTGNjS1A1MFFrdzIyUG5BUHhvRFQ5c0RFS1BCbxILCgllMzU0N2JlXzAgAg",
+   "kind": "link",
+   "theirPages": [
+    "/map"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/map"
+   ]
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/63dbdb36077c9a5a0a47b377.png",
+   "kind": "link",
+   "theirPages": [
+    "/map"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/map"
+   ],
+   "file": "/files/maps/2023-google-map.png"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/63dbdcf3bf2b74acb3847c85.png",
+   "kind": "link",
+   "theirPages": [
+    "/map"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/map"
+   ],
+   "file": "/files/maps/2023-shuttle-map.png"
+  },
+  {
+   "url": "https://www.google.com/maps/d/embed?mid=1vxScg_HJkn9lQFnljYaUjMY092cigAI&ehbc=2E312F",
+   "kind": "embed",
+   "theirPages": [
+    "/map",
+    "/2026map"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/map"
+   ]
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/69235aead94c466cf8c72281.png",
+   "kind": "redirect",
+   "theirPages": [
+    "/zonemap"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/map"
+   ],
+   "file": "/files/maps/2026-zone-map.png"
+  },
+  {
+   "url": "https://www.google.com/maps/d/edit?mid=1JlzBspUpqaBXdOvTPSMEqLmY4a6al8U&usp=sharing",
+   "kind": "redirect",
+   "theirPages": [
+    "/earthmap"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/map"
+   ]
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/66fb11c92087e52ccdd5e2b5.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/art",
+    "/art-grants",
+    "/finances"
+   ],
+   "file": "/files/finances-2024.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/66fb11c9cce691f3501b314d.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2023.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/6390e80a5c70341e14ff3d67.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2022.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/6390e82cf267e23cc941a357.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2020.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/6390e8ae93f0ab06a1d64c53.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2019.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/6390e84e5c703409acff3d89.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2018.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/6390e868f267e200be41a381.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2017.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/6390e87b93f0ab0ec9d64c13.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2016.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/6390e88c93f0abb6a1d64c29.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2015.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/6390e96ef267e2997941a482.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2015-fundraiser.pdf"
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/6390e89993f0ab74bcd64c2d.pdf",
+   "kind": "link",
+   "theirPages": [
+    "/fulldisclosure"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/finances"
+   ],
+   "file": "/files/finances-2014-budget.pdf"
+  },
+  {
+   "url": "https://www.paypal.com/paypalme/loveburn",
+   "kind": "link",
+   "theirPages": [
+    "/donation-998281"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/donate"
+   ]
+  },
+  {
+   "url": "https://airtable.com/appcWoxRFXu1uoCwY/shrRsLyMdH7CK4qj8",
+   "kind": "link",
+   "theirPages": [
+    "/links"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/camps/organize",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://drive.google.com/drive/folders/1hsz9Uc2NQb2iI4kpAkWxBs3NnJB9YyT2?usp=sharing",
+   "kind": "link",
+   "theirPages": [
+    "/logos",
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/687d429f4d6fb7b316b8c139.png",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/love-burn-toy-blocks.png"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/687d457b617dab0824dc3b8f.png",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/love-burn-script.png"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/684790fecd3c6f0e87ab87f9.jpeg",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/broken-toys-banner-dates.jpeg"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/687d4245838c60301eb49e32.jpeg",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/broken-toys-logo-blue.jpeg"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/687d432c4d6fb7365db8c1bc.png",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/broken-toys-logo-black.png"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/687d45e54d6fb78327b8c5eb.jpeg",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/broken-toys-characters.jpeg"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/683dcf9cfa096afcb0ff5d34.jpeg",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/broken-toys-mark.jpeg"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/68012ff8fd03232443e8407e.png",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/broken-toys-mark-teal.png"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/687d45c0585699265bcecde3.jpeg",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/broken-toys-beach-banner.jpeg"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/683dcf9c279297ca2d7a00bc.jpeg",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/broken-toys-beach.jpeg"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/687d484954a1881bf4556393.png",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/broken-toys-banner-wide.png"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/684098d53eb519521a2b47d2.png",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/namas-toy-bunny.png"
+  },
+  {
+   "url": "https://assets.cdn.filesafe.space/FTZ1auS7AdgWCswfa3l8/media/6840b191426125718723c65e.png",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/media"
+   ],
+   "file": "/files/graphics/namas-toy-pair.png"
+  },
+  {
+   "url": "https://www.mrscottland.com/",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://youtu.be/dBZbyWwp5DY",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://yastronaut.com/",
+   "kind": "link",
+   "theirPages": [
+    "/graphics"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://services.leadconnectorhq.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/64c2c72bdcc05e2a1f7d18e0",
+   "kind": "link",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://services.leadconnectorhq.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/64c2f7860d2f567e77dcf672",
+   "kind": "link",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://services.leadconnectorhq.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/64c2a15c8cb5de21d12a7019",
+   "kind": "link",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://services.leadconnectorhq.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/64c2d928dcc05e163d7d218c",
+   "kind": "link",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://beta.services.msgsndr.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/64c2ed7625516e0ecf5fef57",
+   "kind": "link",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://beta.services.msgsndr.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/64c403f45395f37b89fc071b",
+   "kind": "link",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://beta.services.msgsndr.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/64c537a45395f37187fc3104",
+   "kind": "link",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://beta.services.msgsndr.com/emails/builder/preview/FTZ1auS7AdgWCswfa3l8/64c5473a1ebb2d72351152b8",
+   "kind": "link",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://www.ada.gov/service_animals_2010.htm",
+   "kind": "link",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://www.instagram.com/theloveburn/embed/?cr=1&v=14&wp=540&rd=https%3A%2F%2Ftheloveburn.com&rp=%2Fnewsletters#%7B%22ci%22%3A0%2C%22os%22%3A503.89999985694885%2C%22ls%22%3A192.29999995231628%2C%22le%22%3A500%7D",
+   "kind": "embed",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "left out on purpose",
+   "ours": [],
+   "why": "Instagram feed frame; the same profile is linked"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Qqr6Igp5zmc",
+   "kind": "video",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BxfcV_l5dj8",
+   "kind": "video",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CcH8wCUG0Ek",
+   "kind": "video",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=poPhv_FruBA",
+   "kind": "video",
+   "theirPages": [
+    "/newsletters"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news"
+   ]
+  },
+  {
+   "url": "https://airtable.com/embed/appLcEusZjNNvB0mi/shrIP4597hYhHed1Q",
+   "kind": "embed",
+   "theirPages": [
+    "/newsletter-submissions",
+    "/feedback"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/news",
+    "/feedback"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OsoECD85zJc",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DxieMPvZuSk",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=h9fZwBP3VrI",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hsW6Bshsti4",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D4_nDOOZT_o",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=udnhnqVy4JU",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uyLBU0mlB_o",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kq3DXCWvmOA",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zOYXhOXOVNg",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RGT4_OaSJEU",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Zpr6w5N2Ouc",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Wz7py2V2h68",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=lKtPcon8QAw",
+   "kind": "video",
+   "theirPages": [
+    "/videos"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/media"
+   ]
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeyN53YCLPNP0m4hUSQbjEklcilx8cHAgqyUPNGcXLAaMkoqA/viewform?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExVnpvNHZFRmVWb245aFU3VXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR5jZ9plqoN0yFkAMrHP0qc4fkOWzhHmaWOHMVq1jL4K5CcAZW4o_FJ9yp2-MA_aem_1_5AO2-BAPFT_rzZD3FMHg",
+   "kind": "redirect",
+   "theirPages": [
+    "/firecircle"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/fire",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8FaBF3UPDekk7R38NadSNDwHBTSkfijjzGw09t4uXn_CC0A/viewform",
+   "kind": "redirect",
+   "theirPages": [
+    "/fireperimeter"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/fire",
+    "/links"
+   ]
+  },
+  {
+   "url": "https://storage.googleapis.com/msgsndr/FTZ1auS7AdgWCswfa3l8/media/66fc90f80d8afbaa3d3bebac.pdf",
+   "kind": "redirect",
+   "theirPages": [
+    "/waiver"
+   ],
+   "onEveryPage": false,
+   "status": "present (copy hosted here)",
+   "ours": [
+    "/waiver"
+   ],
+   "file": "/files/love-burn-waiver.pdf"
+  },
+  {
+   "url": "https://sites.google.com/view/moop-map-check-out/home",
+   "kind": "redirect",
+   "theirPages": [
+    "/lnt"
+   ],
+   "onEveryPage": false,
+   "status": "present",
+   "ours": [
+    "/leave-no-trace"
+   ]
+  }
+ ],
+ "appLinks": [],
+ "selfLinks": [
+  "/ -> https://theloveburn.com",
+  "/new-here -> https://theloveburn.com",
+  "/new-here -> https://theloveburn.com/",
+  "/new-here -> https://theloveburn.com/ticketquestions",
+  "/new-here -> https://theloveburn.com/survivalguide",
+  "/new-here -> https://theloveburn.com/children",
+  "/new-here -> https://theloveburn.com/links",
+  "/new-here -> https://theloveburn.com/handbook",
+  "/new-here -> https://theloveburn.com",
+  "/theme -> https://theloveburn.com",
+  "/theme -> https://theloveburn.com/theme",
+  "/theme -> https://theloveburn.com/",
+  "/theme -> https://theloveburn.com/workshops",
+  "/theme -> https://theloveburn.com/graphics",
+  "/theme -> https://theloveburn.com/artsubmissions",
+  "/theme -> https://theloveburn.com",
+  "/schedule -> https://theloveburn.com/children",
+  "/schedule -> https://theloveburn.com/ticketquestions",
+  "/schedule -> https://theloveburn.com/dmv",
+  "/schedule -> https://theloveburn.com/ticketquestions",
+  "/schedule -> https://theloveburn.com/",
+  "/schedule -> https://theloveburn.com/signup",
+  "/schedule -> https://theloveburn.com",
+  "/schedule -> https://theloveburn.com/gatehours",
+  "/schedule -> https://theloveburn.com/ticketquestions",
+  "/schedule -> https://theloveburn.com/children",
+  "/schedule -> https://theloveburn.com/dmv",
+  "/schedule -> https://theloveburn.com/signup",
+  "/schedule -> https://theloveburn.com/handbook",
+  "/schedule -> https://theloveburn.com/contact",
+  "/schedule -> https://theloveburn.com",
+  "/map -> https://theloveburn.com",
+  "/map -> https://theloveburn.com/map",
+  "/map -> https://theloveburn.com/survivalguide",
+  "/map -> https://theloveburn.com/ticketquestions",
+  "/map -> https://theloveburn.com/workshops",
+  "/map -> https://theloveburn.com",
+  "/art -> https://theloveburn.com/artsubmissions",
+  "/art -> https://theloveburn.com/fulldisclosure",
+  "/art -> https://theloveburn.com",
+  "/art -> https://theloveburn.com/artsubmissions",
+  "/art -> https://theloveburn.com/artists",
+  "/art -> https://theloveburn.com/fulldisclosure",
+  "/art -> https://theloveburn.com/signup",
+  "/art -> https://theloveburn.com/handbook",
+  "/art -> https://theloveburn.com/dmv",
+  "/art -> https://theloveburn.com",
+  "/camps -> https://theloveburn.com",
+  "/camps -> https://theloveburn.com/themecamp2026",
+  "/camps -> https://theloveburn.com/themecamps",
+  "/camps -> https://theloveburn.com/themecampupdates",
+  "/camps -> https://theloveburn.com/links",
+  "/camps -> https://theloveburn.com/workshops",
+  "/camps -> https://theloveburn.com/survivalguide",
+  "/camps -> https://theloveburn.com/children",
+  "/camps -> https://theloveburn.com/handbook",
+  "/camps -> https://theloveburn.com",
+  "/workshops -> https://theloveburn.com",
+  "/workshops -> https://theloveburn.com/workshops",
+  "/workshops -> https://theloveburn.com/theme",
+  "/workshops -> https://theloveburn.com/signup",
+  "/workshops -> https://theloveburn.com/handbook",
+  "/workshops -> https://theloveburn.com/consent",
+  "/workshops -> https://theloveburn.com",
+  "/tickets -> https://theloveburn.com",
+  "/tickets -> https://theloveburn.com/ticketquestions",
+  "/tickets -> https://theloveburn.com/consent",
+  "/tickets -> https://theloveburn.com",
+  "/tickets/low-income -> https://theloveburn.com",
+  "/tickets/low-income -> https://theloveburn.com/ticketquestions",
+  "/tickets/low-income -> https://theloveburn.com/discountapp",
+  "/tickets/low-income -> https://theloveburn.com",
+  "/kids -> https://theloveburn.com",
+  "/kids -> https://theloveburn.com/children",
+  "/kids -> https://theloveburn.com/ticketquestions",
+  "/kids -> https://theloveburn.com/survivalguide",
+  "/kids -> https://theloveburn.com/consent",
+  "/kids -> https://theloveburn.com",
+  "/vehicles -> https://theloveburn.com",
+  "/vehicles -> https://theloveburn.com/ticketquestions",
+  "/vehicles -> https://theloveburn.com/rv",
+  "/vehicles -> https://theloveburn.com/survivalguide",
+  "/vehicles -> https://theloveburn.com/dmv",
+  "/vehicles -> https://theloveburn.com",
+  "/waiver -> https://theloveburn.com",
+  "/waiver -> https://theloveburn.com/ticketquestions",
+  "/waiver -> https://theloveburn.com/survivalguide",
+  "/waiver -> https://theloveburn.com/waiver",
+  "/waiver -> https://theloveburn.com",
+  "/participate -> https://theloveburn.com",
+  "/participate -> https://theloveburn.com/ticketquestions",
+  "/participate -> https://theloveburn.com/links",
+  "/participate -> https://theloveburn.com/volunteer",
+  "/participate -> https://theloveburn.com/artsubmissions",
+  "/participate -> https://theloveburn.com/themecamp2026",
+  "/participate -> https://theloveburn.com/dmv",
+  "/participate -> https://theloveburn.com/workshops",
+  "/participate -> https://theloveburn.com",
+  "/volunteer -> https://theloveburn.com",
+  "/volunteer -> https://theloveburn.com/volunteer",
+  "/volunteer -> https://theloveburn.com/signup",
+  "/volunteer -> https://theloveburn.com/handbook",
+  "/volunteer -> https://theloveburn.com/survivalguide",
+  "/volunteer -> https://theloveburn.com/consent",
+  "/volunteer -> https://theloveburn.com",
+  "/volunteer/handbook -> https://theloveburn.com",
+  "/volunteer/handbook -> https://theloveburn.com/handbook",
+  "/volunteer/handbook -> https://theloveburn.com/signup",
+  "/volunteer/handbook -> https://theloveburn.com",
+  "/art-grants -> https://theloveburn.com",
+  "/art-grants -> https://theloveburn.com/artsubmissions",
+  "/art-grants -> https://theloveburn.com/artproposals",
+  "/art-grants -> https://theloveburn.com/fulldisclosure",
+  "/art-grants -> https://theloveburn.com/theme",
+  "/art-grants -> https://theloveburn.com/ticketquestions",
+  "/art-grants -> https://theloveburn.com",
+  "/camps/organize -> https://theloveburn.com",
+  "/camps/organize -> https://theloveburn.com/themecamp2026",
+  "/camps/organize -> https://theloveburn.com/themecampupdates",
+  "/camps/organize -> https://theloveburn.com/ticketquestions",
+  "/camps/organize -> https://theloveburn.com/heavyequipment",
+  "/camps/organize -> https://theloveburn.com/links",
+  "/camps/organize -> https://theloveburn.com/workshops",
+  "/camps/organize -> https://theloveburn.com",
+  "/sopp -> https://theloveburn.com",
+  "/sopp -> https://theloveburn.com/themecamp2026",
+  "/sopp -> https://theloveburn.com/heavyequipment",
+  "/sopp -> https://theloveburn.com/links",
+  "/sopp -> https://theloveburn.com",
+  "/mutant-vehicles -> https://theloveburn.com",
+  "/mutant-vehicles -> https://theloveburn.com/dmv",
+  "/mutant-vehicles -> https://theloveburn.com/dmvguide",
+  "/mutant-vehicles -> https://theloveburn.com/consent",
+  "/mutant-vehicles -> https://theloveburn.com",
+  "/fire -> https://theloveburn.com",
+  "/fire -> https://theloveburn.com/links",
+  "/fire -> https://theloveburn.com/ticketquestions",
+  "/fire -> https://theloveburn.com/consent",
+  "/fire -> https://theloveburn.com",
+  "/guide -> https://theloveburn.com",
+  "/guide -> https://theloveburn.com/survivalguide",
+  "/guide -> https://theloveburn.com/ticketquestions",
+  "/guide -> https://theloveburn.com/consent",
+  "/guide -> https://theloveburn.com/contact",
+  "/guide -> https://theloveburn.com/dmv",
+  "/guide -> https://theloveburn.com/handbook",
+  "/guide -> https://theloveburn.com",
+  "/getting-there -> https://theloveburn.com",
+  "/getting-there -> https://theloveburn.com/survivalguide",
+  "/getting-there -> https://theloveburn.com/ticketquestions",
+  "/getting-there -> https://theloveburn.com/map",
+  "/getting-there -> https://theloveburn.com/dmv",
+  "/getting-there -> https://theloveburn.com/gatehours",
+  "/getting-there -> https://theloveburn.com",
+  "/faq -> https://theloveburn.com",
+  "/faq -> https://theloveburn.com/ticketquestions",
+  "/faq -> https://theloveburn.com/survivalguide",
+  "/faq -> https://theloveburn.com/consent",
+  "/faq -> https://theloveburn.com/children",
+  "/faq -> https://theloveburn.com/rv",
+  "/faq -> https://theloveburn.com/dmv",
+  "/faq -> https://theloveburn.com/links",
+  "/faq -> https://theloveburn.com/handbook",
+  "/faq -> https://theloveburn.com",
+  "/accessibility -> https://theloveburn.com",
+  "/accessibility -> https://theloveburn.com/survivalguide",
+  "/accessibility -> https://theloveburn.com/handbook",
+  "/accessibility -> https://theloveburn.com/rv",
+  "/accessibility -> https://theloveburn.com/links",
+  "/accessibility -> https://theloveburn.com/dmv",
+  "/accessibility -> https://theloveburn.com",
+  "/sound -> https://theloveburn.com",
+  "/sound -> https://theloveburn.com/handbook",
+  "/sound -> https://theloveburn.com/themecampupdates",
+  "/sound -> https://theloveburn.com/consent",
+  "/sound -> https://theloveburn.com/survivalguide",
+  "/sound -> https://theloveburn.com",
+  "/leave-no-trace -> https://theloveburn.com",
+  "/leave-no-trace -> https://theloveburn.com/handbook",
+  "/leave-no-trace -> https://theloveburn.com/survivalguide",
+  "/leave-no-trace -> https://theloveburn.com/ticketquestions",
+  "/leave-no-trace -> https://theloveburn.com/consent",
+  "/leave-no-trace -> https://theloveburn.com/lnt",
+  "/leave-no-trace -> https://theloveburn.com",
+  "/links -> https://theloveburn.com",
+  "/links -> https://theloveburn.com/links",
+  "/links -> https://theloveburn.com/ticketquestions",
+  "/links -> https://theloveburn.com/rv",
+  "/links -> https://theloveburn.com/dmv",
+  "/links -> https://theloveburn.com",
+  "/about -> https://theloveburn.com",
+  "/about -> https://theloveburn.com/",
+  "/about -> https://theloveburn.com/volunteer-team",
+  "/about -> https://theloveburn.com/fulldisclosure",
+  "/about -> https://theloveburn.com/theme",
+  "/about -> https://theloveburn.com",
+  "/principles -> https://theloveburn.com",
+  "/principles -> https://theloveburn.com/principles",
+  "/principles -> https://theloveburn.com/consent",
+  "/principles -> https://theloveburn.com/handbook",
+  "/principles -> https://theloveburn.com/ticketquestions",
+  "/principles -> https://theloveburn.com",
+  "/consent -> https://theloveburn.com",
+  "/consent -> https://theloveburn.com/consent",
+  "/consent -> https://theloveburn.com",
+  "/report -> https://theloveburn.com",
+  "/report -> https://theloveburn.com/consent",
+  "/report -> https://theloveburn.com/feedback",
+  "/report -> https://theloveburn.com",
+  "/finances -> https://theloveburn.com",
+  "/finances -> https://theloveburn.com/fulldisclosure",
+  "/finances -> https://theloveburn.com/artsubmissions",
+  "/finances -> https://theloveburn.com",
+  "/history -> https://theloveburn.com",
+  "/history -> https://theloveburn.com/graphics",
+  "/history -> https://theloveburn.com/fulldisclosure",
+  "/history -> https://theloveburn.com/",
+  "/history -> https://theloveburn.com/music",
+  "/history -> https://theloveburn.com",
+  "/news -> https://theloveburn.com",
+  "/news -> https://theloveburn.com/newsletters",
+  "/news -> https://theloveburn.com/newsletter-submissions",
+  "/news -> https://theloveburn.com",
+  "/media -> https://theloveburn.com",
+  "/media -> https://theloveburn.com/logos",
+  "/media -> https://theloveburn.com/graphics",
+  "/media -> https://theloveburn.com/videos",
+  "/media -> https://theloveburn.com",
+  "/donate -> https://theloveburn.com",
+  "/donate -> https://theloveburn.com/donation-998281",
+  "/donate -> https://theloveburn.com/fulldisclosure",
+  "/donate -> https://theloveburn.com",
+  "/contact -> https://theloveburn.com",
+  "/contact -> https://theloveburn.com/contact",
+  "/contact -> https://theloveburn.com/links",
+  "/contact -> https://theloveburn.com",
+  "/feedback -> https://theloveburn.com",
+  "/feedback -> https://theloveburn.com/feedback",
+  "/feedback -> https://theloveburn.com",
+  "/privacy -> https://theloveburn.com",
+  "/privacy -> https://theloveburn.com/privacy_policy",
+  "/privacy -> https://theloveburn.com"
+ ]
+}

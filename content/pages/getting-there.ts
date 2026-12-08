@@ -7,11 +7,11 @@ export const page: PageDoc = {
   lede: "Historic Virginia Key Beach Park, on Virginia Key in Miami.",
   hero: { name: "dragon-art-car", alt: "A blue dragon art car at night with a fire performer and a crowd in front of it." },
   headFacts: [
-    { k: "Gates open", v: "Thu, Feb 11, 10 AM ET" },
+    { k: "General entry", v: "Thu, Feb 11, 10 AM ET" },
     { k: "Miami airport", v: "14 miles" },
     { k: "Fort Lauderdale airport", v: "30 miles" },
   ],
-  gallery: {"title": "Gates and parking", "kicker": "Their map", "items": [{"name": "map-context", "alt": "The context map: main lot parking, check in at the main gate, two placement gates, shuttle stops and RV open camping.", "caption": "Context map from the last event: gates, parking and shuttle stops. Love Burn. Tap to open it full size.", "wide": true, "full": true}]},
+  gallery: {"title": "Gates and parking", "kicker": "The map", "items": [{"name": "map-context", "alt": "The context map: main lot parking, check in at the main gate, two placement gates, shuttle stops and RV open camping.", "caption": "Past 2026 context map: gates, parking and shuttle stops. 2027 maps are coming soon. Tap to open it full size.", "wide": true, "full": true}]},
   grammar: "editorial",
   sections: [
     {
@@ -26,26 +26,11 @@ export const page: PageDoc = {
             "Pending a new update, Check In area: Arthur Lamb Road, Miami, FL 33149, United States (in case you get lost)",
           ],
           by: "Love Burn, survival guide",
-          href: SOURCES.survival,
         },
         {
-          t: "facts",
-          rows: [
-            {
-              k: "Check-in",
-              v: "Arthur Lamb Road, Miami, FL 33149.",
-              note: "Love Burn marks this as pending an update. Check the official site before you drive.",
-            },
-            {
-              k: "The park",
-              v: "4020 Virginia Beach Drive, Miami, FL 33149.",
-              note: `The park's own address, from [its website](${SOURCES.park}). Check-in is not at this address.`,
-            },
-          ],
-        },
-        {
-          t: "unknown",
-          text: "The final 2027 check-in address has not been confirmed. Older addresses still shown on the official site are from past years and are left out here.",
+          t: "cta",
+          items: [{ label: "Open in Google Maps", href: "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJW3QVPLe12YgR0KU7s72boRI", kind: "solid" }],
+          note: "More maps are on [Map](/map).",
         },
       ],
     },
@@ -73,24 +58,28 @@ export const page: PageDoc = {
           ],
         },
         {
-          t: "p",
-          text: "Bring your ticket, your legal photo ID and your signed waiver to check-in. No tickets are sold at the gate.",
+          t: "callout",
+          title: "Arrive before Placement closes",
+          text: [
+            "No new arrival vehicles may enter after Placement hours, even if check-in is still open.",
+            "Check-in, placement, shuttle and gate hours for every day are on [Dates and schedule](/schedule). The full arrival guide is [here](/files/love-burn-2027-arrival-guide.png). Hours are subject to change.",
+          ],
         },
         {
-          t: "unknown",
-          text: "Gate hours after Thursday morning, and the hours when vehicles can drive in and out, have not been posted for 2027.",
+          t: "p",
+          text: "Bring your ticket, your legal ID and your printed waiver. No tickets sold at the gate.",
         },
       ],
     },
     {
       id: "driving",
+      fold: true,
       title: "Driving and parking",
       blocks: [
         {
           t: "theirs",
           text: "Bringing a vehicle requires purchasing a Parking Pass per vehicle. There are a limited number of car, RV and oversized RV passes due to space limitations. Be proactive and collaborate with friends to carpool, ride share, split an RV rental and/or Uber to the venue.",
-          by: "Love Burn, ticket questions",
-          href: SOURCES.ticketQuestions,
+          by: "Love Burn",
         },
         {
           t: "list",
@@ -103,13 +92,14 @@ export const page: PageDoc = {
         },
         { t: "p", text: "Prices and how to apply are on [Parking, RVs and vans](/vehicles)." },
         {
-          t: "unknown",
-          text: `Where cars park in 2027, and whether a shuttle runs from parking to the gate, has not been announced. Their [map page](${SOURCES.map}) lists the 2027 shuttle map as coming soon.`,
+          t: "p",
+          text: "Arriving after Placement closes? Park in D Lot until 8:30 AM and be back at your vehicle at 8:30 sharp to get placed. Ask a NIPS volunteer in a yellow vest or light green shirt (NIPS = Navigation Ingress Parking Safety). RVs: do not move slides out or open canopies. Details on [Dates and schedule](/schedule).",
         },
       ],
     },
     {
       id: "flying",
+      fold: true,
       title: "Flying in",
       blocks: [
         {
@@ -123,17 +113,17 @@ export const page: PageDoc = {
         {
           t: "theirs",
           text: "Please do not rent a car just to get to the event from the airport, ask a friend, or take an Uber or Lyft. And no, there is not a horse and buggy or shuttle service available from the airport to the event. Practice Radical Self-Reliance.",
-          by: "Love Burn, ticket questions",
-          href: SOURCES.ticketQuestions,
+          by: "Love Burn",
         },
         {
           t: "p",
-          text: "Flying with a scooter? Most airlines will not carry a lithium-powered one. Check first, or ask a campmate to bring it by road.",
+          text: "Flying with a scooter? Most airlines will NOT let you bring a lithium powered scooter. Do the research first.",
         },
       ],
     },
     {
       id: "wheels",
+      fold: true,
       title: "Bikes and small wheels",
       blocks: [
         {
@@ -147,7 +137,6 @@ export const page: PageDoc = {
           t: "theirs",
           text: "There may be a bike share. But don't expect to find a bike. Plan ahead to bring or rent a bike to the event.",
           by: "Love Burn, survival guide",
-          href: SOURCES.survival,
         },
         {
           t: "photos",
@@ -160,7 +149,7 @@ export const page: PageDoc = {
         },
         {
           t: "p",
-          text: "Golf carts and art cars must be registered ahead of time. See [Mutant vehicles](/mutant-vehicles). Mobility help at check-in is on [Accessibility](/accessibility).",
+          text: "Golf carts and art cars must be registered ahead of time. See [Mutant vehicles](/mutant-vehicles). See also [Accessibility](/accessibility).",
         },
       ],
     },
@@ -171,7 +160,7 @@ export const page: PageDoc = {
     { label: "Official ticket store", url: SOURCES.store },
     { label: "Maps", url: SOURCES.map },
     { label: "Love Burn DMV", url: SOURCES.dmv },
-    { label: "Historic Virginia Key Beach Park, park information", url: SOURCES.park },
+    { label: "Gate hours", url: "https://theloveburn.com/gatehours" },
   ],
   next: [
     { label: "Parking, RVs and vans", href: "/vehicles" },
