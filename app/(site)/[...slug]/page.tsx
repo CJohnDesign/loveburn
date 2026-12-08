@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Mark, Arrow } from "@/components/mark";
 import { PageView } from "@/components/page-view";
 import { docs } from "@/content";
+import { LIVE } from "@/lib/live";
 import { pages, groups, pagesIn, findPage, OFFICIAL_SITE, PRIMARY } from "@/lib/site";
 
 // Every page in the sitemap except Home renders here, from its content file
@@ -26,7 +27,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const path = "/" + slug.join("/");
   const page = findPage(path);
   const doc = docs.get(path);
-  return { title: page?.title ?? "Not found", description: doc?.lede ? plain(doc.lede) : undefined };
+  const description = doc?.lede ? plain(doc.lede) : undefined;
+  return {
+    title: page?.title ?? "Not found",
+    description,
+    ...(LIVE && page ? { alternates: { canonical: path }, openGraph: { title: page.title, description, url: path } } : {}),
+  };
 }
 
 export default async function Page({ params }: Props) {

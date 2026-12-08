@@ -3,6 +3,7 @@ import { Fragment } from "react";
 import type { Block, Chip, Rich, Cta } from "@/lib/content";
 import { Photo } from "@/components/photo";
 import { Arrow } from "@/components/mark";
+import { Embed } from "@/components/embed";
 import { ConceptForm } from "@/components/concept-form";
 import { IntakeForm } from "@/components/intake-form";
 import { findKind } from "@/lib/intake";
@@ -329,6 +330,24 @@ function BlockView({ b }: { b: Block }) {
             </li>
           ))}
         </ol>
+      );
+    case "embed":
+      return <Embed src={b.src} title={b.title} open={b.open} height={b.height} />;
+    case "videos":
+      return (
+        <div className="videos">
+          {b.items.map((v) => (
+            <figure key={v.id}>
+              <Embed
+                src={`https://www.youtube-nocookie.com/embed/${v.id}${v.list ? `?list=${v.list}` : ""}`}
+                title={v.title}
+                open={`https://www.youtube.com/watch?v=${v.id}${v.list ? `&list=${v.list}` : ""}`}
+                ratio="16 / 9"
+              />
+              <figcaption className="strip-note">{v.title}</figcaption>
+            </figure>
+          ))}
+        </div>
       );
     case "form": {
       // Contact and News write to the concept's own CRM. The rest (report, feedback) still send nothing.

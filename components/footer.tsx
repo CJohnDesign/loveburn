@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { groups, pagesIn, CONCEPT_LINE, OFFICIAL_SITE } from "@/lib/site";
 import { event } from "@/lib/facts";
+import { LIVE } from "@/lib/live";
 
 export function Footer() {
   return (
@@ -23,9 +24,6 @@ export function Footer() {
             <strong>Ask first, always.</strong> A hug, a photo, a costume, a climb on the art.{" "}
             <Link href="/consent">Consent and conduct</Link>
           </p>
-          <p className="footer-consent">
-            <Link href="/start">Get started: volunteer, camp, art, news, questions</Link>
-          </p>
         </div>
 
         <nav className="footer-nav" aria-label="Footer">
@@ -44,17 +42,23 @@ export function Footer() {
         </nav>
 
         <div className="footer-base">
-          <p className="concept">
-            <strong>{CONCEPT_LINE}</strong> The official Love Burn site is{" "}
-            <a href={OFFICIAL_SITE} rel="noopener">
-              theloveburn.com
-            </a>
-            . Facts here were read from it on December 7, 2026 and may have changed.
-          </p>
+          {!LIVE && (
+            <p className="concept">
+              <strong>{CONCEPT_LINE}</strong> The official Love Burn site is{" "}
+              <a href={OFFICIAL_SITE} rel="noopener">
+                theloveburn.com
+              </a>
+              . Facts here were read from it on December 7, 2026 and may have changed.
+            </p>
+          )}
           <p>{event.status} Inspired by the 10 Principles.</p>
           <p>
-            Love Burn is a registered trademark of The Love Burn, Inc. The logo and photos belong to Love Burn and the
-            photographers, and are shown here for this concept only. Photographer credits are pending.
+            Questions? Email <a href="mailto:tickets@theloveburn.com">tickets@theloveburn.com</a>.{" "}
+            <a href="mailto:volunteers@theloveburn.com">Contact</a> <Link href="/media#videos">Archive</Link>
+          </p>
+          <p>
+            &copy; 2014-2026 Love Burn. Love Burn is a registered trademark of The Love Burn, Inc.
+            {!LIVE && " The logo and photos belong to Love Burn and the photographers, and are shown here for this concept only. Photographer credits are pending."}
           </p>
         </div>
       </div>

@@ -4,6 +4,9 @@ import { Photo, photoSrcSet } from "@/components/photo";
 import { Arrow, Flourish, Star } from "@/components/mark";
 import { PRIMARY } from "@/lib/site";
 import { event, ticket } from "@/lib/facts";
+import { LIVE } from "@/lib/live";
+
+export const metadata = LIVE ? { alternates: { canonical: "/" }, openGraph: { url: "/" } } : {};
 
 // Home. Six bands, each one image or one big line, one short sentence, one action:
 // the bill (their 2027 poster, lettering as real text) > what it is > tickets >

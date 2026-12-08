@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { PageDoc, Section, Img } from "@/lib/content";
 import type { Page } from "@/lib/site";
 import { groups, pagesIn, OFFICIAL_SITE } from "@/lib/site";
+import { LIVE } from "@/lib/live";
 import { Arrow, Flourish } from "@/components/mark";
 import { Photo } from "@/components/photo";
 import images from "@/lib/images.json";
@@ -187,6 +188,7 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
                 </ul>
               </>
             )}
+            {!LIVE && (
             <details className="sources">
               <summary className="stamp">Where this comes from</summary>
               <p>
@@ -210,6 +212,7 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
                 ))}
               </ul>
             </details>
+            )}
           </div>
           <nav className="planned-side" aria-label={`More in ${group.label}`}>
             <h2 className="stamp">More in {group.label}</h2>

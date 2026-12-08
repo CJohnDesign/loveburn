@@ -55,6 +55,11 @@ export type Block =
   | { t: "contacts"; items: { who: string; email?: string; href?: string; label?: string; note?: Rich }[] }
   | { t: "numbers"; items: { value: string; label: string; source: string }[] }
   | { t: "ladder" }
+  // A third-party frame shown in the page, the same public view their site embeds
+  // (Airtable directory, Google map). Loads only when scrolled to. `open` is the link out.
+  | { t: "embed"; title: string; src: string; open: string; height?: number }
+  // YouTube videos by id, each loaded only when scrolled to.
+  | { t: "videos"; items: { id: string; title: string; list?: string }[] }
   // A form in the concept. It validates and answers, and sends nothing.
   | { t: "form"; id: string; fields: Field[]; submit: string; done: Rich };
 
