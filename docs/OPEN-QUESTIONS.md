@@ -1,10 +1,26 @@
 # Love Burn | open questions
 
-Cleaned in LB-4, 2026-12-07. One numbered list, each with what the site does now and what I recommend. Numbers 1 to 64 are unchanged from earlier cards, so older notes that say "question 59" still point at the right line. 65 to 72 are new.
+Cleaned in LB-4, updated in LB-5, 2026-12-07. One numbered list, each with what the site does now and what I recommend. Numbers keep their meaning across cards.
 
 Nothing here was asked of the org. Nobody at Love Burn has been contacted.
 
-**The five that need Chris first:** 8 (who sees this), 61 (live forms), 20 (permission for logo and photos), 2 (directories), 59 (chat).
+## Needed to go live
+
+Nothing from this list. Since LB-5 the site is a drop-in replacement for theloveburn.com as it stands: same facts, forms, links and files, no new facts and no decisions from the org. The switch needs three things from them (a yes, ten minutes in GoDaddy, leaving GoHighLevel as is). They are in [GO-LIVE.md](GO-LIVE.md). Proof of parity: [PARITY.md](PARITY.md).
+
+## Not needed to go live
+
+Everything below is for later, or is already closed. The public site no longer mentions any of these gaps: where their site is silent, ours is silent.
+
+**Closed or changed by LB-5:**
+
+- **2 (directories):** the art, camp, workshop and leads directories are their own public Airtable views, embedded on `/art`, `/camps`, `/workshops`, `/about` and `/volunteer`, the same ones their pages show.
+- **9, 11, 15 (schedule, gate hours, shuttle):** Love Burn published 2027 check-in, placement, shuttle and gate hours on 2026-12-07 (`/gatehours`). They are on `/schedule`. Burn nights are still unannounced on their site, so ours does not mention them.
+- **61, 62, 63 (our forms):** no public page links to `/start`, `/my` or the admin. Every public action goes where theirs goes today. With `SITE_LIVE=1` the demo forms and their save endpoint answer "not found". On the preview they still work by direct address, for the admin demo.
+- **72 (copy cut):** done on all 39 inner pages.
+- **Old paths:** all 66 redirect now, on the preview too.
+- **Section B and E gaps:** the "Not published yet" notes are gone from the site. The questions stay here for a later version.
+- **Still for Chris before anyone sees it:** 8 (who sees it first). 20 (logo and photos) answers itself if the org adopts the site.
 
 ## A. Decisions for Chris
 

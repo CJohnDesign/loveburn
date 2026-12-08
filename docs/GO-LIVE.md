@@ -10,7 +10,7 @@ The new site is a drop-in replacement: same facts, same forms, same links and fi
 
 1. **A yes.** From whoever decides about the website.
 2. **Ten minutes from whoever holds the GoDaddy login.** The domain is registered at GoDaddy (paid through 2031-11-06) and its DNS is on GoDaddy name servers (`ns73.domaincontrol.com`, `ns74.domaincontrol.com`). Two records change, listed below. They can make the change themselves from this page, or add Chris as a delegate on the GoDaddy account.
-3. **Leave the GoHighLevel account exactly as it is.** Do not cancel it, unpublish the site or remove the domain there. It is the rollback, it hosts the old newsletter (Starlog) pages the News page links to, and it holds whatever contact lists and email sending they use.
+3. **Leave the GoHighLevel account exactly as it is.** Do not cancel it, unpublish the site or remove the domain there. It is the rollback, it runs their "Get Updates" sign-up form (the new News page frames that same form, so sign-ups keep landing in their list), it hosts the old newsletter (Starlog) pages, and it holds whatever contact lists and email sending they use.
 
 That is the whole list. No content, no logins to Airtable, TicketSpice, SignUp.com, Google or PayPal, no new policies.
 
@@ -45,7 +45,7 @@ No other subdomains answered (`link`, `mail`, `email`, `app`, `go`, `shop`, `for
 ## What stays on their current hosts
 
 - **tickets.theloveburn.com**: the TicketSpice store (`/2027`), pumpouts (`/pumpout27`). Different DNS record. Not touched.
-- **GoHighLevel**: the old site (the rollback), the Starlog newsletter pages (`services.leadconnectorhq.com/emails/...`), contact lists and email sending if they use them. The Love Burn PDFs and guides that GoHighLevel storage serves (waiver, DMV guide, finance reports, volunteer instructions, arrival guide) are copied into the new site (`public/files/`, list in `lib/files.json`), so those links no longer depend on that account.
+- **GoHighLevel**: the old site (the rollback), the updates sign-up form (`api.leadconnectorhq.com/widget/form/...`, framed on `/news`), the Starlog newsletter pages (`services.leadconnectorhq.com/emails/...`), contact lists and email sending if they use them. The Love Burn PDFs and guides that GoHighLevel storage serves (waiver, DMV guide, finance reports, volunteer instructions, arrival guide) are copied into the new site (`public/files/`, list in `lib/files.json`), so those links no longer depend on that account.
 - **Airtable**: every form and directory (art, camps, leads, child ticket, RV, low income, camp updates, DMV, feedback, news). The new pages link and embed the same public views.
 - **Google**: Forms (ESD, fire circle, fire perimeter, flame effects), Drive (handbook, DMV guide, logos folder), My Maps, Sites (SOPP, MOOP map), Workspace mail.
 - **SignUp.com** shifts, **PayPal** donations, **YouTube**, **Dust**.

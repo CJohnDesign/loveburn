@@ -11,6 +11,20 @@ Every page is marked noindex and says "Redesign concept, not the official site" 
 
 ![Their home page today beside the concept](screenshots/lb4/compare/home.jpg)
 
+## LB-5: it is now a full replacement, ready to switch
+
+Since LB-5 (2026-12-07) the site is a drop-in replacement for theloveburn.com as it stands today. Same facts, same forms, same links and files, in the new design. It needs no new facts and no decisions from the org.
+
+- **Parity:** all 66 of their paths answer here, 132 of their 137 outbound targets are present, 5 are left out on purpose, 0 are missing. Table: [PARITY.md](PARITY.md). Check: `node scripts/qa-parity.mjs`.
+- **Their tools, untouched:** TicketSpice, every Airtable form and directory, SignUp.com, the Google Forms, Drive files, PayPal, their own updates sign-up form, maps and videos. Directories and forms that their pages embed are embedded here and load when scrolled to.
+- **Their files, copied:** the waiver, DMV guide, finance reports, maps and graphics are served from this site, so they no longer depend on their GoHighLevel storage.
+- **New today on their site, already here:** the 2027 gate, placement and shuttle hours, on [Dates and schedule](https://loveburn.vercel.app/schedule).
+- **Our own app is off the public path.** No page links to the intake forms, My burn or the admin. They stay as the optional phase 2.
+- **One switch:** `SITE_LIVE=1` removes noindex and the concept line and turns on the sitemap, canonical URLs, real titles, the share image and their analytics. It is off.
+- **What we need from them, and the runbook:** [GO-LIVE.md](GO-LIVE.md). Three things: a yes, ten minutes in GoDaddy, and leaving GoHighLevel as it is.
+
+Try an old address: [loveburn.vercel.app/themecamp2026](https://loveburn.vercel.app/themecamp2026), [/signup](https://loveburn.vercel.app/signup), [/fulldisclosure](https://loveburn.vercel.app/fulldisclosure), [/gatehours](https://loveburn.vercel.app/gatehours).
+
 ## Where to look, in order
 
 1. [Home](https://loveburn.vercel.app/) on your phone. Their poster, their words, one button.
@@ -18,7 +32,7 @@ Every page is marked noindex and says "Redesign concept, not the official site" 
 3. [New here?](https://loveburn.vercel.app/new-here). The page their site does not have.
 4. [Take part](https://loveburn.vercel.app/participate). Every way in, with what is open today.
 5. [Map](https://loveburn.vercel.app/map) and [History](https://loveburn.vercel.app/history). Their own maps and theme art, shown whole.
-6. [Start](https://loveburn.vercel.app/start). Fill in the volunteer form, then find it in the admin.
+6. [Start](https://loveburn.vercel.app/start). Phase 2, no longer linked from any page. Fill in the volunteer form, then find it in the admin.
 7. [Admin](https://loveburn.vercel.app/admin/login). How to get in is below.
 
 ## The design in 10 lines
@@ -185,7 +199,7 @@ On the live preview, December 7, 2026.
 - Image alt text was checked for presence on every image, not word by word against each picture.
 - Which year each past map shows was taken from the file names and captions in LB-2c, not re-verified.
 - Contrast was checked by axe on every page. Text set over photos is outside what axe can measure, so those were looked at by eye on Home and Tickets only.
-- Old addresses such as `/themecamp2026` do not redirect on the preview. They only matter on Love Burn's own domain.
+- Old addresses such as `/themecamp2026` redirect since LB-5.
 - The video shows 8 of the 47 routes.
 
 ## Open questions
