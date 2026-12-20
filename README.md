@@ -1,61 +1,191 @@
-# LoveBurn
+# Love Burn website
 
-Redesign concept for the Love Burn site, built on the YEA spec. Not the official site. Start with docs/BRIEF.md.
+The new Love Burn site. This page shows you how to put your own copy live on your own Vercel account, even if you have never written code. You will have Claude Code do almost all of it. You only click through a few sign-up pages in your browser.
 
-- Live preview: https://loveburn.vercel.app (noindex, concept disclaimer in the footer). Every push to `main` deploys.
-- Design direction: docs/DESIGN.md. Sitemap: docs/SITEMAP.md. Assumptions: docs/OPEN-QUESTIONS.md. YEA interview: docs/interview.md.
-- Facts shown on the site, each with its source: `lib/facts.ts`. Page list: `lib/sitemap.json`. Tokens: `theme.config.ts`. YEA config: `yea.config.json`, built from the commit in `yea.lock.json`.
+- What it looks like today: https://loveburn.vercel.app
+- One-page version of these steps: [docs/handoff/LoveBurn-put-it-live.pdf](docs/handoff/LoveBurn-put-it-live.pdf)
+- Watch the whole flow first (under 2 minutes): https://loveburn.vercel.app/handoff/put-it-live.mp4
 
-## Run it
+## Put it live yourself
+
+About 30 to 45 minutes. Written for a Mac. Windows notes are marked **Windows**.
+
+### 1. Make three accounts (browser)
+
+1. **GitHub**, where the code lives: https://github.com/signup. Free.
+2. **Vercel**, which hosts the site: https://vercel.com/signup. Pick **Continue with GitHub** so the two are linked.
+   - Vercel asks Hobby or Pro. Pick **Hobby** (free) for this first copy. It is a private preview, so free is fine.
+   - Before the real domain points at it, move to **Pro** ($20 a month). Vercel's terms allow Hobby for "personal or non-commercial use" only, and Hobby pauses the site for 30 days if it goes over its limits. See [What it costs](#what-it-costs).
+   - Use an email the Love Burn team will always control (for example a shared web@ address), not a personal one, so the site never depends on one person.
+   - Vercel lists no nonprofit discount (checked 2026-12-20). Asking their sales team costs nothing.
+3. **Claude**, to run Claude Code: https://claude.ai. Claude Code needs a paid plan (Pro or Max).
+
+### 2. Install Claude Code (one command)
+
+Open the **Terminal** app (press Cmd+Space, type Terminal, press Enter). Paste this and press Enter:
 
 ```
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+Then type `claude` and press Enter. Sign in when it asks.
+
+**Windows:** open PowerShell and paste `irm https://claude.ai/install.ps1 | iex`.
+
+### 3. Paste this prompt into Claude Code
+
+```
+Help me put the Love Burn website live on my own Vercel account. I have never coded.
+Read https://github.com/CJohnDesign/loveburn#readme and walk me through
+"Put it live yourself" one step at a time.
+Check what is already installed before installing anything: git, Node LTS, npm, pnpm, Vercel CLI.
+Run every command yourself. Never ask me to type a command you can run.
+Stop and wait for me only when I must click something in the browser
+(sign-ups, logins, the Vercel deploy page). Tell me exactly what to click.
+After each step, tell me in one line what just happened.
+Deploy with the one-click link first. Use the Vercel CLI only if that fails.
+At the end, open the live site and check that the home page, /tickets and /volunteer load.
+Do not set SITE_LIVE and do not touch any domain or DNS.
+```
+
+Claude does everything from here. The rest of this page is what it will do, so you can follow along.
+
+### 4. The tools Claude checks and installs
+
+| Tool | What it is | Check | Install (Mac) | Windows |
+|---|---|---|---|---|
+| git | Copies the code | `git --version` | `xcode-select --install` (a pop-up, click Install) | https://git-scm.com/download/win |
+| Node LTS + npm | Runs the site | `node -v` (22 or newer) | Installer from https://nodejs.org (the LTS button) | Same, the Windows installer |
+| pnpm | Installs the site's parts | `pnpm -v` | `corepack enable` (if that is not found: `npm install -g corepack`, then `corepack enable`) | Same, in PowerShell |
+| Vercel CLI | Talks to Vercel from Terminal | `vercel --version` | `npm install -g vercel`, then `vercel login` | Same |
+
+### 5. Deploy (the main path)
+
+Open this link while signed in to Vercel:
+
+**https://vercel.com/new/clone?repository-url=https://github.com/CJohnDesign/loveburn**
+
+1. Vercel asks where to make the copy. Pick your GitHub account. Keep the name `loveburn`. Click **Create**.
+2. Leave every setting as it is. Do not add any environment variables. Click **Deploy**.
+3. Wait about two minutes. You get a link like `https://loveburn-yourname.vercel.app`. That is your site.
+
+From now on your copy lives in your own GitHub account, and every change pushed to it goes live by itself in about a minute.
+
+Then Claude copies your new repo to your Mac, so you can see and change it:
+
+```
+git clone https://github.com/<your-github-name>/loveburn
+cd loveburn
 pnpm install
-pnpm dev        # http://localhost:3000
+pnpm dev      # open http://localhost:3000
+```
+
+### 5b. Deploy from Terminal (the other path)
+
+Only if the link above fails.
+
+```
+git clone https://github.com/CJohnDesign/loveburn
+cd loveburn
+pnpm install
+pnpm build    # proves it builds on your Mac
+vercel        # answer the questions, keep the defaults
+vercel --prod
+```
+
+This makes a Vercel project but does not connect it to GitHub. To get automatic deploys later, put the code in your own GitHub repo and run `vercel git connect`.
+
+### 6. Settings (environment variables)
+
+**A clean copy needs none.** Every public page is built ahead of time and reads nothing secret. Checked 2026-12-20: a fresh clone with no `.env` file ran `pnpm install`, `pnpm build` (69 pages, no errors) and `pnpm start`, and all 40 public pages answered 200.
+
+| Name | Needed? | What it does |
+|---|---|---|
+| `SITE_LIVE` | Only on the day of the switch | Set to `1` only when theloveburn.com actually points at this project. It turns the preview into the real site: search engines allowed, sitemap, real page titles and share image, the concept line in the footer removed, their Analytics loaded, the demo forms off. Until then leave it unset, so the copy stays out of Google. Steps: [docs/GO-LIVE.md](docs/GO-LIVE.md). We do this together. |
+| `SITE_URL` | No | The site's address for search engines. Defaults to `https://theloveburn.com`. |
+| `DATABASE_URL`, `TENANT_SLUG`, `APP_ORIGIN` | No | Only for the admin and demo forms behind the site. They are not part of the public site and stay off. |
+| `ANTHROPIC_API_KEY` | No | A chat feature that is built and switched off. |
+
+### 7. Check it
+
+Open your link. Check the home page, `/tickets`, `/volunteer` and `/contact`. The footer says "Redesign concept" on purpose: that line goes away with `SITE_LIVE=1`.
+
+## What it costs
+
+For 100,000 visitors a month. Prices read from Vercel on 2026-12-20:
+
+- https://vercel.com/pricing
+- https://vercel.com/docs/plans/hobby and https://vercel.com/docs/plans/pro-plan
+- https://vercel.com/docs/pricing/flat-rate-cdn
+- https://vercel.com/docs/functions/usage-and-pricing and https://vercel.com/docs/routing-middleware
+- https://vercel.com/legal/terms (section 4, Hobby)
+
+**What one visit uses.** Measured on https://loveburn.vercel.app on 2026-12-20, 10 pages, desktop and phone:
+
+- First page: about 1.0 MB and 96 requests.
+- Each next page: about 0.5 MB and 77 requests (photos and code are cached after the first).
+- 72 of those requests per page are the site loading every menu link ahead of time, so a click opens instantly.
+- Most pages are served ready-made. The only code that runs per request is a small check that lowercases old links (`proxy.ts`). Vercel counts each run as a function call.
+- Embedded Airtable directories (`/camps`, `/art`) and the YouTube video load from those services and cost nothing on Vercel.
+
+**Assume 2.5 pages per visit.** 100,000 visits come to about:
+
+| | Per month |
+|---|---|
+| Data sent | about 180 GB |
+| CDN requests | about 21 million |
+| Function calls | about 20 million |
+| Active CPU | well under 1 hour (each run is a few milliseconds) |
+
+**Hobby (free): does not fit.** It includes 100 GB of data, 1 million CDN requests and 1 million function calls. 100,000 visitors is about 2 times the data and 20 times the requests. Vercel would pause the site for 30 days. It is also for personal or non-commercial use only. Fine for a private preview, not for the real site.
+
+**Pro: about $130 a month as the site is built today.**
+
+- $20 a month for the plan and one seat. It includes $20 of usage credit. Extra people can join as free viewers.
+- Pro includes 1 TB of data and 1 million CDN requests. At 21 million requests Vercel moves the team to the 50 million tier: +$100 a month. (The tiers: 10M for $20, 50M for $100, 150M for $300.)
+- About 19 million function calls past the included million at $0.60 per million: about $12. The $20 credit covers part of it.
+
+**Pro after two small changes: about $40 a month.** Load menu links on hover instead of all at once, and run the lowercase check only on links that have a capital letter. Then a visit is about 33 requests and almost no function calls: about 3.3 million requests (the $20 tier), so $20 + $20. Pages still open fast. We can make both changes together.
+
+Set a spend limit in Vercel (Settings, Billing). New Pro teams start with a $200 on-demand budget.
+
+## What we will do together, one on one
+
+- **The domain.** Point theloveburn.com at your Vercel project. It is registered at GoDaddy. Two records change, and the rest (tickets, email) stays put. The steps and the rollback are in [docs/GO-LIVE.md](docs/GO-LIVE.md).
+- **The launch switch.** Set `SITE_LIVE=1` on that same day, and move to Pro first.
+- **Analytics.** Confirm your Google Analytics and Tag Manager keep counting after the switch.
+- **Forms.** Your forms stay where they are (Airtable, GoHighLevel, Google, SignUp.com). We check each one on the new site.
+- **Editing.** Each page is one text file in `content/pages/`. We go through how to change words and photos with Claude Code and push them live.
+- **The cost changes** above, if you want them.
+
+---
+
+## Developer notes
+
+Built on the YEA spec. Start with [docs/BRIEF.md](docs/BRIEF.md). Design rules: [docs/DESIGN.md](docs/DESIGN.md). Page list: [docs/SITEMAP.md](docs/SITEMAP.md). Before and after for every page: [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md). Match against the old site: [docs/PARITY.md](docs/PARITY.md). Open questions: [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md).
+
+- Page words: `content/pages/`, one typed file per page. Block types: `lib/content.ts`.
+- Facts with sources: `lib/facts.ts`. Pages: `lib/sitemap.json`. Old paths that redirect: `lib/redirects.json`. Tokens: `theme.config.ts`.
+- Launch switch: `lib/live.ts` and `SITE_LIVE`.
+
+```
+pnpm dev            # http://localhost:3000
 pnpm build
-pnpm images     # rebuild public/img from the originals in public/legacy
+pnpm images         # rebuild public/img from public/legacy
+node scripts/qa.mjs           # every route, desktop and phone: status, links, axe, images
+node scripts/qa-parity.mjs    # every old theloveburn.com path against this site
 ```
 
-## State
+### The app behind the site (off the public path)
 
-Built: shell, nav, footer, Home, and all 39 inner pages (LB-2). Page words live in `content/pages/`, one typed file per page; block types are in `lib/content.ts`. The contact, news and Get started forms save to the concept's own database (LB-3); report and feedback send nothing. Lighthouse on the live home page, 2026-12-07: mobile performance 99, accessibility 100, best practices 100; desktop 100, 100, 100. SEO is low on purpose (noindex). Screenshots: docs/screenshots/lb1/ and docs/screenshots/lb2/.
-
-LB-2b (2026-12-07) restyled the public site to Love Burn's own brand: black night, gold Rye lettering, their 2027 poster and photos full bleed, fewer words, long detail folded. The rule is docs/DESIGN.md. Screenshots: docs/screenshots/lb2b/ (`node scripts/shots-lb2b.mjs`).
-
-LB-4 (2026-12-07) was the QA pass and the handoff. Start with docs/WALKTHROUGH.md: the live URL, a before and after sheet for every page, the design in 10 lines, how to reach the admin, what was checked and fixed. `node scripts/qa.mjs` walks every route at desktop and phone width (status, noindex, concept line, console errors, images, alt text, side scroll, axe, every link) and writes docs/qa/lb4-qa.json. `scripts/qa-admin.mjs` does the same for the admin, signed in.
-
-## The app behind the site (LB-3)
-
-The smallest YEA, built from `~/dev/yea` at the commit in `yea.lock.json`: forms, a CRM, an admin, roles, a log.
-
-- **Forms:** `/start` and `/start/volunteer`, `/start/theme-camp`, `/start/art-grant`, `/start/newsletter`, `/start/contact`. The forms on `/contact` and `/news` are the same ones. One definition per form in `lib/intake.ts`. They post to `/api/intake`, which writes the person, the form run and the request or application in one statement. No email is sent and nothing reaches Love Burn.
-- **Admin:** `/admin`, behind sign-in. Home, Requests, Burners, Applications, Site, Leads and crew, Agents, Log. Left nav from `yea.config.json`.
-- **My burn:** `/my`, for a signed-in burner: what they sent and where it stands.
-- **Roles:** six fixed types (`role_grants`) and department roles on top that only trim (`roles.allow`). One check, `can()` in `lib/yea/can.ts`, used by the nav, every page and every server action.
-- **Database:** Neon project `loveburn` (`polished-forest-58594049`), 0.25 to 1 CU, 6 hours of history. Public pages never query it: only a form post or a signed-in admin page does. No cron, no health check. The app signs in as `loveburn_app`, which owns nothing and cannot touch the log. Every write lands in `change_log` through a trigger.
-- **Chat:** built, switched off. No model key. See docs/OPEN-QUESTIONS.md, question 59.
-
-### Sign in to the admin
-
-There is no mail sender. A sign-in link is made from this checkout and printed in the terminal:
-
-```
-node scripts/admin-link.mjs                              # DEMO Producer (sees everything)
-node scripts/admin-link.mjs demo.art@loveburn.example    # a department lead
-node scripts/admin-link.mjs demo.viewer@loveburn.example # read only
-node scripts/admin-link.mjs demo.sunny@loveburn.example  # a burner, lands on /my
-node scripts/admin-link.mjs --list
-```
-
-Open the link, press Sign in. It works once and lasts 30 minutes. Asking for a link on `/admin/login` writes it to the Vercel log instead.
-
-### Scripts
+Forms (`/start/*`), a CRM and an admin (`/admin`, sign-in), and "My burn" (`/my`). None is linked from a public page, and with `SITE_LIVE=1` the demo forms and `/api/intake` answer "not found". They need a Postgres database (Neon) in `DATABASE_URL`; see `.env.example`. One permission check: `can()` in `lib/yea/can.ts`. Every write lands in `change_log` through a trigger.
 
 ```
 pnpm migrate        # apply db/migrations (owner login)
-pnpm seed           # DEMO users, people, requests, applications, site pages
-pnpm e2e            # browser test against the live preview; pnpm e2e http://localhost:3000 for local
-pnpm conformance    # the YEA conformance kit from ~/dev/yea/conformance
-node scripts/test-clean.mjs   # remove ZZTEST records
+pnpm seed           # DEMO users and records
+node scripts/admin-link.mjs   # print a one-time admin sign-in link (no mail sender)
+pnpm e2e            # browser test against the live preview
+pnpm conformance    # the YEA conformance kit
 ```
 
-`.env.local` (not in git, this checkout only) holds `OWNER_DATABASE_URL` and `DATABASE_URL`. Vercel has `DATABASE_URL` (the app login), `TENANT_SLUG` and `APP_ORIGIN`. Every seeded record is fake and marked DEMO.
+`.env.local` (not in git) holds `OWNER_DATABASE_URL` and `DATABASE_URL`. Every seeded record is fake and marked DEMO.
