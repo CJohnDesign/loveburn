@@ -112,7 +112,7 @@ Who runs it, how it is run, where the money goes.
 
 ## Every current path and its new home
 
-All 66 paths found on the current site (59 in LB-1, 7 more in the LB-5 crawl), including redirects and the ones that are 404 today. Every one is live as a redirect now, on the preview too: the table is `lib/redirects.json`, read by `next.config.mjs`. Paths with capital letters are lower-cased first (`proxy.ts`). They are temporary redirects until a week after go-live, see [GO-LIVE.md](GO-LIVE.md). `node scripts/qa-parity.mjs` tests each one.
+All 66 paths found on the current site (59 in LB-1, 7 more in the LB-5 crawl), including redirects and the ones that are 404 today. Every one is live as a redirect now, on the preview too: the table is `lib/redirects.json`, read by `next.config.mjs`. Paths with capital letters are lower-cased first (in `app/(site)/[...slug]/page.tsx`). They are temporary redirects until a week after go-live, see [GO-LIVE.md](GO-LIVE.md). `node scripts/qa-parity.mjs` tests each one.
 
 | Current path | What it is today | New home |
 |---|---|---|

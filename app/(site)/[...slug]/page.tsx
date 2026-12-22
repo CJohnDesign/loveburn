@@ -1,6 +1,6 @@
 import Link from "@/components/link";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { Mark, Arrow } from "@/components/mark";
 import { PageView } from "@/components/page-view";
 import { docs } from "@/content";
@@ -11,7 +11,13 @@ import { pages, groups, pagesIn, findPage, OFFICIAL_SITE, PRIMARY } from "@/lib/
 // in content/pages/. A page whose file has no sections yet falls back to the
 // designed "next up" state, so the nav never hits a 404.
 // Rebuilt hourly so "next" and "passed" on date lists stay true.
-export const dynamicParams = false;
+//
+// Unknown addresses reach this page too. Their site answers /SOPP and /Tickets
+// the same as the lower-case path and their own pages link them that way, so a
+// path with a capital letter is sent to its lower-case form. This is not done in
+// proxy.ts: Vercel ignores case when it matches a proxy, so it ran, and was
+// billed, on every page view. Here code runs only when no ready-made page fits.
+export const dynamicParams = true;
 export const revalidate = 3600;
 
 export function generateStaticParams() {
@@ -38,6 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Page({ params }: Props) {
   const { slug } = await params;
   const path = "/" + slug.join("/");
+  if (path !== path.toLowerCase()) redirect(path.toLowerCase());
   const page = findPage(path);
   if (!page) notFound();
   const doc = docs.get(path);
