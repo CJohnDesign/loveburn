@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 // Their 2027 mark, untouched, beside the name set in the display face.
 export function Logo({ size = 40 }: { size?: number }) {

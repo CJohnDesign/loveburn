@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { groups, pagesIn, CONCEPT_LINE, OFFICIAL_SITE } from "@/lib/site";
 import { event } from "@/lib/facts";
 import { LIVE } from "@/lib/live";

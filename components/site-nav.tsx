@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { Logo } from "@/components/logo";
 import { Menu } from "@/components/menu";
 import { groups, pagesIn, PRIMARY } from "@/lib/site";

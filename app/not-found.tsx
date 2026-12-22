@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { SiteShell } from "@/components/site-shell";
 
 export default function NotFound() {

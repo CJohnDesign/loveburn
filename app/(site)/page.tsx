@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import ReactDOM from "react-dom";
 import { Photo, photoSrcSet } from "@/components/photo";
 import { Embed } from "@/components/embed";

@@ -35,6 +35,11 @@ const nextConfig = {
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }],
       })),
       {
+        // Downloads as a file instead of opening in the browser.
+        source: "/handoff/claude-code-prompt.txt",
+        headers: [{ key: "Content-Disposition", value: 'attachment; filename="love-burn-claude-code-prompt.txt"' }],
+      },
+      {
         source: "/img/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },

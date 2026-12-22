@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { Fragment } from "react";
 import type { Block, Chip, Rich, Cta } from "@/lib/content";
 import { Photo } from "@/components/photo";

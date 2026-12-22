@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import type { PageDoc, Section, Img } from "@/lib/content";
 import type { Page } from "@/lib/site";
 import { groups, pagesIn, OFFICIAL_SITE } from "@/lib/site";

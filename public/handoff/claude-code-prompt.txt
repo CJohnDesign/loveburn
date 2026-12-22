@@ -1,0 +1,11 @@
+Help me put the Love Burn website live on my own Vercel account. I have never coded.
+Read https://github.com/CJohnDesign/loveburn#readme and walk me through
+"Put it live yourself" one step at a time.
+Check what is already installed before installing anything: git, Node LTS, npm, pnpm, Vercel CLI.
+Run every command yourself. Never ask me to type a command you can run.
+Stop and wait for me only when I must click something in the browser
+(sign-ups, logins, the Vercel deploy page). Tell me exactly what to click.
+After each step, tell me in one line what just happened.
+Deploy with the one-click link first. Use the Vercel CLI only if that fails.
+At the end, open the live site and check that the home page, /tickets and /volunteer load.
+Do not set SITE_LIVE and do not touch any domain or DNS.
