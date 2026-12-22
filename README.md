@@ -34,6 +34,8 @@ Then type `claude` and press Enter. Sign in when it asks.
 
 ### 3. Paste this prompt into Claude Code
 
+Download it as a text file: https://loveburn.vercel.app/handoff/claude-code-prompt.txt. Open the file, copy everything, paste it into Claude Code and press Enter. It is the same text as here:
+
 ```
 Help me put the Love Burn website live on my own Vercel account. I have never coded.
 Read https://github.com/CJohnDesign/loveburn#readme and walk me through
@@ -120,32 +122,28 @@ For 100,000 visitors a month. Prices read from Vercel on 2026-12-20:
 - https://vercel.com/docs/functions/usage-and-pricing and https://vercel.com/docs/routing-middleware
 - https://vercel.com/legal/terms (section 4, Hobby)
 
-**What one visit uses.** Measured on https://loveburn.vercel.app on 2026-12-20, 10 pages, desktop and phone:
+**What one visit uses.** Measured on https://loveburn.vercel.app on 2026-12-22, a three-page visit (home, tickets, volunteer), desktop and phone:
 
-- First page: about 1.0 MB and 96 requests.
-- Each next page: about 0.5 MB and 77 requests (photos and code are cached after the first).
-- 72 of those requests per page are the site loading every menu link ahead of time, so a click opens instantly.
-- Most pages are served ready-made. The only code that runs per request is a small check that lowercases old links (`proxy.ts`). Vercel counts each run as a function call.
+- First page: 23 requests, about 0.5 MB on a phone and 0.75 MB on a desktop.
+- The whole visit: about 40 requests, about 0.7 MB on a phone and 1.3 MB on a desktop.
+- Menu links load when someone points at or touches them, not all at once.
+- Pages are served ready-made. Code runs only for an address that does not match a page (such as an old link with capital letters), and when a page refreshes itself, at most once an hour.
 - Embedded Airtable directories (`/camps`, `/art`) and the YouTube video load from those services and cost nothing on Vercel.
 
-**Assume 2.5 pages per visit.** 100,000 visits come to about:
+100,000 of those visits come to about:
 
 | | Per month |
 |---|---|
-| Data sent | about 180 GB |
-| CDN requests | about 21 million |
-| Function calls | about 20 million |
-| Active CPU | well under 1 hour (each run is a few milliseconds) |
+| Data sent | about 70 to 130 GB |
+| CDN requests | about 4 million |
+| Function calls | well under the included 1 million |
 
-**Hobby (free): does not fit.** It includes 100 GB of data, 1 million CDN requests and 1 million function calls. 100,000 visitors is about 2 times the data and 20 times the requests. Vercel would pause the site for 30 days. It is also for personal or non-commercial use only. Fine for a private preview, not for the real site.
+**Hobby (free): does not fit.** It includes 100 GB of data and 1 million CDN requests. 100,000 visitors is about 4 times the requests. Vercel would pause the site for 30 days. It is also for personal or non-commercial use only. Fine for a private preview, not for the real site.
 
-**Pro: about $130 a month as the site is built today.**
+**Pro: about $40 a month.**
 
 - $20 a month for the plan and one seat. It includes $20 of usage credit. Extra people can join as free viewers.
-- Pro includes 1 TB of data and 1 million CDN requests. At 21 million requests Vercel moves the team to the 50 million tier: +$100 a month. (The tiers: 10M for $20, 50M for $100, 150M for $300.)
-- About 19 million function calls past the included million at $0.60 per million: about $12. The $20 credit covers part of it.
-
-**Pro after two small changes: about $40 a month.** Load menu links on hover instead of all at once, and run the lowercase check only on links that have a capital letter. Then a visit is about 33 requests and almost no function calls: about 3.3 million requests (the $20 tier), so $20 + $20. Pages still open fast. We can make both changes together.
+- Pro includes 1 TB of data and 1 million CDN requests. At about 4 million requests Vercel moves the team to the 10 million tier: +$20 a month. (The tiers: 10M for $20, 50M for $100, 150M for $300.)
 
 Set a spend limit in Vercel (Settings, Billing). New Pro teams start with a $200 on-demand budget.
 
@@ -156,7 +154,6 @@ Set a spend limit in Vercel (Settings, Billing). New Pro teams start with a $200
 - **Analytics.** Confirm your Google Analytics and Tag Manager keep counting after the switch.
 - **Forms.** Your forms stay where they are (Airtable, GoHighLevel, Google, SignUp.com). We check each one on the new site.
 - **Editing.** Each page is one text file in `content/pages/`. We go through how to change words and photos with Claude Code and push them live.
-- **The cost changes** above, if you want them.
 
 ---
 
