@@ -145,7 +145,7 @@ export default function Home() {
               Tickets on sale now
             </h2>
             <p className="lede">
-              <span className="tix-price">{ticket.price}</span> {ticket.priceNote}. No tickets at the gate.
+              <span className="tix-price">{ticket.basePrice}</span> {ticket.basePriceNote}. No tickets at the gate.
             </p>
             <div className="hero-actions">
               <Link href={PRIMARY.href} className="btn btn-primary btn-lg">

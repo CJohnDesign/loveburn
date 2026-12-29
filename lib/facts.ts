@@ -85,6 +85,8 @@ export const ticket = {
   price: "$560.25",
   priceNote: "with fees, before sales tax",
   breakdown: "$499.00 + $61.25 fee",
+  basePrice: "$499",
+  basePriceNote: "plus fees, before sales tax",
   storeUrl: SOURCES.store,
   readOn: "December 7, 2026",
 };

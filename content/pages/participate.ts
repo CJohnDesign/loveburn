@@ -18,7 +18,7 @@ export const page: PageDoc = {
           items: [
             {
               label: "Get a ticket",
-              line: `On sale now. ${ticket.price} ${ticket.priceNote}. No tickets at the gate.`,
+              line: `On sale now. ${ticket.basePrice} ${ticket.basePriceNote}. No tickets at the gate.`,
               href: "/tickets",
               chip: { label: "Open", kind: "open" },
             },
