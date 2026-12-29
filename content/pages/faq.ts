@@ -21,7 +21,7 @@ export const page: PageDoc = {
             },
             {
               q: "What does a ticket cost right now?",
-              a: `The ${ticket.round} adult ticket is ${ticket.price} (${ticket.breakdown}), and sales tax is added at checkout. It does not include parking.`,
+              a: `The ${ticket.round} adult ticket is ${ticket.price}, plus ${ticket.fees} in processing and fees and ${ticket.tax} in sales tax. The total is ${ticket.total}. It does not include parking.`,
             },
             {
               q: "Can I get a refund?",

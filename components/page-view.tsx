@@ -75,6 +75,7 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
                   <div key={f.k}>
                     <dt className="fact-k">{f.k}</dt>
                     <dd className={f.v.includes("@") ? "fact-v fact-v-long" : "fact-v"}>{f.v}</dd>
+                    {f.note && <dd className="fact-sub">{f.note}</dd>}
                   </div>
                 ))}
               </dl>

@@ -82,11 +82,12 @@ export const event = {
 export const ticket = {
   onSale: true,
   round: "OMG round",
-  price: "$560.25",
-  priceNote: "with fees, before sales tax",
-  breakdown: "$499.00 + $61.25 fee",
-  basePrice: "$499",
-  basePriceNote: "plus fees, before sales tax",
+  // One price for every page. total = 499.00 + 61.25 + 39.22 (given by the org, December 29, 2026).
+  // Never show price without total beside it.
+  price: "$499",
+  fees: "$61.25",
+  tax: "$39.22",
+  total: "$599.47",
   storeUrl: SOURCES.store,
   readOn: "December 7, 2026",
 };

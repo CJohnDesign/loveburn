@@ -39,7 +39,7 @@ export type Block =
   | { t: "facts"; rows: { k: string; v: Rich; note?: Rich }[] }
   | { t: "table"; caption: string; head: string[]; rows: string[][] }
   // Cards with a status: ticket rounds, pass sizes.
-  | { t: "cards"; items: { title: string; big?: string; small?: string; text?: Rich; chip?: Chip }[] }
+  | { t: "cards"; items: { title: string; big?: string; small?: string; lines?: { k: string; v: string }[]; text?: Rich; chip?: Chip }[] }
   // Big link rows, each with its state today.
   | { t: "rows"; items: { label: string; line: Rich; href: string; chip?: Chip }[] }
   | { t: "faq"; items: { q: string; a: Rich | Rich[] }[] }
@@ -96,7 +96,7 @@ export type PageDoc = {
   // The one action in the page head.
   cta?: Cta;
   // Up to four facts under the head, as real text.
-  headFacts?: { k: string; v: string }[];
+  headFacts?: { k: string; v: string; note?: string }[];
   // Up to five large short lines under the head. The page in a glance.
   essentials?: string[];
   // "editorial": one open section, the rest folded.

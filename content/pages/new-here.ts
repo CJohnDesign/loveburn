@@ -13,7 +13,7 @@ export const page: PageDoc = {
   headFacts: [
     { k: "When", v: event.datesShort },
     { k: "Where", v: "Virginia Key, Miami" },
-    { k: "Ticket, with fees", v: ticket.price },
+    { k: "Ticket", v: ticket.price, note: `${ticket.total} total with fees and tax` },
     { k: "Since", v: String(event.since) },
   ],
   grammar: "bands",
@@ -92,8 +92,8 @@ export const page: PageDoc = {
           rows: [
             {
               k: "Adult ticket",
-              v: `${ticket.price} (${ticket.breakdown})`,
-              note: `The ${ticket.round}, on sale now. Sales tax is added at checkout.`,
+              v: `${ticket.price} plus fees and tax (${ticket.total} total)`,
+              note: `The ${ticket.round}, on sale now. ${ticket.fees} is processing and fees, ${ticket.tax} is sales tax.`,
             },
             {
               k: "Car parking",

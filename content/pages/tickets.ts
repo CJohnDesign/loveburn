@@ -2,7 +2,7 @@ import type { PageDoc } from "@/lib/content";
 import { SOURCES, ticket } from "@/lib/facts";
 
 // Tickets. Grammar: a live surface. What is on sale now, then the path.
-// Prices are never in a paragraph and never shown without their fees.
+// Prices are never in a paragraph. The ticket price is never shown without its total.
 export const page: PageDoc = {
   path: "/tickets",
   lede: "No tickets at the gate. No refunds. Don't even ask.",
@@ -10,7 +10,7 @@ export const page: PageDoc = {
   cta: { label: "Buy tickets", href: ticket.storeUrl },
   chip: { label: "On sale", kind: "open" },
   headFacts: [
-    { k: "Adult ticket, with fees", v: ticket.price },
+    { k: "Adult ticket", v: ticket.price, note: `${ticket.total} total with fees and tax` },
     { k: "Car parking, with fees", v: "$165.64" },
     { k: "Dates", v: "Feb 11-14, 2027" },
   ],
@@ -26,10 +26,16 @@ export const page: PageDoc = {
           t: "cards",
           items: [
             {
-              title: "Adult ticket, OMG round",
+              title: "OMG ticket",
               big: ticket.price,
-              small: `${ticket.breakdown}. Sales tax is added at checkout`,
-              text: "A weekend camping pass for one person. Two per order at most.",
+              small: "Plus fees and tax",
+              lines: [
+                { k: "Ticket (goes to Love Burn)", v: "$499.00" },
+                { k: "Processing and fees", v: ticket.fees },
+                { k: "Sales tax", v: ticket.tax },
+                { k: "Total you pay", v: ticket.total },
+              ],
+              text: "A weekend camping pass for one adult. Two per order at most. Parking is separate.",
               chip: { label: "On sale", kind: "open" },
             },
             {
@@ -41,8 +47,8 @@ export const page: PageDoc = {
             },
             {
               title: "Early Bird and Directed Theme Camp",
-              big: "$499.95",
-              small: "$426.00 + $41.24 fees + about $32.71 tax",
+              big: "$426",
+              small: "Plus fees and tax. About $499.95 total",
               text: "Ended December 1, 2026. Camp codes had to be redeemed by December 6 to get this price.",
               chip: { label: "Closed", kind: "closed" },
             },
@@ -51,7 +57,7 @@ export const page: PageDoc = {
         {
           t: "cta",
           items: [{ label: "Buy tickets", href: ticket.storeUrl, kind: "primary" }],
-          note: "Opens tickets.theloveburn.com, the only official ticket site. Prices are before sales tax.",
+          note: "Opens tickets.theloveburn.com, the only official ticket site. The ticket total includes sales tax. Parking prices do not.",
         },
       ],
     },
