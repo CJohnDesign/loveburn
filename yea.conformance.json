@@ -1,0 +1,35 @@
+{
+  "tenantSetting": "app.tenant_slug",
+  "tenantSlug": "loveburn",
+  "appDirs": ["app", "lib"],
+  "actionGuards": ["requireCan"],
+  "routeAuthMarkers": ["can(", "getUser()"],
+  "publicRoutes": {
+    "app/api/intake/route.ts": "The public forms: anyone can send one. It validates against the form definition, rate limits per network, and can only add rows",
+    "app/auth/request/route.ts": "Sign-in form: anyone can ask for a link, and the answer is the same either way",
+    "app/auth/consume/route.ts": "Spends a one-time link, which is the credential",
+    "app/auth/logout/route.ts": "Ends the caller's own session"
+  },
+  "noRouteImports": ["send-gate", "lib/channels", "sendgrid", "nodemailer"],
+  "auditExempt": {
+    "schema_migrations": "Written only by the migration runner",
+    "sessions": "Covered by auth_log, and the id is a credential hash",
+    "login_tokens": "Covered by auth_log, and the key is a credential hash",
+    "auth_log": "It is a log"
+  },
+  "rowRuleExempt": {
+    "tenants": "Read-only for the app, and the row rules depend on it (same exemption as the kit's example)",
+    "role_grants": "Read-only for the app, one matrix per deployment",
+    "schema_migrations": "The app login has no access at all"
+  },
+  "logTable": "change_log",
+  "modules": ["home", "leads", "people", "pipeline", "site", "intake", "team", "log", "agents", "settings", "portal"],
+  "agentRole": "agent",
+  "gatedVerbs": ["send", "delete"],
+  "probe": {
+    "table": "notes",
+    "insert": "insert into notes (tenant_id, subject_kind, subject_id, body) values ((select id from tenants where slug = $1), 'person', 0, 'conformance probe') returning id",
+    "tenantColumn": "tenant_id"
+  },
+  "dependencyAudit": "pnpm audit --prod --json"
+}

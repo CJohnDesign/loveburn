@@ -1,0 +1,202 @@
+[
+ {
+  "path": "/",
+  "slug": "home",
+  "before": "home-desktop.jpg"
+ },
+ {
+  "path": "/new-here",
+  "slug": "new-here",
+  "before": "contact-desktop.jpg"
+ },
+ {
+  "path": "/theme",
+  "slug": "theme",
+  "before": "theme-desktop.jpg"
+ },
+ {
+  "path": "/schedule",
+  "slug": "schedule",
+  "before": null
+ },
+ {
+  "path": "/map",
+  "slug": "map",
+  "before": "map-desktop.jpg"
+ },
+ {
+  "path": "/art",
+  "slug": "art",
+  "before": "artists-desktop.jpg"
+ },
+ {
+  "path": "/camps",
+  "slug": "camps",
+  "before": "themecamps-desktop.jpg"
+ },
+ {
+  "path": "/workshops",
+  "slug": "workshops",
+  "before": "workshops-desktop.jpg"
+ },
+ {
+  "path": "/tickets",
+  "slug": "tickets",
+  "before": "tickets-desktop.jpg"
+ },
+ {
+  "path": "/tickets/low-income",
+  "slug": "tickets-low-income",
+  "before": "discountapp-desktop.jpg"
+ },
+ {
+  "path": "/kids",
+  "slug": "kids",
+  "before": "children-desktop.jpg"
+ },
+ {
+  "path": "/vehicles",
+  "slug": "vehicles",
+  "before": "RV-desktop.jpg"
+ },
+ {
+  "path": "/waiver",
+  "slug": "waiver",
+  "before": "waiver-desktop.jpg"
+ },
+ {
+  "path": "/participate",
+  "slug": "participate",
+  "before": null
+ },
+ {
+  "path": "/volunteer",
+  "slug": "volunteer",
+  "before": "volunteer-desktop.jpg"
+ },
+ {
+  "path": "/volunteer/handbook",
+  "slug": "volunteer-handbook",
+  "before": "handbook-desktop.jpg"
+ },
+ {
+  "path": "/art-grants",
+  "slug": "art-grants",
+  "before": "artsubmissions-desktop.jpg"
+ },
+ {
+  "path": "/camps/organize",
+  "slug": "camps-organize",
+  "before": "themecamp2026-desktop.jpg"
+ },
+ {
+  "path": "/sopp",
+  "slug": "sopp",
+  "before": "SOPP-desktop.jpg"
+ },
+ {
+  "path": "/mutant-vehicles",
+  "slug": "mutant-vehicles",
+  "before": "dmv-desktop.jpg"
+ },
+ {
+  "path": "/fire",
+  "slug": "fire",
+  "before": "firecircle-desktop.jpg"
+ },
+ {
+  "path": "/guide",
+  "slug": "guide",
+  "before": "survivalguide-desktop.jpg"
+ },
+ {
+  "path": "/getting-there",
+  "slug": "getting-there",
+  "before": null
+ },
+ {
+  "path": "/faq",
+  "slug": "faq",
+  "before": "contact-desktop.jpg"
+ },
+ {
+  "path": "/accessibility",
+  "slug": "accessibility",
+  "before": null
+ },
+ {
+  "path": "/sound",
+  "slug": "sound",
+  "before": null
+ },
+ {
+  "path": "/leave-no-trace",
+  "slug": "leave-no-trace",
+  "before": null
+ },
+ {
+  "path": "/links",
+  "slug": "links",
+  "before": "links-desktop.jpg"
+ },
+ {
+  "path": "/about",
+  "slug": "about",
+  "before": "volunteer-team-desktop.jpg"
+ },
+ {
+  "path": "/principles",
+  "slug": "principles",
+  "before": "principles-desktop.jpg"
+ },
+ {
+  "path": "/consent",
+  "slug": "consent",
+  "before": "consent-desktop.jpg"
+ },
+ {
+  "path": "/report",
+  "slug": "report",
+  "before": "consent-desktop.jpg"
+ },
+ {
+  "path": "/finances",
+  "slug": "finances",
+  "before": "fulldisclosure-desktop.jpg"
+ },
+ {
+  "path": "/history",
+  "slug": "history",
+  "before": "music-desktop.jpg"
+ },
+ {
+  "path": "/news",
+  "slug": "news",
+  "before": "newsletters-desktop.jpg"
+ },
+ {
+  "path": "/media",
+  "slug": "media",
+  "before": "logos-desktop.jpg"
+ },
+ {
+  "path": "/donate",
+  "slug": "donate",
+  "before": "donation-998281-desktop.jpg"
+ },
+ {
+  "path": "/contact",
+  "slug": "contact",
+  "before": "contact-desktop.jpg"
+ },
+ {
+  "path": "/feedback",
+  "slug": "feedback",
+  "before": "feedback-desktop.jpg"
+ },
+ {
+  "path": "/privacy",
+  "slug": "privacy",
+  "before": "privacy-policy-desktop.jpg"
+ }
+]
