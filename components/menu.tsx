@@ -43,6 +43,7 @@ export function Menu({ groups, cta }: { groups: Group[]; cta: { label: string; h
         ref={ref}
         id="site-menu"
         className="menu band-night"
+        data-lenis-prevent
         aria-label="Site menu"
         onClick={(e) => {
           if (e.target === ref.current) ref.current?.close();
