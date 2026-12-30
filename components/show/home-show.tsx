@@ -108,9 +108,9 @@ export function HomeShow({ children }: { children: React.ReactNode }) {
         .to(v, { burn: 1, duration: 0.36, ease: "power1.inOut" }, 0.2)
         .fromTo(".spin-photo", { scale: 1.7, rotation: -14 }, { scale: 1.12, rotation: 5, duration: 0.8 }, 0.2)
         .to(".spin-dim", { opacity: 0.58, duration: 0.14 }, 0.5)
-        .from(".what .script", { yPercent: 80, autoAlpha: 0, duration: 0.05 }, 0.52);
+        .from(".what .script", { yPercent: 80, opacity: 0, duration: 0.05 }, 0.52);
       gsap.utils.toArray<HTMLElement>(".slam").forEach((line, i) => {
-        tl.from(line, { scale: 3.4, autoAlpha: 0, rotation: i % 2 ? 7 : -7, duration: 0.075, ease: "power3.in" }, 0.56 + i * 0.085);
+        tl.from(line, { scale: 3.4, opacity: 0, rotation: i % 2 ? 7 : -7, duration: 0.075, ease: "power3.in" }, 0.56 + i * 0.085);
         tl.fromTo(".what-in", { x: 0 }, { keyframes: { x: [0, -9, 7, -4, 0] }, duration: 0.02, immediateRender: false }, 0.635 + i * 0.085);
       });
       tl.from(".what-end", { y: 40, opacity: 0, duration: 0.06 }, 0.84).to({}, { duration: 0.1 }, 0.9);
