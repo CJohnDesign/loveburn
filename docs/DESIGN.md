@@ -2,6 +2,17 @@
 
 Card LB-2b, written 2026-12-07. It replaces the LB-1 direction. Inputs: Chris's verdict on the LB-1 concept, [research summary](research/SUMMARY.md), [current site notes](research/current-site.md), their 2027 poster (`public/legacy/graphics/2027-showtime-poster.png`). Tokens live in `theme.config.ts`, fonts in `lib/fonts.ts`, facts in `lib/facts.ts`, the page list in `lib/sitemap.json`.
 
+## Showtime overhaul, 2026-12-29
+
+Chris: more immersive, more showtime, not a fan of the buttons. Brand, words, facts and pages are unchanged. This section wins over the Motion, Home and button notes further down. The version before it is git tag `before-showtime`.
+
+- **Buttons are tickets.** The main action is an admission ticket whose stub tears off under the pointer and throws sparks on press. The second action is lettering with a fuse under it that lights. No boxes.
+- **Home is staged.** Velvet curtain (once per session, any click, key or scroll hurries it) > the poster, with a heartbeat of light > scroll pushes into the heart and the poster burns away > the fire spinner and three lines that slam in > the poster on ropes beside a marquee against velvet > a sideways parade of ways to take part > the movie on a tipping screen > fireworks.
+- **Every page.** Smooth scroll, embers, a fuse along the top that burns with reading progress, an iris on page open, letters that drop on hinges, photos that open like an iris.
+- **Where it lives.** `components/show/`, `lib/show/`, `app/show.css`. GSAP and Lenis, two small WebGL shaders, no 3D library. Import gsap only from `lib/show/gsap.ts`.
+- **Without motion.** Reduced motion or no script gives the same content in normal order. Tall stages exist only under `html[data-motion]`.
+- **Check it.** `node scripts/shots-show.mjs [base] [out]` films every stage at desktop and phone size.
+
 ## The idea in one line
 
 **Their show bill, in good order.** Love Burn already has a look: a vaudeville and circus bill. Gold Western lettering on black night, a red to yellow flame wordmark, a script line, red and gold bands, the yearly theme poster up front, loud fire and neon photos. This site keeps all of it and fixes what hurts: order, speed, legibility, text you can read and tap.

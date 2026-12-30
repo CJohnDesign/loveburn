@@ -76,7 +76,8 @@ export default function Home() {
                   />
                   <p className="hero-over">Love Burn {event.year}</p>
                 </div>
-                <h1 id="hero-title" className="hero-title" aria-label="Showtime!">
+                <h1 id="hero-title" className="hero-title">
+                  <span className="sr">Showtime!</span>
                   {SHOWTIME.map((c, i) => {
                     const d = (i - (SHOWTIME.length - 1) / 2) / ((SHOWTIME.length - 1) / 2);
                     return (
