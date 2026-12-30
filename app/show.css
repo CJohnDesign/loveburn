@@ -239,3 +239,13 @@ html[data-motion] .parade-track { will-change: transform; }
 }
 @media (prefers-reduced-motion: reduce) { .embers, .fuse, .iris { display: none; } }
 @media print { .embers, .fuse, .iris, .curtain { display: none !important; } }
+
+/* ---------- Fixes from the first look ---------- */
+.nav { background-origin: border-box; background-repeat: no-repeat; }
+.card-big { font-size: clamp(1.75rem, 2.6vw, 2.1rem); white-space: nowrap; }
+.page-head.has-img > picture img[src*="volunteer-lnt"] { object-position: 50% 0; transform-origin: 50% 0; }
+.bill .hero-line span, .bill .hero-over { white-space: nowrap; }
+@media (max-width: 47.99rem) { .float .arrow { display: none; } }
+/* Cards swing in from the side; the band clips them so the page never scrolls sideways. */
+#main > section, #main .section { overflow-x: clip; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

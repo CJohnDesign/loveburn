@@ -113,7 +113,7 @@ export function HomeShow({ children }: { children: React.ReactNode }) {
         tl.from(line, { scale: 3.4, autoAlpha: 0, rotation: i % 2 ? 7 : -7, duration: 0.075, ease: "power3.in" }, 0.56 + i * 0.085);
         tl.fromTo(".what-in", { x: 0 }, { keyframes: { x: [0, -9, 7, -4, 0] }, duration: 0.02, immediateRender: false }, 0.635 + i * 0.085);
       });
-      tl.from(".what-end", { y: 40, autoAlpha: 0, duration: 0.06 }, 0.84).to({}, { duration: 0.1 }, 0.9);
+      tl.from(".what-end", { y: 40, opacity: 0, duration: 0.06 }, 0.84).to({}, { duration: 0.1 }, 0.9);
 
       // Tabbing to the button behind the poster scrolls to where it shows.
       const focus = () => {

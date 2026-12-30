@@ -121,7 +121,7 @@ export function Show() {
 
       // The essentials light up one line at a time as they pass the middle.
       gsap.utils.toArray<HTMLElement>(".essentials li").forEach((el) => {
-        gsap.fromTo(el, { opacity: 0.28 }, { opacity: 1, ease: "none", scrollTrigger: { trigger: el, start: "top 88%", end: "top 62%", scrub: true } });
+        gsap.fromTo(el, { opacity: 0.5 }, { opacity: 1, ease: "none", scrollTrigger: { trigger: el, start: "top 88%", end: "top 62%", scrub: true } });
       });
 
       gsap.utils.toArray<SVGElement>("#main .flourish").forEach((el) => {
