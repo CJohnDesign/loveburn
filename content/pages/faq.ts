@@ -30,7 +30,7 @@ export const page: PageDoc = {
             {
               q: "Can I transfer my ticket?",
               a: [
-                "Yes, up to 7 days before the event, and only through the official ticket site. The link is on your ticket receipt.",
+                "Yes, up to 7 days before the event, and only through the official ticket site. The link is on your ticket receipt, sent from loveburn@ticketspice.com.",
                 "You get the ticket price back, not the fees or tax. Do not sell to strangers or post your bar code. See [Tickets](/tickets).",
               ],
             },
@@ -48,7 +48,7 @@ export const page: PageDoc = {
             },
             {
               q: "What do I need at check-in?",
-              a: "Your ticket, a legal photo ID and your signed waiver. The names must match. There is no guest list.",
+              a: "Your ticket and a legal photo ID, with your waiver already signed online. The names must match. There is no guest list. The waiver link comes by email from loveburn@ticketspice.com after you buy. Questions? Email [tickets@theloveburn.com](mailto:tickets@theloveburn.com).",
             },
           ],
         },

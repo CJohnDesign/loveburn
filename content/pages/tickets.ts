@@ -89,8 +89,8 @@ export const page: PageDoc = {
               text: "Nobody under 18 comes in on an adult ticket. See [Kids](/kids).",
             },
             {
-              title: "Sign the waiver",
-              text: "The link comes by email after you buy. No waiver, no entry. See [Waiver](/waiver).",
+              title: "Sign the waiver online",
+              text: "Your receipt and waiver link come by email from **loveburn@ticketspice.com**. Not there? Check your spam folder, or email [tickets@theloveburn.com](mailto:tickets@theloveburn.com). No waiver, no entry. See [Waiver](/waiver).",
             },
             {
               title: "Pick a volunteer shift",
@@ -123,11 +123,11 @@ export const page: PageDoc = {
             {
               k: "Transfers",
               v: "Allowed up to 7 days before the event, only through the official ticket site.",
-              note: "The link is on your ticket receipt. You get the ticket price back, not the fees or tax. There may be a processing fee.",
+              note: "The link is on your ticket receipt, sent from loveburn@ticketspice.com. You get the ticket price back, not the fees or tax. There may be a processing fee.",
             },
             { k: "Name changes", v: "The buyer can change the name on a ticket on the official ticket site." },
             { k: "If it is called off", v: "The ticket moves to the future event." },
-            { k: "At check-in", v: "Ticket, legal photo ID and signed waiver. No guest list.", note: "Your wristband stays on the whole time." },
+            { k: "At check-in", v: "Ticket and legal photo ID, with your waiver signed online. No guest list.", note: "Your wristband stays on the whole time." },
             { k: "What it includes", v: "A weekend camping pass for one person.", note: "It does not include parking." },
           ],
         },

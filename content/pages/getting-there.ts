@@ -67,7 +67,7 @@ export const page: PageDoc = {
         },
         {
           t: "p",
-          text: "Bring your ticket, your legal ID and your printed waiver. No tickets sold at the gate.",
+          text: "Sign your waiver online before you leave home. Bring your ticket and your legal ID. No tickets sold at the gate.",
         },
       ],
     },

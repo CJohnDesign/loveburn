@@ -49,7 +49,7 @@ export const page: PageDoc = {
           t: "callout",
           title: "The short list",
           text: [
-            "**Ticket, legal photo ID, signed waiver.** The names must match. No tickets at the gate.",
+            "**Ticket, legal photo ID, waiver signed online.** The names must match. No tickets at the gate.",
             "**Bring everything you need** for the whole stay: shelter, food, a gallon of water a day. Nothing is sold but ice, and ice is cash.",
             "**Every vehicle needs a pass.** If you sleep in it, it needs an RV pass.",
             "**No pets.** Service animals with paperwork only.",
@@ -91,8 +91,8 @@ export const page: PageDoc = {
               text: "Ticket first, then a pass for your vehicle, then a child ticket for anyone under 18. See [Tickets](/tickets), [Parking, RVs and vans](/vehicles) and [Kids](/kids).",
             },
             {
-              title: "Sign the waiver and print it",
-              text: "Yes, really. Someone always forgets. Pack the printed [waiver](/waiver) with your legal ID, and take a photo of both.",
+              title: "Sign the waiver online",
+              text: "Yes, really. Someone always forgets. The link to your [waiver](/waiver) comes by email from **loveburn@ticketspice.com** after you buy your ticket. Questions? Email [tickets@theloveburn.com](mailto:tickets@theloveburn.com).",
             },
             {
               title: "Check the name on your ticket",
@@ -237,7 +237,7 @@ export const page: PageDoc = {
             },
             {
               k: "Have in hand",
-              v: "Your ticket, your legal photo ID and your printed waiver.",
+              v: "Your ticket and your legal photo ID, with your waiver already signed online.",
               note: "The ticket bar code should match your name and ID.",
             },
             {

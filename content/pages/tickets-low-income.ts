@@ -62,7 +62,7 @@ export const page: PageDoc = {
         {
           t: "list",
           items: [
-            "No refunds. Legal ID that matches. A signed waiver.",
+            "No refunds. Legal ID that matches. A waiver signed online.",
             "A ticket does not include parking. Every vehicle needs its own pass. See [Parking, RVs and vans](/vehicles).",
             "All volunteers must have ticket in hand before selecting volunteer shifts.",
           ],

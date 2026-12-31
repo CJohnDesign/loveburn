@@ -134,7 +134,7 @@ export const page: PageDoc = {
             },
             {
               title: "Check in",
-              text: "Ticket, legal photo ID and signed waiver. The names must match. You get a wristband, and it stays on.",
+              text: "Ticket and legal photo ID, with your waiver signed online. The names must match. You get a wristband, and it stays on.",
             },
             { title: "Make camp", text: "Tents are the default. Bring big stakes: strong winds are common daily." },
             { title: "Wander", text: "Decorated bikes are welcome. Bring blinky stuff: “don't be a darkwad”." },
