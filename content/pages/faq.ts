@@ -1,5 +1,5 @@
 import type { PageDoc } from "@/lib/content";
-import { SOURCES, ticket } from "@/lib/facts";
+import { SOURCES, parking, ticket } from "@/lib/facts";
 
 // FAQ. Grammar: chaptered editorial. Real questions, short answers,
 // each pointing to the page with the full story.
@@ -124,7 +124,7 @@ export const page: PageDoc = {
           items: [
             {
               q: "Do I need a parking pass?",
-              a: "Yes. Every vehicle needs one. A car pass is $165.64 with fees ($150.00 + $15.64), before sales tax, and it is for parking only.",
+              a: `Yes. Every vehicle needs one. A car pass is ${parking.price}, plus ${parking.fees} in processing and fees and ${parking.tax} in sales tax. The total is ${parking.total}. It is for parking only.`,
             },
             {
               q: "When does parking go up?",

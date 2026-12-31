@@ -92,6 +92,15 @@ export const ticket = {
   readOn: "December 7, 2026",
 };
 
+// Car parking pass. total = 150.00 + 15.64 + 11.59 (given by the org, December 29, 2026).
+// The price goes up in January 2027: update all four together.
+export const parking = {
+  price: "$150",
+  fees: "$15.64",
+  tax: "$11.59",
+  total: "$177.23",
+};
+
 export type KeyDate = { when: string; iso: string; what: string; source: string };
 export const keyDates: KeyDate[] = [
   { when: "Fri, Jan 1", iso: "2027-01-01", what: "Child ticket prices double after this date.", source: SOURCES.children },

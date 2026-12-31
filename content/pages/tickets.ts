@@ -1,5 +1,5 @@
 import type { PageDoc } from "@/lib/content";
-import { SOURCES, ticket } from "@/lib/facts";
+import { SOURCES, parking, ticket } from "@/lib/facts";
 
 // Tickets. Grammar: a live surface. What is on sale now, then the path.
 // Prices are never in a paragraph. The ticket price is never shown without its total.
@@ -11,7 +11,7 @@ export const page: PageDoc = {
   chip: { label: "On sale", kind: "open" },
   headFacts: [
     { k: "Adult ticket", v: ticket.price, note: `${ticket.total} total with fees and tax` },
-    { k: "Car parking, with fees", v: "$165.64" },
+    { k: "Car parking", v: parking.price, note: `${parking.total} total with fees and tax` },
     { k: "Dates", v: "Feb 11-14, 2027" },
   ],
   gallery: {"title": "On the bill", "kicker": "The 2027 posters", "items": [{"name": "poster-early-bird", "alt": "Poster: SHOWTIME! Early bird tickets now available, over a photo of a lit geodesic dome full of people.", "caption": "Early bird poster by Love Burn, 2027."}, {"name": "poster-ticket-sales", "alt": "Poster: Love Burn 2027 SHOWTIME! Ticket sales open soon, over a photo of a costumed crowd lit by fire.", "caption": "Ticket sales poster by Love Burn, 2027."}]},
@@ -40,8 +40,14 @@ export const page: PageDoc = {
             },
             {
               title: "Parking pass, car only",
-              big: "$165.64",
-              small: "$150.00 + $15.64 fee. Sales tax is added at checkout",
+              big: parking.price,
+              small: "Plus fees and tax",
+              lines: [
+                { k: "Parking pass", v: "$150.00" },
+                { k: "Processing and fees", v: parking.fees },
+                { k: "Sales tax", v: parking.tax },
+                { k: "Total you pay", v: parking.total },
+              ],
               text: "Every vehicle needs one. It is parking only: no sleeping in the car, and it is not a ticket.",
               chip: { label: "On sale", kind: "open" },
             },
@@ -57,7 +63,7 @@ export const page: PageDoc = {
         {
           t: "cta",
           items: [{ label: "Buy tickets", href: ticket.storeUrl, kind: "primary" }],
-          note: "Opens tickets.theloveburn.com, the only official ticket site. The ticket total includes sales tax. Parking prices do not.",
+          note: "Opens tickets.theloveburn.com, the only official ticket site. Totals include fees and sales tax.",
         },
       ],
     },

@@ -1,5 +1,5 @@
 import type { PageDoc } from "@/lib/content";
-import { SOURCES, event, ticket } from "@/lib/facts";
+import { SOURCES, event, parking, ticket } from "@/lib/facts";
 
 // New here? Grammar: bands. One plain answer per band, in the order a
 // first-timer asks: what is it, is it for me, what does it cost, what
@@ -97,7 +97,7 @@ export const page: PageDoc = {
             },
             {
               k: "Car parking",
-              v: "$165.64 ($150.00 + $15.64 fee)",
+              v: `${parking.price} plus fees and tax (${parking.total} total)`,
               note: "Every vehicle requires a parking pass. The price goes up in January.",
             },
             {
