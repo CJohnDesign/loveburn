@@ -1,0 +1,9 @@
+import fs from "node:fs";import {execFileSync} from "node:child_process";
+const shot=(html,out,w,h)=>{fs.writeFileSync("frame/t.html",html);execFileSync("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",["--headless=new",`--user-data-dir=${process.cwd()}/frame/prof`,"--hide-scrollbars","--allow-file-access-from-files","--force-device-scale-factor=1","--default-background-color=00000000","--virtual-time-budget=8000",`--window-size=${w},${h+180}`,`--screenshot=${process.cwd()}/${out}`,`file://${process.cwd()}/frame/t.html`],{stdio:"ignore",timeout:60000})};
+const F='<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Roboto:wght@500&display=block">';
+for(const [k,t] of [["e1t1","What Exactly Is Love Burn?"],["e2t3","What Should I Bring?"],["e3t2","What Do You Mean, Participate?"]]){
+shot(`${F}<style>*{margin:0}body{width:1080px;height:1920px;position:relative;overflow:hidden}.w{position:absolute;top:560px;left:0;width:1080px;height:1038px;overflow:hidden}.h{position:absolute;left:20px;top:120px;width:1040px;height:760px;border-radius:44px;box-shadow:0 0 0 900px #1b110a}.g{position:absolute;inset:0}
+h1{position:absolute;top:28px;width:1080px;text-align:center;font:400 58px/80px "Young Serif";color:#fff}img{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}</style><div class="w"><div class="h"></div><h1>${t}</h1></div><img src="frame-showtime-2027.png" style="height:auto;object-fit:initial">`,`frame/${k}.png`,1080,1920);
+const c=JSON.parse(fs.readFileSync(`cues/${k}.json`)).cues;const H=140;
+shot(`${F}<style>*{margin:0}body{width:1080px}p{height:${H}px;width:1080px;box-sizing:border-box;padding:0 70px;display:flex;align-items:center;justify-content:center;text-align:center;font:500 45px/56px Roboto;color:#fff}span{text-wrap:balance}</style>${c.map(x=>`<p><span>${x[2]}</span></p>`).join("")}`,`cues/${k}.png`,1080,H*c.length);
+}

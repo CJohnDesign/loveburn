@@ -192,3 +192,5 @@ pnpm conformance    # the YEA conformance kit
 1. Put the framed video in the right frame: see the notes at the top of `scripts/guide-video/reframe.swift` (Mac only). It also saves the poster picture.
 2. Save both in `public/videos/guide/` under one name, such as `water.mp4` and `water.webp` (9 by 16).
 3. Add one line for it to the `acts` list in `content/pages/guide.ts`. The order there is the order people watch.
+
+For raw phone footage with no title or captions (like Gio's), the steps are `transcribe.swift` (words and times, on this Mac), `captions.py` (the corrected script and line breaks), `titles.mjs` (title and caption pictures) and `talking-head.swift` (the finished video). They are the working files from December 2026, so names and folders inside them need changing for each new batch.

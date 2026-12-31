@@ -29,7 +29,10 @@ export const page: PageDoc = {
           // To add a video: put <file>.mp4 and <file>.webp in public/videos/guide, then add a line here.
           acts: [
             { file: "ticket-id", title: "Have your ticket and ID ready", seconds: 55, takeaway: "Have your ticket QR code, photo ID and vehicle pass in hand before you reach the gate.", more: { label: "Tickets", href: "/tickets" } },
+            { file: "what-is-love-burn", title: "What exactly is Love Burn?", seconds: 54, takeaway: "Everything here is made by the people who come. You are part of the show, not the audience.", more: { label: "New here?", href: "/new-here" } },
+            { file: "what-to-bring", title: "What should I bring?", seconds: 78, takeaway: "Bring your own food, water, shelter and light for the whole stay. Gifts are not your meal plan. The full packing list is on this page." },
             { file: "self-reliance", title: "Radical self-reliance", seconds: 56, takeaway: "Bring your own cup, and everything else you need. To drink alcohol you must be 21 or over, with ID.", more: { label: "The principles", href: "/principles" } },
+            { file: "participate", title: "What do you mean, participate?", seconds: 66, takeaway: "You do not need to be an artist. Help a neighbor, take a shift, teach someone something.", more: { label: "Ways to take part", href: "/participate" } },
             { file: "clothing", title: "Clothing required", seconds: 25, takeaway: "Only zones 5, 6, 7 and 8 are clothing optional. Cover up everywhere else." },
             { file: "consent", title: "Consent", seconds: 27, takeaway: "Ask before you touch anyone or take their photo. If it is not a \"hell yes\", it is a no.", more: { label: "Consent and conduct", href: "/consent" } },
             { file: "sanctuary", title: "Feeling a bit lost? Visit Sanctuary", seconds: 62, takeaway: "At Sanctuary, people listen to you and help you find your tent and your friends." },
