@@ -43,17 +43,8 @@ export const page: PageDoc = {
           by: "Meet The Hearts Behind The Love Burn",
         },
         { t: "p", text: "We Love You and all that you are, all that you bring and all that you can be." },
-        {
-          t: "p",
-          text: "Meet the people behind the scenes who make it happen. In the chart's menu you can filter by name or sort by offering. Want to see the entire page? Scroll to the bottom right of the chart and click “Larger Version”.",
-        },
-        {
-          t: "embed",
-          title: "Meet The Org: the Love Burn leads chart",
-          src: "https://airtable.com/embed/shrvRDugnDzc6bYmm?backgroundColor=blue&viewControls=on",
-          open: "https://airtable.com/shrvRDugnDzc6bYmm",
-          height: 720,
-        },
+        { t: "p", text: "Meet the people behind the scenes who make it happen." },
+        { t: "crew" },
       ],
     },
     {

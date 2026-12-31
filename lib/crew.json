@@ -1,0 +1,1426 @@
+{
+ "year": 2027,
+ "readOn": "2026-12-31",
+ "crew": [
+  {
+   "id": "recCPYci3QE8sHbA9",
+   "name": "Jordash McBunnysnacks",
+   "team": "Admin",
+   "quote": "The eyes are useless when the mind in blind",
+   "face": {
+    "file": "attiB7LQMeAPq3Yy0",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recSsA7GHUb4sTat1",
+   "name": "It changes every year",
+   "team": "Art",
+   "quote": "",
+   "face": {
+    "file": "attjoDDtlwam25Our",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reckYew8As8K6Gg6Y",
+   "name": "Jack Trash",
+   "team": "Art",
+   "quote": "\"Ask Brian...\"",
+   "face": {
+    "file": "attdc79y4Hq2ow0pH",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recXOBKayGmjYYRt8",
+   "name": "Moonbeam",
+   "team": "Art",
+   "quote": "Thinking's overrated",
+   "face": {
+    "file": "attZiCE7Xzg0919zG",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recYiNx09WwGtycEa",
+   "name": "ATL",
+   "team": "Commissary",
+   "quote": "It is what it is but it is not what it shall be",
+   "face": {
+    "file": "attw4z01tDsTCIOeD",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rechsiDLUg8FSo0SA",
+   "name": "David Morris",
+   "team": "Commissary",
+   "quote": "",
+   "face": null
+  },
+  {
+   "id": "recBN6FpCB6dL0ezw",
+   "name": "Topshelf",
+   "team": "Commissary",
+   "quote": "\"And in the end, the LOVE you take is equal to the LOVE you make\" - The Beatles",
+   "face": {
+    "file": "attxLkLcKy5odpP6d",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recfOKJdWv5qblz2b",
+   "name": "Whoracle",
+   "team": "Consent",
+   "quote": "Consent steals the show!",
+   "face": {
+    "file": "attmgN3k8YqvtNmKu",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recY13HK3wx0j2LlD",
+   "name": "Ash",
+   "team": "DMV",
+   "quote": "Not exsctly a quote, but the song Everyone is Free To Wear Sunscreen by Baz Lurman.",
+   "face": {
+    "file": "attvCS7ocET2Skv3f",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recU5OZMfFTeIMOMY",
+   "name": "Danimal",
+   "team": "DMV",
+   "quote": "“Let go of who you think you’re supposed to be; embrace who you are.” - Brené Brown",
+   "face": {
+    "file": "att39TPd3zVnjbMBV",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recdJqHCoHHsgu2RN",
+   "name": "RoBob",
+   "team": "DMV",
+   "quote": "\"A man convinced against his will is of the same opinion still.\" -Dale Carnegie",
+   "face": {
+    "file": "att6H6XgtBSPQRIru",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recgAO9du78dRWjU1",
+   "name": "Sugartits",
+   "team": "DMV",
+   "quote": "Nothing in moderation!",
+   "face": {
+    "file": "attDda2fKQIXZ7RVU",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recm5vcDXOCBwuEJX",
+   "name": "Titan",
+   "team": "DMV",
+   "quote": "I bet I can stop gambling!",
+   "face": {
+    "file": "att2U4fJLii64xQuv",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec6EHlFZDH1qf0F7",
+   "name": "Trailer Joe",
+   "team": "DMV",
+   "quote": "",
+   "face": {
+    "file": "attYbDHPkIWcSDkQ2",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec2S9nFz8Ol6s1P1",
+   "name": "Shiny",
+   "team": "DPW",
+   "quote": "",
+   "face": {
+    "file": "attkBgLqmfyFadASB",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recczoytZTdPtpAuk",
+   "name": "GameChanger",
+   "team": "DTF",
+   "quote": "​Impossible is just a big word thrown around by those who find it easier to live in the world they've been given than to explore the power they have to change it.",
+   "face": {
+    "file": "att9j5dYTR4JC1v8m",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recDDcpj0Gduhohxe",
+   "name": "GloKitty",
+   "team": "DTF",
+   "quote": "Live…Love…Be…Believe…in Fairies!",
+   "face": {
+    "file": "attBChayBbfAlsEwb",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recF7hr7Dmq1lXiro",
+   "name": "Kive",
+   "team": "DTF",
+   "quote": "",
+   "face": {
+    "file": "attAJ0hfgMQD1U72t",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rechwJ8tin0BLJ2hj",
+   "name": "DarkRaven",
+   "team": "ESD (Emergency Service Dept)",
+   "quote": "Birth is a Terminal condition",
+   "face": {
+    "file": "attiDUxFnKWqjKJ0W",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recuezjt2Lol8XOmm",
+   "name": "Jen-Tastic or Tastic",
+   "team": "ESD (Emergency Service Dept)",
+   "quote": "\"You get the Burn you need, NOT the Burn you want\"",
+   "face": {
+    "file": "attkYL2kCpijWUT30",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec3sVMJvIxOk45kt",
+   "name": "Silvergirl",
+   "team": "ESD (Emergency Service Dept)",
+   "quote": "Never play leapfrog with unicorn.",
+   "face": {
+    "file": "att4s0Ch6heRmS6Q8",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recV2Hgn28WCsyOGx",
+   "name": "the Harv",
+   "team": "ESD (Emergency Service Dept)",
+   "quote": "to know the harv is to love the harv",
+   "face": {
+    "file": "attpzHNVrpW7RO9Jp",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reckr340VFkzwoouv",
+   "name": "Brad",
+   "team": "FAPS (Fire Arts Performance and Safety)",
+   "quote": "\"eat it\" mike moore",
+   "face": {
+    "file": "attdvWrkAlVxtdTQH",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recELiTQ2OpkQauiV",
+   "name": "Cory",
+   "team": "FAPS (Fire Arts Performance and Safety)",
+   "quote": "Death is lighter than a feather, duty heavier than a mountain",
+   "face": {
+    "file": "attsT96X2mDrAkfu2",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec8fSVfJCN3fZBOB",
+   "name": "Fool",
+   "team": "FAPS (Fire Arts Performance and Safety)",
+   "quote": "An angel flies because they take themselves lightly!",
+   "face": {
+    "file": "attMCLzLmNVXcZUR7",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recJwsYMZIyS0uoFQ",
+   "name": "Professor Wizard-sleeves",
+   "team": "FAPS (Fire Arts Performance and Safety)",
+   "quote": "If you're going through hell, keep going.",
+   "face": {
+    "file": "atteM7lAzHxccqoOd",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recYEZKCo3dW28B1D",
+   "name": "Amethyst",
+   "team": "Fluffers",
+   "quote": "Observe Not Absorb",
+   "face": {
+    "file": "attw0EcXFABIQhpW9",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recyfF50Go4FBylXJ",
+   "name": "Beezlebub",
+   "team": "Fluffers",
+   "quote": "\"Live by the feather, die by the sword.\"",
+   "face": {
+    "file": "attq7VGpVycHrBKt1",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recGkItGHuU68MyQI",
+   "name": "Eli",
+   "team": "Fluffers",
+   "quote": "What had happened was",
+   "face": {
+    "file": "attOhQjDJIqvvKiQZ",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recdD5ZWzTbq5Xy1H",
+   "name": "Lil'Treat",
+   "team": "Fluffers",
+   "quote": "“Life was meant to be lived, and curiosity must be kept alive. One must never, for whatever reason, turn his back on life.” Eleanor Roosevelt",
+   "face": {
+    "file": "attHhoNYJiNzc61x2",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recmLlzYi8e05BneG",
+   "name": "KIT-KAT",
+   "team": "Fluffers, Placement",
+   "quote": "Back side if the butt hole",
+   "face": {
+    "file": "attSaxTmcrLluVRnv",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reczKtxM9BY2R2r9m",
+   "name": "Smiles",
+   "team": "Frozen Water",
+   "quote": "\"I didn't hear no bell\" -randy marsh (south park)",
+   "face": {
+    "file": "attdpQraBrXtGh9Mx",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rece1rq5ryaIypDdJ",
+   "name": "Sunshine",
+   "team": "Frozen Water",
+   "quote": "It is what it is",
+   "face": {
+    "file": "attobwvsSTMSM2tFi",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recQjI9eN9PiQk9m3",
+   "name": "Aprillia",
+   "team": "Greeters",
+   "quote": "\"And all the colors I am inside have not been invented yet.” ―Shel Silverstein",
+   "face": {
+    "file": "attSGMdlj2tfPYeTr",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recAUFxPFBqYYMW1l",
+   "name": "Barbee",
+   "team": "Greeters",
+   "quote": "Vision without action is merely a dream. Action without vision just passes the time. Vision with action can change the world.",
+   "face": {
+    "file": "attIUKOa8OcY5MQWM",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recXHL190LvYVh8Y6",
+   "name": "Richard Move",
+   "team": "HEAVY",
+   "quote": "",
+   "face": {
+    "file": "attOhXBwuu4GfvdOG",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec4cY4MWy1Y3P6Jr",
+   "name": "dalaimama",
+   "team": "Kidsville",
+   "quote": "The grass isn't greener in the other side, it is greener where you water it.",
+   "face": null
+  },
+  {
+   "id": "reciCxrpe3YQZWii6",
+   "name": "All The Things",
+   "team": "L.U.B.E.",
+   "quote": "",
+   "face": {
+    "file": "attcvSxIaFKaADSZH",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec53KitV4L8bn9cN",
+   "name": "Brinksman",
+   "team": "L.U.B.E.",
+   "quote": "Those born on fire never fear the burns",
+   "face": {
+    "file": "attbxWcmv6ZD4eqxv",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recdsKDP8zX8jvPXG",
+   "name": "Cassie Jo Danger",
+   "team": "L.U.B.E.",
+   "quote": "",
+   "face": {
+    "file": "attEZwSe0udPEWXb5",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recQ05CBEZ4G88uro",
+   "name": "Fatty",
+   "team": "L.U.B.E.",
+   "quote": "",
+   "face": {
+    "file": "attaEaJ8ucsKJ5dh6",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recc74L7x8Jrh2pin",
+   "name": "Firecracker",
+   "team": "L.U.B.E.",
+   "quote": "It's only temporary ~my Dad",
+   "face": {
+    "file": "att92FJNum1lFnPAW",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recA4D25rER2zxl0D",
+   "name": "Fuckin Dom",
+   "team": "L.U.B.E.",
+   "quote": "\"Boop.\"",
+   "face": {
+    "file": "attjALKAEfquIlkbM",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recPB874VA7nZ663h",
+   "name": "One More Thing",
+   "team": "L.U.B.E.",
+   "quote": "Life is difficult, but you can make it dance",
+   "face": {
+    "file": "attQJRDtX3UhrBFgC",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recdax9sSPRZVP1j6",
+   "name": "Pottsie",
+   "team": "L.U.B.E.",
+   "quote": "Live your weird",
+   "face": {
+    "file": "att3a3Y4VR7X9HG6i",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recwDEBdfGbAJYKdq",
+   "name": "Preamble",
+   "team": "L.U.B.E.",
+   "quote": "“Twenty years from now you will be more disappointed by the things you didn't do than by the ones you did do. So throw off the bowlines. Sail away from safe harbor. Catch the trade winds in your sails. Explore. Dream. Discover.\"",
+   "face": {
+    "file": "attTLbsUuFRc8Uacf",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recI5WNPdBOv2pOJg",
+   "name": "Riley",
+   "team": "L.U.B.E.",
+   "quote": "It's probably fine.",
+   "face": {
+    "file": "att19rAZcPeBfWhoF",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recVQS7lJ4rOwgkun",
+   "name": "Ryan",
+   "team": "L.U.B.E.",
+   "quote": "Let me ask ChatGPT",
+   "face": {
+    "file": "attwIJ7QD7JIpLGnb",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recRB4o3Tihnt72Z9",
+   "name": "Sequin",
+   "team": "L.U.B.E.",
+   "quote": "Whoever said id rather be lucky then good, saw greatly into life.",
+   "face": {
+    "file": "atthPaqrqkTmpvbC4",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recf8sNTwVCOJ00se",
+   "name": "Trace",
+   "team": "L.U.B.E.",
+   "quote": "It'll fit",
+   "face": {
+    "file": "attEWHJEAyaf4Y01w",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recTed6emnl4KCfqf",
+   "name": "Momo",
+   "team": "Legal",
+   "quote": "",
+   "face": {
+    "file": "attZyuZ3Cdl7tu5OO",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recbLV0J5FDQrFUv9",
+   "name": "Becka",
+   "team": "LNT (Leave No Trace)",
+   "quote": "",
+   "face": {
+    "file": "attlZrgo8XgOaJAYN",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recapp59yhewtoR0S",
+   "name": "Fawn Daddy",
+   "team": "Media",
+   "quote": "",
+   "face": {
+    "file": "atti4rtxeGvNyvKuq",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "receYoMCyjTV4bQCw",
+   "name": "Cino",
+   "team": "NIPS (Navigation. Ingress. Parking. Safety)",
+   "quote": "Don’t sweat the petty things, pet the sweaty things",
+   "face": {
+    "file": "attsqg5bdh3KLhRiN",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recZysXNXXT4UkHrr",
+   "name": "JustKyle",
+   "team": "NIPS (Navigation. Ingress. Parking. Safety)",
+   "quote": "\"If you're gunna be dumb, be smart about it!\"",
+   "face": {
+    "file": "attxdNweunx0jFSPi",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec9Y5MxORL92PXKX",
+   "name": "Tommy P",
+   "team": "NIPS (Navigation. Ingress. Parking. Safety)",
+   "quote": "Don’t do anything I wouldn’t do!",
+   "face": {
+    "file": "attiXJm5pFaet76ix",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recYb90ZOICQPalVH",
+   "name": "Hot Hands",
+   "team": "Ops",
+   "quote": "Be yourself; everyone else is already taken.",
+   "face": {
+    "file": "attxc5Rt9cpKEYse9",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recTI2i32W24QK9Pu",
+   "name": "James",
+   "team": "Ops",
+   "quote": "More Fireworks! -glen",
+   "face": {
+    "file": "attnlM2ipPxWbQcfY",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec9NxT6XjpbNxL3V",
+   "name": "Thor",
+   "team": "Ops",
+   "quote": "",
+   "face": {
+    "file": "att7W5MtK00nMTf87",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recbQ0M22MK2RketJ",
+   "name": "Alloy",
+   "team": "Ops-Boneyard",
+   "quote": "You can't make sense of nonsense",
+   "face": {
+    "file": "attgmhEJptGRssITK",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recLWwmymQ6l3hOc7",
+   "name": "Apollo",
+   "team": "Ops-Boneyard",
+   "quote": "“It’s not the destination, it’s the journey”",
+   "face": {
+    "file": "att9wDwelo6UD0Eqk",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recijRqJaAwu0hlQa",
+   "name": "Elliott",
+   "team": "Ops-Boneyard",
+   "quote": "",
+   "face": {
+    "file": "attkDRzOIVnGwX4iX",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recZdzZbtyFDocJkS",
+   "name": "Hannah Mae",
+   "team": "Ops-Boneyard",
+   "quote": "Be on the pursuit of what sets your soul on fire",
+   "face": {
+    "file": "attFFl00sH6BRplYE",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reciRJoahH3TfGfzH",
+   "name": "H-town",
+   "team": "Ops-Boneyard",
+   "quote": "TBD",
+   "face": {
+    "file": "attl5WGQGey1gtt12",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recRHPw6uddl9ZBIJ",
+   "name": "Tyler",
+   "team": "Ops-Boneyard",
+   "quote": "Work hard, play hard",
+   "face": {
+    "file": "attctfsNBk4TGArDD",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recuXIjQL0TVdUf01",
+   "name": "Serious Jorge",
+   "team": "Ops-Cartfather",
+   "quote": "Value yourself cause nobody else will.",
+   "face": {
+    "file": "atts6vtX9oSxz5HI2",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recArN4NyBHWBGSAR",
+   "name": "SVA",
+   "team": "Ops-Cartfather",
+   "quote": "Everything is Awesome",
+   "face": {
+    "file": "attRBwbhhu78hOEy3",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec02X2SBpA0NWutU",
+   "name": "I'm sorry I'm fucked",
+   "team": "Ops-Liquids",
+   "quote": "Happy burn",
+   "face": {
+    "file": "attAFCz4qZzQmN0RJ",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recaSiIb85GBx31FO",
+   "name": "Slumlord",
+   "team": "Ops-Liquids",
+   "quote": "\"Everyone Loves a good compound sentence.\" \"I should read more.\" Joe B",
+   "face": {
+    "file": "attJbajHqZkmfYesK",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "receycoqIbXFv8KRW",
+   "name": "Snarkl Pony",
+   "team": "Ops-Liquids",
+   "quote": "ya can't bullshit a bullshitter.",
+   "face": null
+  },
+  {
+   "id": "recGTW4xoTYzK4xLn",
+   "name": "Alysia",
+   "team": "Ops-Power",
+   "quote": "Lizard",
+   "face": {
+    "file": "attuMyhdMlmgVvxFn",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recGIRI1F0wuXNlPQ",
+   "name": "Bleek",
+   "team": "Ops-Power",
+   "quote": "",
+   "face": {
+    "file": "attNiMwNAxqRD7QFZ",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec7rJ9suBwlGyk14",
+   "name": "Hatch",
+   "team": "Ops-Power",
+   "quote": "",
+   "face": {
+    "file": "attr2zhFpFgnLmqAn",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recAny7OeuJzxVXme",
+   "name": "Aardvark",
+   "team": "Placement",
+   "quote": "There’s no “i” in collaboraton.",
+   "face": {
+    "file": "att6TqZ7IvYlTSAP8",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recMGYVC9fXNKxnvE",
+   "name": "Dizzy",
+   "team": "Placement",
+   "quote": "Not sure",
+   "face": {
+    "file": "att1qLIZMx0aqsyeC",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec6599vA0mgaON9J",
+   "name": "Hard Left",
+   "team": "Placement",
+   "quote": "This is the art you deserve.",
+   "face": {
+    "file": "attV94WPMf49A6JNQ",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recq6DAcpYHKQDUQ5",
+   "name": "J-Vo",
+   "team": "Placement",
+   "quote": "",
+   "face": {
+    "file": "attzXHueyLIRFVxqG",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recFrZBQgrqXf5R9V",
+   "name": "KeKe the Free Ranger Rainbow Unicorn",
+   "team": "Placement",
+   "quote": "\"You can't Burn 'em all\" -Ranger Beauty",
+   "face": {
+    "file": "att3AXmISKiOMpTzt",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reckVhaEe1d4m1nef",
+   "name": "Kimmy D.",
+   "team": "Placement",
+   "quote": "Survival First.",
+   "face": {
+    "file": "attGabvT1uSByrGz1",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec44zLafeTlCm7w9",
+   "name": "MJ",
+   "team": "Placement",
+   "quote": "",
+   "face": {
+    "file": "attUuoWmvHIhXLXlk",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reci6zy64wKKAJ6bx",
+   "name": "Griz",
+   "team": "Placement, L.U.B.E.",
+   "quote": "“Every individual matters. Every individual has a role to play. Every individual makes a difference.” - Jane Goodall",
+   "face": {
+    "file": "attsTecHM0OdvjYSK",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recAUz6VexENKkaku",
+   "name": "Quantum",
+   "team": "Production-HOT",
+   "quote": "I want insert my WOW into your Why until you scream WOOOWOOOOWOOOOO Wow",
+   "face": {
+    "file": "attAwwdgxso77U7Gu",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recdyJJbbolWNERN7",
+   "name": "Scooby",
+   "team": "Production-HOT",
+   "quote": "I'm not going to be the one who says no!",
+   "face": {
+    "file": "attz3mjPIOFG2I8xQ",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rect4EgWscdckyhGt",
+   "name": "Prosperity",
+   "team": "Production-PAW",
+   "quote": "Today is the first day of the rest of your life. Choose to live it well.",
+   "face": {
+    "file": "attLNzXFkAigGIxzc",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recZ3093JX6qK0dR8",
+   "name": "Andrea",
+   "team": "Quartermaster",
+   "quote": "“Not all those who wander are lost.”",
+   "face": {
+    "file": "attyf24XwVmZSRSV3",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recB7Aa4g99nvDixX",
+   "name": "Bones",
+   "team": "Quartermaster",
+   "quote": "\"Beam me up Scotty, there's no sign of intelligent life\"",
+   "face": {
+    "file": "attJb4ZsAdY3GvS4U",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec3WOVlYKkoy7egY",
+   "name": "Boots On The Ground",
+   "team": "Quartermaster",
+   "quote": "People who love to eat are always the best people. - Julia Child",
+   "face": {
+    "file": "attJDinopRw7i40Ma",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec4jfJuMcVopSk6V",
+   "name": "Fetch",
+   "team": "Quartermaster",
+   "quote": "If you have come to serve me, I do not want your help. If you have come because our fates are bound together, lets get to work.",
+   "face": {
+    "file": "attvCcfSPaIazPlcg",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recgTR7m2OByGQDob",
+   "name": "Roland",
+   "team": "Quartermaster",
+   "quote": "House music saved my life",
+   "face": {
+    "file": "attQCCIjheI1KOFUp",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recXd2TPo35rZXGj3",
+   "name": "Jellydoughnut",
+   "team": "Rangers",
+   "quote": "First, Do Nothing.",
+   "face": {
+    "file": "attYvYSYRrG7a0aHH",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recI2WBfnx1CL5CTP",
+   "name": "Ranger Lemur",
+   "team": "Rangers",
+   "quote": "We are all helpless, so get up and help someone.",
+   "face": {
+    "file": "attquQFSlKUpzeMvw",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recCxsfEi5gb0ezih",
+   "name": "Sentinel",
+   "team": "Rangers",
+   "quote": "Here we are.",
+   "face": {
+    "file": "attsF7fCcxMgjWC0g",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recvwmKL2G09mmaO8",
+   "name": "Tuna",
+   "team": "Rangers",
+   "quote": "Know all ways.",
+   "face": {
+    "file": "attXT63U9LP3mWLOJ",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recDcekN2pLrJ0fgo",
+   "name": "Uncle Dave",
+   "team": "Rangers",
+   "quote": "",
+   "face": {
+    "file": "attBObxt3Xe3x6TOH",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recQUSd3ex7ajTcWA",
+   "name": "Blossom",
+   "team": "Sanctuary",
+   "quote": "\"Jin, Jiyan, Azadi\" (Woman, Life, Freedom) - countless Kurdish women revolutionaries and internationalist all over the world 🌍",
+   "face": {
+    "file": "attcc3I9oGXo0XtYy",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recLmSP3r5w2iwyko",
+   "name": "Joel",
+   "team": "Security",
+   "quote": "\"Unless someone like you cares a whole awful lot, nothing is going to get better. It's not.\" The Lorax, Dr. Seuss",
+   "face": {
+    "file": "attggQ3UIEupcxsK1",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recsybYq3SgrkuK4r",
+   "name": "PITA",
+   "team": "Security",
+   "quote": "",
+   "face": {
+    "file": "attGdbhd52ccrbEdl",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rech0J5CvhooZvWSa",
+   "name": "The Gate Keeper",
+   "team": "Security",
+   "quote": "\"I don’t need comfort—I need clarity, power, and a reason to keep pushing.\"",
+   "face": {
+    "file": "attbvUl1Sv8Rz3Qq5",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recXgErsVE9VLu6AS",
+   "name": "Bubblelicious",
+   "team": "Shuttle",
+   "quote": "Good morning, good night & good life.",
+   "face": {
+    "file": "attybvq9c9rlWil5z",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec7sR0YzILjoJhY2",
+   "name": "Dr Quest",
+   "team": "Shuttle",
+   "quote": "\"I dont think that word means what you think it means\" Or \"If it can be destroyed by the truth, it deserves to be destroyed by the truth\"",
+   "face": {
+    "file": "attavxf3OpyEWDspk",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recdUcrbPYij5xqMj",
+   "name": "Funsize",
+   "team": "Shuttle",
+   "quote": "Remember kids we do this for FUN! never the burn you want, but always the burn you need!",
+   "face": {
+    "file": "attaxFtDCFcalloBb",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rectJHE6igwPIYl1O",
+   "name": "Mermaid / E.V.",
+   "team": "Shuttle, Social Media",
+   "quote": "“Don’t Dream It, Be It.” - RHPS",
+   "face": {
+    "file": "att2u6fvEuqQl8wwP",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recMRuDF4HrKtXp8T",
+   "name": "Bruiser",
+   "team": "Social Media",
+   "quote": "\"The world is completely melting and yet beautiful women are still being produced; it's the one positive in these pre-apocalyptic times.\"",
+   "face": {
+    "file": "att4uiJvOpFUO8bz4",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec89I6fVIYAYEro2",
+   "name": "Cookie Monster (Aj Hashman)",
+   "team": "Social Media",
+   "quote": "Today you are you that is truer than true because there is no one here who is more youer are than you. Dr Seuss",
+   "face": {
+    "file": "att3LxVgWfeqD5835",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recpMmlLL4qKhTcrX",
+   "name": "ShamWOW",
+   "team": "Sound Marshal",
+   "quote": "If it's too LOUD....your too OLD! PS....I'm getting old...😆 🤣 😂",
+   "face": {
+    "file": "attmFVNwOQiSfqNRe",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recc1vJh1pszWPkQk",
+   "name": "AK",
+   "team": "Ticketing",
+   "quote": "“in theory…”",
+   "face": {
+    "file": "attsfSFuhzJncF5Dc",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recTQRbtb4X8u8FvM",
+   "name": "Bailanda",
+   "team": "Ticketing",
+   "quote": "Never say you’re sorry for making it to another spring. Cackle instead and celebrate the ugly bits that have kept you alive.",
+   "face": {
+    "file": "attBr2AZtWvGLeByU",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recgIP3f4SywwEnrr",
+   "name": "becca",
+   "team": "Ticketing",
+   "quote": "“Sugars, mark my words: we’re headed for chaos today.”",
+   "face": {
+    "file": "attrtqHjO2qmb2c0f",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rechXBRrvyjHRAosQ",
+   "name": "Bryan Kortick",
+   "team": "Ticketing",
+   "quote": "Vi veri universum vivus vici",
+   "face": {
+    "file": "attEEyB5kOP9wrm9F",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recqb6G9PQC0oAOZj",
+   "name": "Erin",
+   "team": "Ticketing",
+   "quote": "\"Love is all you need\"",
+   "face": {
+    "file": "atttLNxXY8lspMUWG",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recKx8wmcJsqlfcGP",
+   "name": "Kelly",
+   "team": "Ticketing",
+   "quote": "\"I'm a people person, but people ruin that.\"",
+   "face": {
+    "file": "attkWIkCAsF8SBDdd",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recxE9pRPnXABwFvT",
+   "name": "N/A",
+   "team": "Ticketing",
+   "quote": "if you don't go out in the woods nothing will ever happen and your life will never begin",
+   "face": null
+  },
+  {
+   "id": "recOXaz6oTI4jC3wB",
+   "name": "N/a",
+   "team": "Ticketing",
+   "quote": "Quotes are for dumb people who can't think of something intelligent to say on their own -Bo Burnam",
+   "face": {
+    "file": "attJ4S6jXOwQDnvXv",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reczwQWgiUSMhkREu",
+   "name": "none",
+   "team": "Ticketing",
+   "quote": "It is what it is.",
+   "face": {
+    "file": "attidYRheY8zBYAg0",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "rec2X720Xc6QhHus8",
+   "name": "Robear",
+   "team": "Ticketing",
+   "quote": "\"Do or do not, there is no try\"",
+   "face": {
+    "file": "attI9BAhMMSwtoH44",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recyx6j2kiPAnwOTg",
+   "name": "Shepherd",
+   "team": "Ticketing",
+   "quote": "Have fun, don't die.",
+   "face": {
+    "file": "attMiYT7nKrEkykFl",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reczzXueWMaUE8C72",
+   "name": "Tosha",
+   "team": "Ticketing",
+   "quote": "Kindness matters",
+   "face": {
+    "file": "attCrkhrUN8SYYDdo",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reciQDNibVeNnVF5e",
+   "name": "Doc",
+   "team": "Ticketing Decoration",
+   "quote": "Lack of planning on your part doesn't make it an emergency for me",
+   "face": {
+    "file": "att95Nit0XZOTJept",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "reciUN55i9VCJWYxm",
+   "name": "King Banana",
+   "team": "Volunteer HQ",
+   "quote": "Feelings are like treasures. So bury them!",
+   "face": {
+    "file": "atteA8pPwTEMYEYhF",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  },
+  {
+   "id": "recGResPb7XSArEs6",
+   "name": "The Concierge/ Banana Princess",
+   "team": "Volunteer HQ",
+   "quote": "",
+   "face": {
+    "file": "attJIDGr7PqCNMGP7",
+    "w": 420,
+    "h": 520,
+    "color": "#1c0f0a"
+   }
+  }
+ ]
+}

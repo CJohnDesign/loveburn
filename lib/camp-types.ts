@@ -14,7 +14,23 @@ export type Camp = {
   links: { label: string; href: string }[];
   logo: CampImage | null;
   photos: CampImage[];
-  art: { id: string; title: string; artist: string; image: CampImage | null }[];
+  art: { slug: string; title: string; artist: string; image: CampImage | null }[];
 };
 
-export const campImg = (i: CampImage, size: 420 | 960 | 1600) => `/camps/${i.file}-${size}.avif`;
+export type Art = {
+  slug: string;
+  was: string[];
+  name: string;
+  artist: string;
+  about: string;
+  gone?: boolean;
+  links: { label: string; href: string }[];
+  // Slugs of the camps it stands with.
+  camps: string[];
+  logo: CampImage | null;
+  photos: CampImage[];
+};
+export type Crew = { id: string; name: string; team: string; quote: string; face: CampImage | null };
+export type Event = { id: string; name: string; start: string; end: string | null; where: string; camp: string; by: string; type: string; about: string };
+export type Dir = "camps" | "art" | "crew";
+export const campImg = (i: CampImage, size: 420 | 960 | 1600, dir: Dir = "camps") => `/${dir}/${i.file}-${size}.avif`;

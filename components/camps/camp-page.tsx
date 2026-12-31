@@ -1,6 +1,7 @@
 import Link from "@/components/link";
 import { Arrow, Flourish } from "@/components/mark";
 import { CampPic, nameSize } from "@/components/camps/face";
+import { Words } from "@/components/camps/words";
 import { camps, campLine, campYear, type Camp } from "@/lib/camps";
 import { PRIMARY } from "@/lib/site";
 
@@ -46,7 +47,7 @@ export function CampPage({ c }: { c: Camp }) {
 
       <section className="section band-paper camp-about" aria-label={`About ${c.name}`}>
         <div className="wrap">
-          {c.about ? <p className="camp-words">{c.about}</p> : <p className="camp-words">{campLine(c)}</p>}
+          <Words text={c.about || campLine(c)} />
           {!c.approved && !c.gone && <p className="muted">Placement is still reviewing camps for {campYear}. Being listed here does not mean a camp has been placed.</p>}
         </div>
       </section>
@@ -82,10 +83,12 @@ export function CampPage({ c }: { c: Camp }) {
             </div>
             <ul className="camp-art">
               {c.art.map((a) => (
-                <li key={a.id}>
-                  {a.image ? <CampPic i={a.image} alt={`${a.title}, art by ${a.artist}.`} sizes="(max-width: 640px) 92vw, 24rem" /> : null}
+                <li key={a.slug}>
+                  <Link href={`/art/${a.slug}`}>
+                  {a.image ? <CampPic dir="art" i={a.image} alt={`${a.title}, art by ${a.artist}.`} sizes="(max-width: 640px) 92vw, 24rem" /> : null}
                   <h3>{a.title}</h3>
                   {a.artist && <p>{a.artist}</p>}
+                  </Link>
                 </li>
               ))}
             </ul>

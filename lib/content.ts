@@ -67,6 +67,8 @@ export type Block =
   // A series of short videos that plays through as one show.
   | { t: "show"; acts: Act[] }
   // A form in the concept. It validates and answers, and sends nothing.
+  // A row of crew portraits that leads to /crew.
+  | { t: "crew" }
   | { t: "form"; id: string; fields: Field[]; submit: string; done: Rich };
 
 export type Section = {
@@ -101,8 +103,8 @@ export type PageDoc = {
   gallery?: { title: string; kicker?: string; items: { name: PhotoName; alt: string; caption: string; wide?: boolean; full?: boolean }[] };
   // The one action in the page head.
   cta?: Cta;
-  // The wall of theme camps, straight under the head. Data: lib/camps.json.
-  camps?: { title: string; line: Rich };
+  // A list from Airtable, straight under the head: camps, art, crew or the lineup.
+  wall?: { of: "camps" | "art" | "crew" | "events"; title: string; line?: Rich };
   // Up to four facts under the head, as real text.
   headFacts?: { k: string; v: string; note?: string }[];
   // Up to five large short lines under the head. The page in a glance.

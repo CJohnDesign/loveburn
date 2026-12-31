@@ -117,17 +117,8 @@ export const page: PageDoc = {
       band: "night",
       fold: true,
       blocks: [
-        {
-          t: "p",
-          text: "Want to see all the volunteer leads? Scroll to the bottom right of this chart and click “Larger Version”. More on [Who runs Love Burn](/about).",
-        },
-        {
-          t: "embed",
-          title: "Love Burn volunteer leads chart",
-          src: "https://airtable.com/embed/shrvRDugnDzc6bYmm?backgroundColor=blue",
-          open: "https://airtable.com/shrvRDugnDzc6bYmm",
-          height: 560,
-        },
+        { t: "p", text: "These are the volunteer leads. More on [Who runs Love Burn](/about)." },
+        { t: "crew" },
       ],
     },
     {

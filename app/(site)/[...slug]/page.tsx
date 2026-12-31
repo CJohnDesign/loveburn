@@ -4,8 +4,10 @@ import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { Mark, Arrow } from "@/components/mark";
 import { PageView } from "@/components/page-view";
 import { docs } from "@/content";
-import { campMeta, pageMeta } from "@/lib/meta";
+import { artMeta, campMeta, pageMeta } from "@/lib/meta";
 import { CampPage } from "@/components/camps/camp-page";
+import { ArtPage } from "@/components/camps/art-page";
+import { allArt, artAlias, findArt } from "@/lib/art";
 import { allCamps, campAlias, findCamp } from "@/lib/camps";
 import { pages, groups, pagesIn, findPage, OFFICIAL_SITE, PRIMARY } from "@/lib/site";
 
@@ -23,7 +25,7 @@ export const dynamicParams = true;
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return [...pages.filter((p) => p.path !== "/").map((p) => p.path), ...allCamps.map((c) => `/camps/${c.slug}`)].map((p) => ({ slug: p.slice(1).split("/") }));
+  return [...pages.filter((p) => p.path !== "/").map((p) => p.path), ...allCamps.map((c) => `/camps/${c.slug}`), ...allArt.map((a) => `/art/${a.slug}`)].map((p) => ({ slug: p.slice(1).split("/") }));
 }
 
 type Props = { params: Promise<{ slug: string[] }> };
@@ -32,6 +34,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const camp = slug.length === 2 && slug[0] === "camps" ? findCamp(slug[1]) : undefined;
   if (camp) return campMeta(camp);
+  const piece = slug.length === 2 && slug[0] === "art" ? findArt(slug[1]) : undefined;
+  if (piece) return artMeta(piece);
   return pageMeta("/" + slug.join("/"));
 }
 
@@ -46,6 +50,12 @@ export default async function Page({ params }: Props) {
     if (camp) return <CampPage c={camp} />;
     const now = campAlias(slug[1]);
     if (now) permanentRedirect(`/camps/${now}`);
+  }
+  if (!page && slug.length === 2 && slug[0] === "art") {
+    const piece = findArt(slug[1]);
+    if (piece) return <ArtPage a={piece} />;
+    const now = artAlias(slug[1]);
+    if (now) permanentRedirect(`/art/${now}`);
   }
   if (!page) notFound();
   const doc = docs.get(path);

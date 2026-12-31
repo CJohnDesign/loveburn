@@ -4,6 +4,9 @@ import type { Block, Chip, Rich, Cta } from "@/lib/content";
 import { Photo } from "@/components/photo";
 import { Arrow } from "@/components/mark";
 import { LIVE } from "@/lib/live";
+import { Portrait } from "@/components/camps/crew";
+import crewData from "@/lib/crew.json";
+import type { Crew } from "@/lib/camp-types";
 import { Embed } from "@/components/embed";
 import { GuideShow } from "@/components/show/guide-show";
 import { ConceptForm } from "@/components/concept-form";
@@ -74,6 +77,21 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
 
 function BlockView({ b }: { b: Block }) {
   switch (b.t) {
+    case "crew": {
+      // One face from each of eight teams.
+      const all = (crewData.crew as Crew[]).filter((p) => p.face);
+      const some = all.filter((p, i) => all.findIndex((x) => x.team === p.team) === i).filter((_, i, l) => i % Math.max(1, Math.floor(l.length / 8)) === 0).slice(0, 8);
+      return (
+        <div className="crew-row">
+          <Link href="/crew" aria-label="Meet the crew">
+            {some.map((p) => (
+              <Portrait key={p.id} p={p} sizes="9rem" />
+            ))}
+          </Link>
+          <CtaRow items={[{ label: `Meet all ${crewData.crew.length}`, href: "/crew", kind: "solid" }]} />
+        </div>
+      );
+    }
     case "p":
       return (
         <>

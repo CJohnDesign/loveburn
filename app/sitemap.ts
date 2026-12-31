@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { LIVE, SITE_URL } from "@/lib/live";
 import { pages } from "@/lib/site";
 import { camps, campInSearch } from "@/lib/camps";
+import { art, artInSearch } from "@/lib/art";
 
 // Every public page, only when the launch switch is on. Off: an empty list.
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -13,5 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
   // Only camps with something to read (lib/camps.ts, campInSearch).
   const theirs = camps.filter(campInSearch).map((c) => ({ url: `${SITE_URL}/camps/${c.slug}`, changeFrequency: "weekly" as const, priority: 0.5 }));
-  return [...own, ...theirs];
+  const pieces = art.filter(artInSearch).map((a) => ({ url: `${SITE_URL}/art/${a.slug}`, changeFrequency: "weekly" as const, priority: 0.5 }));
+  return [...own, ...theirs, ...pieces];
 }

@@ -1,11 +1,11 @@
-import { campImg, type Camp, type CampImage } from "@/lib/camp-types";
+import { campImg, type Camp, type CampImage, type Dir } from "@/lib/camp-types";
 
-export function CampPic({ i, alt, sizes, eager, className }: { i: CampImage; alt: string; sizes: string; eager?: boolean; className?: string }) {
+export function CampPic({ i, alt, sizes, eager, className, dir = "camps" }: { dir?: Dir; i: CampImage; alt: string; sizes: string; eager?: boolean; className?: string }) {
   return (
     <img
       className={className}
-      src={campImg(i, 960)}
-      srcSet={`${campImg(i, 420)} ${Math.min(420, i.w)}w, ${campImg(i, 960)} ${i.w}w${i.wide ? `, ${campImg(i, 1600)} ${Math.round(Math.min(1600, (1800 * i.w) / i.h))}w` : ""}`}
+      src={campImg(i, 960, dir)}
+      srcSet={`${campImg(i, 420, dir)} ${Math.min(420, i.w)}w, ${campImg(i, 960, dir)} ${i.w}w${i.wide ? `, ${campImg(i, 1600, dir)} ${Math.round(Math.min(1600, (1800 * i.w) / i.h))}w` : ""}`}
       sizes={sizes}
       width={i.w}
       height={i.h}
@@ -20,19 +20,19 @@ export function CampPic({ i, alt, sizes, eager, className }: { i: CampImage; alt
 
 // The face of a camp on its handbill: a photo with the logo pinned on, the logo
 // alone on velvet, or the name set as a bill when they sent no picture.
-export function CampFace({ c, sizes }: { c: Pick<Camp, "name" | "logo" | "photos">; sizes: string }) {
+export function CampFace({ c, sizes, dir }: { dir?: Dir; c: Pick<Camp, "name" | "logo" | "photos">; sizes: string }) {
   const photo = c.photos[0];
   if (photo)
     return (
       <span className="bill-face">
-        <CampPic i={photo} alt="" sizes={sizes} />
-        {c.logo && <CampPic i={c.logo} alt="" sizes="64px" className="bill-pin" />}
+        <CampPic dir={dir} i={photo} alt="" sizes={sizes} />
+        {c.logo && <CampPic dir={dir} i={c.logo} alt="" sizes="64px" className="bill-pin" />}
       </span>
     );
   if (c.logo)
     return (
       <span className="bill-face is-logo">
-        <CampPic i={c.logo} alt="" sizes={sizes} />
+        <CampPic dir={dir} i={c.logo} alt="" sizes={sizes} />
       </span>
     );
   return (

@@ -2,7 +2,7 @@
 
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import Link from "@/components/link";
-import type { Camp } from "@/lib/camp-types";
+import type { Camp, Dir } from "@/lib/camp-types";
 import { CampFace } from "@/components/camps/face";
 
 export type Card = Pick<Camp, "slug" | "name" | "from" | "regions" | "logo" | "photos"> & { find: string };
@@ -12,7 +12,8 @@ const plain = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLower
 // The wall of handbills. Every camp is in the page's HTML from the start, so
 // links work for search engines and without scripts. Search and the region
 // buttons only hide what does not match, and both are kept in the address.
-export function CampDirectory({ cards, regions }: { cards: Card[]; regions: { name: string; n: number }[] }) {
+type Props = { cards: Card[]; regions: { name: string; n: number }[]; dir?: Dir; many?: string; hint?: string; none?: string };
+export function CampDirectory({ cards, regions, dir = "camps", many = "camps", hint = "Find a camp or a town", none = "No camp matches that. Try one word of its name." }: Props) {
   const [q, setQ] = useState("");
   const [from, setFrom] = useState("");
   const [all, setAll] = useState(false);
@@ -45,11 +46,11 @@ export function CampDirectory({ cards, regions }: { cards: Card[]; regions: { na
     <div className="camps">
       <div className="camps-tools">
         <label className="camps-search">
-          <span className="sr">Search camps by name or home town</span>
+          <span className="sr">{hint}</span>
           <input
             type="search"
             value={q}
-            placeholder="Find a camp or a town"
+            placeholder={hint}
             autoComplete="off"
             onChange={(e) => {
               setQ(e.target.value);
@@ -57,7 +58,7 @@ export function CampDirectory({ cards, regions }: { cards: Card[]; regions: { na
             }}
           />
         </label>
-        <div className="camps-from" role="group" aria-label="Where camps come from">
+        {regions.length > 0 && <div className="camps-from" role="group" aria-label="Where camps come from">
           {[{ name: "", n: cards.length }, ...regions].map((r) => (
             <button
               key={r.name}
@@ -71,10 +72,10 @@ export function CampDirectory({ cards, regions }: { cards: Card[]; regions: { na
               {r.name || "Everywhere"} <span>{r.n}</span>
             </button>
           ))}
-        </div>
+        </div>}
       </div>
       <p className="camps-count" role="status">
-        {shown.size === cards.length ? `${cards.length} camps` : `${shown.size} of ${cards.length} camps`}
+        {shown.size === cards.length ? `${cards.length} ${many}` : `${shown.size} of ${cards.length} ${many}`}
       </p>
       <ul className="bills">
         {cards.map((c) => {
@@ -82,8 +83,8 @@ export function CampDirectory({ cards, regions }: { cards: Card[]; regions: { na
           if (hit) seen++;
           return (
             <li key={c.slug} hidden={!hit}>
-              <Link href={`/camps/${c.slug}`} className="handbill">
-                <CampFace c={c} sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 19rem" />
+              <Link href={`/${dir}/${c.slug}`} className="handbill">
+                <CampFace dir={dir} c={c} sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 19rem" />
                 <span className="bill-name">{c.name}</span>
                 {c.from && <span className="bill-from">{c.from}</span>}
               </Link>
@@ -93,7 +94,7 @@ export function CampDirectory({ cards, regions }: { cards: Card[]; regions: { na
       </ul>
       {shown.size === 0 && (
         <p className="camps-none">
-          No camp matches that. Try one word of its name.
+          {none}
         </p>
       )}
       {cut && cards.length > FIRST && (

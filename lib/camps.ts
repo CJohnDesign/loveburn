@@ -3,8 +3,8 @@ import type { Camp } from "@/lib/camp-types";
 
 export type { Camp, CampImage } from "@/lib/camp-types";
 
-// The theme camps, read from Love Burn's Airtable by scripts/camps-pull.mjs.
-// Every camp has a page at /camps/<slug>. See docs/CAMPS.md.
+// The theme camps, read from Love Burn's Airtable by scripts/airtable-pull.mjs.
+// Every camp has a page at /camps/<slug>. See docs/AIRTABLE.md.
 export const campYear = data.year;
 export const allCamps = data.camps as Camp[];
 export const camps = allCamps.filter((c) => !c.gone);

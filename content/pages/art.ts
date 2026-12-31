@@ -1,13 +1,14 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES, numbers } from "@/lib/facts";
 
-// Art. Grammar: bands, photos on night. The directory is the same public
-// Airtable view their /artists page embeds.
+// Art. Grammar: bands, photos on night. The wall of art comes
+// from Love Burn's Airtable (scripts/airtable-pull.mjs, docs/AIRTABLE.md).
 export const page: PageDoc = {
   path: "/art",
   lede: "Interactive art, small to large-scale. See what is coming in 2027.",
   hero: { name: "sphere-sculpture", alt: "A round metal sculpture with goggle eyes and teeth sitting on the sand at dusk." },
   gallery: {"title": "On the ground", "kicker": "Art at Love Burn", "items": [{"name": "night-shore", "alt": "A long night view of the shore: a winged sculpture lit in blue and a line of pink and purple lights along the water.", "caption": "Lit art along the shore. Photo: Love Burn.", "wide": true}, {"name": "arts-2024", "alt": "A grid of twenty small photos of art pieces from 2024: domes, light sculptures, fire and art cars.", "caption": "Love Burn 2024 interactive arts, their collage. Photo: Love Burn."}, {"name": "heart-sculpture", "alt": "A tall faceted red heart sculpture lit from inside, against the sky at dusk.", "caption": "Heart sculpture at dusk, a still from their video. Photo: Love Burn."}]},
+  wall: { of: "art", title: "Art coming to Love Burn 2027", line: "Your ticket helps fund it." },
   grammar: "bands",
   sections: [
     {
@@ -47,36 +48,12 @@ export const page: PageDoc = {
       ],
     },
     {
-      id: "directory",
-      title: "Art coming to Love Burn 2027",
-      kicker: "SHOWTIME!",
-      band: "paper",
+      id: "words",
+      title: "In the artists' words",
+      fold: true,
       blocks: [
-        {
-          t: "p",
-          text: [
-            "These amazing art projects are coming to Love Burn. Your ticket helps fund the creation, shipping and sharing of these art pieces! Thank you!",
-            "In the menu, you can filter by name or sort by offering. Want to see the entire page? Scroll to the bottom right of the chart and click “Larger Version”.",
-          ],
-        },
-        {
-          t: "embed",
-          title: "Art coming to Love Burn 2027",
-          src: "https://airtable.com/embed/appZEXWPCFtaKm6NA/shr2eIKY9OLiaDAMa?viewControls=on",
-          open: "https://airtable.com/appZEXWPCFtaKm6NA/shr2eIKY9OLiaDAMa",
-          height: 720,
-        },
-        {
-          t: "p",
-          text: "The art descriptions were directly submitted by the artists through our website. We respected the artists' creative integrity by leaving the descriptive texts they provided intact.",
-        },
-        {
-          t: "cta",
-          items: [
-            { label: "2027 art spreadsheet", href: "https://airtable.com/appZEXWPCFtaKm6NA/shrmC2c2rhYNK4v0V", kind: "outline" },
-            { label: "Videos", href: "https://www.youtube.com/@Loveburn", kind: "outline" },
-          ],
-        },
+        { t: "p", text: "Artists wrote their own descriptions. We respect their creative integrity and leave the text as they sent it." },
+        { t: "cta", items: [{ label: "Videos", href: "https://www.youtube.com/@Loveburn", kind: "outline" }] },
       ],
     },
     {

@@ -42,6 +42,7 @@
     { "path": "/links", "title": "Quick links", "group": "guide", "nav": true, "built": true, "from": ["/links"], "holds": "The cheat sheet for returning burners, and who to contact when your show falls apart." },
 
     { "path": "/about", "title": "Who runs Love Burn", "group": "about", "nav": true, "built": true, "isNew": true, "from": ["/about (404 today)", "/volunteer-team"], "holds": "The org, the leads, how decisions get made, and one clear statement of what Love Burn is and is not affiliated with." },
+    { "path": "/crew", "title": "Meet the crew", "group": "about", "nav": true, "built": true, "from": ["/volunteer-team"], "holds": "Every volunteer lead: portrait, playa name, team and a line of theirs." },
     { "path": "/principles", "title": "Principles", "group": "about", "nav": true, "built": true, "from": ["/principles"], "holds": "The 10 Principles they are inspired by, plus Consent and Radical Accountability, each as a designed card." },
     { "path": "/consent", "title": "Consent and conduct", "group": "about", "nav": true, "built": true, "from": ["/consent"], "holds": "Ask first, FRIES, the code of conduct, who to find on site." },
     { "path": "/report", "title": "File a report", "group": "about", "nav": true, "built": true, "isNew": true, "from": ["/consent (the 'File A Report' menu item)", "/feedback"], "holds": "A real form, and the on-site options: Rangers, Sanctuary, the Consent team." },

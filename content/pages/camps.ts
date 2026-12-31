@@ -2,13 +2,13 @@ import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
 // Theme camps. Grammar: bands, photos on night. The wall of camps comes
-// from Love Burn's Airtable (scripts/camps-pull.mjs, docs/CAMPS.md).
+// from Love Burn's Airtable (scripts/airtable-pull.mjs, docs/AIRTABLE.md).
 export const page: PageDoc = {
   path: "/camps",
   lede: "Friends build a place, then open it to everyone. Walk in.",
   hero: { name: "costume-neon", alt: "A person in a gold jacket and a flower crown walking into a camp lit in neon." },
   gallery: {"title": "Camps on the sand", "kicker": "Love Burn", "items": [{"name": "drone-camps", "alt": "A drone view of camps: buses, RVs, shade tents and a tall painted banner, with people gathering below.", "caption": "Camps from the air, a still from their video. Photo: Love Burn."}, {"name": "camp-tent-night", "alt": "A white camp tent on the sand at night, its doorway lit in warm light and hung with lanterns.", "caption": "A camp front at night. Photo: Love Burn."}]},
-  camps: { title: "Meet the camps", line: "These camps applied for 2027. Placement is still reviewing them." },
+  wall: { of: "camps", title: "Meet the camps", line: "These camps applied for 2027. Placement is still reviewing them." },
   grammar: "bands",
   sections: [
     {

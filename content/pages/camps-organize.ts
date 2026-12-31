@@ -86,21 +86,8 @@ export const page: PageDoc = {
       band: "paper",
       fold: true,
       blocks: [
-        { t: "p", text: "Check here, or on [Theme camps](/camps)." },
-        {
-          t: "embed",
-          title: "Registered 2027 theme camp list",
-          src: "https://airtable.com/embed/appPFpEUsroLJZiWX/shr7zB5ch5Gp7TZsz?viewControls=on",
-          open: "https://airtable.com/appPFpEUsroLJZiWX/shr7zB5ch5Gp7TZsz",
-          height: 640,
-        },
-        {
-          t: "embed",
-          title: "Registered 2027 theme camp spreadsheet",
-          src: "https://airtable.com/embed/appPFpEUsroLJZiWX/shrmiTuHTK1LEIFQj?viewControls=on",
-          open: "https://airtable.com/appPFpEUsroLJZiWX/shrmiTuHTK1LEIFQj",
-          height: 640,
-        },
+        { t: "p", text: "Every camp that applied for 2027 is on the theme camps page. Search for yours by name." },
+        { t: "cta", items: [{ label: "Find your camp", href: "/camps", kind: "solid" }] },
         { t: "videos", items: [{ id: "WALbrflh6_0", title: "Theme camp video" }] },
       ],
     },

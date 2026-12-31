@@ -101,31 +101,8 @@ export const page: PageDoc = {
       title: "Theme camp schedules, workshops, music and dance",
       fold: true,
       blocks: [
-        { t: "p", text: "What camps have shared so far. Filter and sort inside each list." },
-        {
-          t: "embed",
-          title: "Theme Camp Schedules",
-          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrmQDr19qdKK4Stu?backgroundColor=cyan&viewControls=on",
-          open: "https://airtable.com/appymoMM8GAdlplDS/shrmQDr19qdKK4Stu",
-        },
-        {
-          t: "embed",
-          title: "Workshops Gallery",
-          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk?backgroundColor=cyan&viewControls=on",
-          open: "https://airtable.com/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk",
-        },
-        {
-          t: "embed",
-          title: "Music and Dance",
-          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrlutwNgZeM3to7D?backgroundColor=cyan&viewControls=on",
-          open: "https://airtable.com/appymoMM8GAdlplDS/shrlutwNgZeM3to7D",
-        },
-        {
-          t: "embed",
-          title: "Music and Dance Calendar",
-          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrL5fyowTQ7LzWxZ?backgroundColor=cyan&viewControls=on",
-          open: "https://airtable.com/appymoMM8GAdlplDS/shrL5fyowTQ7LzWxZ",
-        },
+        { t: "p", text: "The 2027 lineup is coming soon. It goes up on [Workshops and events](/workshops) as camps share it." },
+        { t: "cta", items: [{ label: "Workshops and events", href: "/workshops", kind: "solid" }] },
       ],
     },
     {

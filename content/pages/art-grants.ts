@@ -123,17 +123,8 @@ export const page: PageDoc = {
       id: "see",
       title: "See the art",
       blocks: [
-        {
-          t: "p",
-          text: "See art from Love Burn 2027. What is coming is on [Art](/art), with the [2027 art spreadsheet](https://airtable.com/appZEXWPCFtaKm6NA/shrmC2c2rhYNK4v0V).",
-        },
-        {
-          t: "embed",
-          title: "Love Burn Art Gallery: 429+ proposals received, 229+ granted",
-          src: "https://airtable.com/embed/appZEXWPCFtaKm6NA/shr1OeKiEhpUKIwkf?viewControls=on",
-          open: "https://airtable.com/appZEXWPCFtaKm6NA/shr1OeKiEhpUKIwkf",
-          height: 640,
-        },
+        { t: "p", text: "429+ proposals came in for 2027. More than 220 were granted, and each one has its own page." },
+        { t: "cta", items: [{ label: "See the 2027 art", href: "/art", kind: "solid" }] },
         { t: "videos", items: [{ id: "rbZUW7awZ6Q", title: "Love Burn 2024: Day 4: Friday Night Parade and Celebration" }] },
         {
           t: "photos",

@@ -2,11 +2,13 @@ import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
 // Workshops and events. Grammar: bands. Mirrors their /workshops page: Dust
-// listing links for organizers, the three Airtable lists, their FAQ answers.
+// listing links for organizers, their FAQ answers. The lineup comes from Airtable
+// and holds this year's events only (docs/AIRTABLE.md).
 export const page: PageDoc = {
   path: "/workshops",
   lede: "We love events, music and workshops. All free. Listings live in the Dust app.",
   hero: { name: "performer-shakti", alt: "A performer standing in dark water with both arms raised, head thrown back." },
+  wall: { of: "events", title: "Workshops, music and dance" },
   grammar: "bands",
   sections: [
     {
@@ -39,31 +41,6 @@ export const page: PageDoc = {
             { label: "TC events in DUST", href: "https://edit.dust.events/loveburn/events", kind: "solid" },
             { label: "Get the Dust app", href: SOURCES.dust, kind: "outline" },
           ],
-        },
-      ],
-    },
-    {
-      id: "lists",
-      title: "Workshops, music and dance",
-      fold: true,
-      blocks: [
-        {
-          t: "embed",
-          title: "Workshops Gallery",
-          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk?backgroundColor=cyan&viewControls=on",
-          open: "https://airtable.com/appymoMM8GAdlplDS/shrCcg8XlDX1jitCk/tblkSTcICj8wfcYWj?backgroundColor=cyan&viewControls=on",
-        },
-        {
-          t: "embed",
-          title: "Music and Dance",
-          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrlutwNgZeM3to7D?backgroundColor=cyan&viewControls=on",
-          open: "https://airtable.com/appymoMM8GAdlplDS/shrlutwNgZeM3to7D",
-        },
-        {
-          t: "embed",
-          title: "Music and Dance Calendar",
-          src: "https://airtable.com/embed/appymoMM8GAdlplDS/shrL5fyowTQ7LzWxZ?backgroundColor=cyan&viewControls=on",
-          open: "https://airtable.com/appymoMM8GAdlplDS/shrL5fyowTQ7LzWxZ",
         },
       ],
     },

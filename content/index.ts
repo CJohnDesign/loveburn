@@ -27,6 +27,7 @@ import { page as accessibility } from "./pages/accessibility";
 import { page as sound } from "./pages/sound";
 import { page as leaveNoTrace } from "./pages/leave-no-trace";
 import { page as links } from "./pages/links";
+import { page as crew } from "./pages/crew";
 import { page as about } from "./pages/about";
 import { page as principles } from "./pages/principles";
 import { page as consent } from "./pages/consent";
@@ -69,6 +70,7 @@ const all: PageDoc[] = [
   leaveNoTrace,
   links,
   about,
+  crew,
   principles,
   consent,
   report,

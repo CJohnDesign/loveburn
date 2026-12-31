@@ -7,7 +7,12 @@ import { Arrow, Flourish } from "@/components/mark";
 import { Photo } from "@/components/photo";
 import images from "@/lib/images.json";
 import { CampDirectory } from "@/components/camps/directory";
+import { CrewWall } from "@/components/camps/crew";
+import { Lineup } from "@/components/camps/lineup";
 import { camps } from "@/lib/camps";
+import { art } from "@/lib/art";
+import crewData from "@/lib/crew.json";
+import type { Crew } from "@/lib/camp-types";
 import { Blocks, ChipTag, rich, A } from "@/components/blocks";
 
 // Research files live in the private repo. A visitor cannot open them, so they are named, not linked.
@@ -33,6 +38,12 @@ const wall = [...camps]
     slug: c.slug, name: c.name, from: c.from, regions: c.regions, logo: c.logo, photos: c.photos.slice(0, 1),
     find: `${c.name} ${c.slug.replace(/-/g, "")} ${c.from} ${c.regions.join(" ")}`.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(),
   }));
+const artWall = [...art]
+  .sort((a, b) => Number(!a.photos.length) - Number(!b.photos.length))
+  .map((a) => ({
+    slug: a.slug, name: a.name, from: a.artist, regions: [], logo: a.photos.length ? null : a.logo, photos: a.photos.slice(0, 1),
+    find: `${a.name} ${a.artist} ${a.camps.join(" ").replace(/-/g, " ")}`.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(),
+  }));
 const regions = [...new Set(camps.flatMap((c) => c.regions))]
   .map((name) => ({ name, n: camps.filter((c) => c.regions.includes(name)).length }))
   .sort((a, b) => b.n - a.n);
@@ -53,7 +64,7 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
 
   return (
     <>
-      <section className={`page-head has-img band-night${doc.camps ? " is-short" : ""}`}>
+      <section className={`page-head has-img band-night${doc.wall ? " is-short" : ""}`}>
         <Photo name={hero.name} alt={hero.alt} sizes="100vw" priority />
         <div className="wrap">
           {group.label !== page.title && <p className="mark">{group.label}</p>}
@@ -73,16 +84,19 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
         </div>
       </section>
 
-      {doc.camps && (
+      {doc.wall && (
         <section className="section band-night camps-band" id="directory" aria-labelledby="directory-t">
           <div className="wrap">
             <div className="band-head">
               <h2 className="sr" id="directory-t">
-                {doc.camps.title}
+                {doc.wall.title}
               </h2>
-              <p className="lede">{rich(doc.camps.line)}</p>
+              {doc.wall.line && <p className="lede">{rich(doc.wall.line)}</p>}
             </div>
-            <CampDirectory cards={wall} regions={regions} />
+            {doc.wall.of === "camps" && <CampDirectory cards={wall} regions={regions} />}
+            {doc.wall.of === "art" && <CampDirectory cards={artWall} regions={[]} dir="art" many="art projects" hint="Find art or an artist" none="No art matches that. Try one word of its name." />}
+            {doc.wall.of === "crew" && <CrewWall crew={crewData.crew as Crew[]} />}
+            {doc.wall.of === "events" && <Lineup />}
           </div>
         </section>
       )}
