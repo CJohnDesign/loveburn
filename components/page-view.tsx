@@ -6,6 +6,8 @@ import { LIVE } from "@/lib/live";
 import { Arrow, Flourish } from "@/components/mark";
 import { Photo } from "@/components/photo";
 import images from "@/lib/images.json";
+import { CampDirectory } from "@/components/camps/directory";
+import { camps } from "@/lib/camps";
 import { Blocks, ChipTag, rich, A } from "@/components/blocks";
 
 // Research files live in the private repo. A visitor cannot open them, so they are named, not linked.
@@ -23,6 +25,18 @@ const GROUP_HERO: Record<string, Img> = {
 // Opens a folded section when the address points at it or inside it.
 const openFold = `(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.closest("details");if(d&&!d.open){d.open=true;e.scrollIntoView()}}o();addEventListener("hashchange",o)})()`;
 
+// Camps with photos lead the wall, then logos, then names. A to Z inside each.
+const rank = (c: (typeof camps)[number]) => (c.photos.length ? 0 : c.logo ? 1 : 2);
+const wall = [...camps]
+  .sort((a, b) => rank(a) - rank(b))
+  .map((c) => ({
+    slug: c.slug, name: c.name, from: c.from, regions: c.regions, logo: c.logo, photos: c.photos.slice(0, 1),
+    find: `${c.name} ${c.slug.replace(/-/g, "")} ${c.from} ${c.regions.join(" ")}`.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(),
+  }));
+const regions = [...new Set(camps.flatMap((c) => c.regions))]
+  .map((name) => ({ name, n: camps.filter((c) => c.regions.includes(name)).length }))
+  .sort((a, b) => b.n - a.n);
+
 // Renders one page from its content file: a big word over a photo, the
 // essentials as large short lines, one or two open sections, and the long
 // detail folded behind its titles.
@@ -39,7 +53,7 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
 
   return (
     <>
-      <section className="page-head has-img band-night">
+      <section className={`page-head has-img band-night${doc.camps ? " is-short" : ""}`}>
         <Photo name={hero.name} alt={hero.alt} sizes="100vw" priority />
         <div className="wrap">
           {group.label !== page.title && <p className="mark">{group.label}</p>}
@@ -58,6 +72,20 @@ export function PageView({ page, doc }: { page: Page; doc: PageDoc }) {
           )}
         </div>
       </section>
+
+      {doc.camps && (
+        <section className="section band-night camps-band" id="directory" aria-labelledby="directory-t">
+          <div className="wrap">
+            <div className="band-head">
+              <h2 className="sr" id="directory-t">
+                {doc.camps.title}
+              </h2>
+              <p className="lede">{rich(doc.camps.line)}</p>
+            </div>
+            <CampDirectory cards={wall} regions={regions} />
+          </div>
+        </section>
+      )}
 
       {(doc.essentials || doc.headFacts) && (
         <section className="essentials-band band-paper" aria-label="The essentials">

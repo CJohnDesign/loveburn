@@ -1,13 +1,14 @@
 import type { PageDoc } from "@/lib/content";
 import { SOURCES } from "@/lib/facts";
 
-// Theme camps. Grammar: bands, photos on night. The directory is the same
-// public Airtable view their /themecamps page embeds.
+// Theme camps. Grammar: bands, photos on night. The wall of camps comes
+// from Love Burn's Airtable (scripts/camps-pull.mjs, docs/CAMPS.md).
 export const page: PageDoc = {
   path: "/camps",
   lede: "Friends build a place, then open it to everyone. Walk in.",
   hero: { name: "costume-neon", alt: "A person in a gold jacket and a flower crown walking into a camp lit in neon." },
   gallery: {"title": "Camps on the sand", "kicker": "Love Burn", "items": [{"name": "drone-camps", "alt": "A drone view of camps: buses, RVs, shade tents and a tall painted banner, with people gathering below.", "caption": "Camps from the air, a still from their video. Photo: Love Burn."}, {"name": "camp-tent-night", "alt": "A white camp tent on the sand at night, its doorway lit in warm light and hung with lanterns.", "caption": "A camp front at night. Photo: Love Burn."}]},
+  camps: { title: "Meet the camps", line: "These camps applied for 2027. Placement is still reviewing them." },
   grammar: "bands",
   sections: [
     {
@@ -33,9 +34,9 @@ export const page: PageDoc = {
       ],
     },
     {
-      id: "directory",
-      title: "Check if your theme camp was submitted",
-      band: "paper",
+      id: "missing",
+      title: "Is your camp missing?",
+      fold: true,
       blocks: [
         {
           t: "p",
@@ -43,13 +44,6 @@ export const page: PageDoc = {
             "**Theme Camp Submissions are now CLOSED.** These theme camps submitted applications, pending Placement review and approval.",
             "Not on this list? Please check twice before reaching out. Then email [Placement@theloveburn.com](mailto:placement@theloveburn.com) with your theme camp name, your name and phone number, and specific questions.",
           ],
-        },
-        {
-          t: "embed",
-          title: "2027 theme camps that submitted applications",
-          src: "https://airtable.com/embed/appPFpEUsroLJZiWX/shr7zB5ch5Gp7TZsz?viewControls=on",
-          open: "https://airtable.com/appPFpEUsroLJZiWX/shr7zB5ch5Gp7TZsz",
-          height: 720,
         },
         {
           t: "p",

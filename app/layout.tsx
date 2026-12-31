@@ -5,6 +5,7 @@ import { LIVE, SITE_URL } from "@/lib/live";
 import { HOME_TITLE, pageMeta } from "@/lib/meta";
 import "./globals.css";
 import "./show.css";
+import "./camps.css";
 
 // Defaults for every route. Public pages set their own (lib/meta.ts).
 const { description, openGraph, twitter } = pageMeta("/");
