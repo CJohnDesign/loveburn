@@ -1,29 +1,24 @@
 import type { Metadata, Viewport } from "next";
 import { display, body, script } from "@/lib/fonts";
 import { themeCss } from "@/theme.config";
-import { CONCEPT_LINE } from "@/lib/site";
-import { LIVE, SITE_URL, OG } from "@/lib/live";
+import { LIVE, SITE_URL } from "@/lib/live";
+import { HOME_TITLE, pageMeta } from "@/lib/meta";
 import "./globals.css";
 import "./show.css";
 
-const DESCRIPTION =
-  "Love Burn is a weekend participatory arts event on Virginia Key, Miami. A mini city of creativity, community and self-expression. February 11 to 14, 2027.";
+// Defaults for every route. Public pages set their own (lib/meta.ts).
+const { description, openGraph, twitter } = pageMeta("/");
 
-// Off: concept preview, never indexed (docs/BRIEF.md). On (SITE_LIVE=1): the real site.
-export const metadata: Metadata = LIVE
-  ? {
-      metadataBase: new URL(SITE_URL),
-      title: { default: "Love Burn 2027 | SHOWTIME! | February 11-14, Miami", template: "%s | Love Burn" },
-      description: DESCRIPTION,
-      openGraph: OG,
-      twitter: { card: "summary_large_image", images: ["/og.jpg"] },
-      robots: { index: true, follow: true },
-    }
-  : {
-      title: { default: "Love Burn 2027 | Redesign concept", template: "%s | Love Burn redesign concept" },
-      description: `${CONCEPT_LINE} ${DESCRIPTION}`,
-      robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false, noimageindex: true } },
-    };
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: { default: HOME_TITLE, template: "%s | Love Burn" },
+  description,
+  openGraph,
+  twitter,
+  robots: LIVE
+    ? { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } }
+    : { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false, noimageindex: true } },
+};
 
 export const viewport: Viewport = {
   themeColor: "#070504",

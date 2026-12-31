@@ -4,7 +4,7 @@ import { notFound, redirect } from "next/navigation";
 import { Mark, Arrow } from "@/components/mark";
 import { PageView } from "@/components/page-view";
 import { docs } from "@/content";
-import { LIVE, OG } from "@/lib/live";
+import { pageMeta } from "@/lib/meta";
 import { pages, groups, pagesIn, findPage, OFFICIAL_SITE, PRIMARY } from "@/lib/site";
 
 // Every page in the sitemap except Home renders here, from its content file
@@ -26,19 +26,9 @@ export function generateStaticParams() {
 
 type Props = { params: Promise<{ slug: string[] }> };
 
-const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "");
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const path = "/" + slug.join("/");
-  const page = findPage(path);
-  const doc = docs.get(path);
-  const description = doc?.lede ? plain(doc.lede) : undefined;
-  return {
-    title: page?.title ?? "Not found",
-    description,
-    ...(LIVE && page ? { alternates: { canonical: path }, openGraph: { ...OG, title: page.title, description, url: path } } : {}),
-  };
+  return pageMeta("/" + slug.join("/"));
 }
 
 export default async function Page({ params }: Props) {

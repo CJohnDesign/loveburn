@@ -103,14 +103,14 @@ This makes a Vercel project but does not connect it to GitHub. To get automatic 
 
 | Name | Needed? | What it does |
 |---|---|---|
-| `SITE_LIVE` | Only on the day of the switch | Set to `1` only when theloveburn.com actually points at this project. It turns the preview into the real site: search engines allowed, sitemap, real page titles and share image, the concept line in the footer removed, their Analytics loaded, the demo forms off. Until then leave it unset, so the copy stays out of Google. Steps: [docs/GO-LIVE.md](docs/GO-LIVE.md). We do this together. |
+| `SITE_LIVE` | No | The production deployment is the live site by default: search engines allowed, sitemap, analytics. Branch previews are not. Set `0` to turn that off on production, or `1` to turn it on elsewhere. |
 | `SITE_URL` | No | The site's address for search engines. Defaults to `https://theloveburn.com`. |
 | `DATABASE_URL`, `TENANT_SLUG`, `APP_ORIGIN` | No | Only for the admin and demo forms behind the site. They are not part of the public site and stay off. |
 | `ANTHROPIC_API_KEY` | No | A chat feature that is built and switched off. |
 
 ### 7. Check it
 
-Open your link. Check the home page, `/tickets`, `/volunteer` and `/contact`. The footer says "Redesign concept" on purpose: that line goes away with `SITE_LIVE=1`.
+Open your link. Check the home page, `/tickets`, `/volunteer` and `/contact`.
 
 ## What it costs
 
@@ -186,3 +186,9 @@ pnpm conformance    # the YEA conformance kit
 ```
 
 `.env.local` (not in git) holds `OWNER_DATABASE_URL` and `DATABASE_URL`. Every seeded record is fake and marked DEMO.
+
+## Adding a video to the survival guide
+
+1. Put the framed video in the right frame: see the notes at the top of `scripts/guide-video/reframe.swift` (Mac only). It also saves the poster picture.
+2. Save both in `public/videos/guide/` under one name, such as `water.mp4` and `water.webp` (9 by 16).
+3. Add one line for it to the `acts` list in `content/pages/guide.ts`. The order there is the order people watch.
