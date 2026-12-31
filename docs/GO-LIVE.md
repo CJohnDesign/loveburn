@@ -1,5 +1,7 @@
 # Love Burn | go-live runbook
 
+**Update, 2026-12-30: the site is live on https://www.theloveburn.com.** Step 3 is no longer needed: the Vercel production deployment counts as live on its own (`lib/live.ts`), and `SITE_LIVE=0` turns that off. The concept line is gone from the footer, and the canonical address is the `www` one.
+
 Card LB-5, written 2026-12-07. This is the exact switch from the current theloveburn.com to the new site. Nothing here has been done. Nothing goes to Love Burn until Chris says so.
 
 The new site is a drop-in replacement: same facts, same forms, same links and files as theloveburn.com on 2026-12-07, in the new design. It needs no new facts and no decisions from the org. Proof: [PARITY.md](PARITY.md) and `node scripts/qa-parity.mjs`.

@@ -20,7 +20,31 @@ export const page: PageDoc = {
   grammar: "editorial",
   sections: [
     {
+      id: "watch",
+      title: "The survival show",
+      fold: false,
+      blocks: [
+        {
+          t: "show",
+          // To add a video: put <file>.mp4 and <file>.webp in public/videos/guide, then add a line here.
+          acts: [
+            { file: "ticket-id", title: "Have your ticket and ID ready", seconds: 55, takeaway: "Have your ticket QR code, photo ID and vehicle pass in hand before you reach the gate.", more: { label: "Tickets", href: "/tickets" } },
+            { file: "what-is-love-burn", title: "What exactly is Love Burn?", seconds: 54, takeaway: "Everything here is made by the people who come. You are part of the show, not the audience.", more: { label: "New here?", href: "/new-here" } },
+            { file: "what-to-bring", title: "What should I bring?", seconds: 78, takeaway: "Bring your own food, water, shelter and light for the whole stay. Gifts are not your meal plan. The full packing list is on this page." },
+            { file: "self-reliance", title: "Radical self-reliance", seconds: 56, takeaway: "Bring your own cup, and everything else you need. To drink alcohol you must be 21 or over, with ID.", more: { label: "The principles", href: "/principles" } },
+            { file: "participate", title: "What do you mean, participate?", seconds: 66, takeaway: "You do not need to be an artist. Help a neighbor, take a shift, teach someone something.", more: { label: "Ways to take part", href: "/participate" } },
+            { file: "clothing", title: "Clothing required", seconds: 25, takeaway: "Only zones 5, 6, 7 and 8 are clothing optional. Cover up everywhere else." },
+            { file: "consent", title: "Consent", seconds: 27, takeaway: "Ask before you touch anyone or take their photo. If it is not a \"hell yes\", it is a no.", more: { label: "Consent and conduct", href: "/consent" } },
+            { file: "sanctuary", title: "Feeling a bit lost? Visit Sanctuary", seconds: 62, takeaway: "At Sanctuary, people listen to you and help you find your tent and your friends." },
+            { file: "leave-no-trace", title: "Leave no trace", seconds: 61, takeaway: "Pack it in, pack it out. Everything you bring goes home with you.", more: { label: "Leave no trace", href: "/leave-no-trace" } },
+            { file: "moop", title: "Clean up MOOP", seconds: 69, takeaway: "MOOP is matter out of place. Pick it up, and do not feed the animals.", more: { label: "Leave no trace", href: "/leave-no-trace" } },
+          ],
+        },
+      ],
+    },
+    {
       id: "first",
+      fold: false,
       title: "Read this if nothing else",
       image: { name: "fire-spinner", alt: "A fire spinner at night, the flames drawn into rings of light by a long exposure." },
       blocks: [
@@ -28,7 +52,7 @@ export const page: PageDoc = {
           t: "callout",
           title: "The short list",
           text: [
-            "**Ticket, legal photo ID, signed waiver.** The names must match. No tickets at the gate.",
+            "**Ticket, legal photo ID, waiver signed online.** The names must match. No tickets at the gate.",
             "**Bring everything you need** for the whole stay: shelter, food, a gallon of water a day. Nothing is sold but ice, and ice is cash.",
             "**Every vehicle needs a pass.** If you sleep in it, it needs an RV pass.",
             "**No pets.** Service animals with paperwork only.",
@@ -70,8 +94,8 @@ export const page: PageDoc = {
               text: "Ticket first, then a pass for your vehicle, then a child ticket for anyone under 18. See [Tickets](/tickets), [Parking, RVs and vans](/vehicles) and [Kids](/kids).",
             },
             {
-              title: "Sign the waiver and print it",
-              text: "Yes, really. Someone always forgets. Pack the printed [waiver](/waiver) with your legal ID, and take a photo of both.",
+              title: "Sign the waiver online",
+              text: "Yes, really. Someone always forgets. The link to your [waiver](/waiver) comes by email from **loveburn@ticketspice.com** after you buy your ticket. Questions? Email [tickets@theloveburn.com](mailto:tickets@theloveburn.com).",
             },
             {
               title: "Check the name on your ticket",
@@ -216,7 +240,7 @@ export const page: PageDoc = {
             },
             {
               k: "Have in hand",
-              v: "Your ticket, your legal photo ID and your printed waiver.",
+              v: "Your ticket and your legal photo ID, with your waiver already signed online.",
               note: "The ticket bar code should match your name and ID.",
             },
             {

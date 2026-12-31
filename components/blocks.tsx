@@ -5,6 +5,7 @@ import { Photo } from "@/components/photo";
 import { Arrow } from "@/components/mark";
 import { LIVE } from "@/lib/live";
 import { Embed } from "@/components/embed";
+import { GuideShow } from "@/components/show/guide-show";
 import { ConceptForm } from "@/components/concept-form";
 import { IntakeForm } from "@/components/intake-form";
 import { findKind } from "@/lib/intake";
@@ -168,6 +169,16 @@ function BlockView({ b }: { b: Block }) {
               <h3 className="card-title">{c.title}</h3>
               {c.big && <p className="card-big">{c.big}</p>}
               {c.small && <p className="card-small">{c.small}</p>}
+              {c.lines && (
+                <dl className="card-lines">
+                  {c.lines.map((l) => (
+                    <div key={l.k}>
+                      <dt>{l.k}</dt>
+                      <dd>{l.v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
               {c.text && <p className="card-text">{rich(c.text)}</p>}
             </li>
           ))}
@@ -338,6 +349,8 @@ function BlockView({ b }: { b: Block }) {
       );
     case "embed":
       return <Embed src={b.src} title={b.title} open={b.open} height={b.height} />;
+    case "show":
+      return <GuideShow acts={b.acts} />;
     case "videos":
       return (
         <div className="videos">

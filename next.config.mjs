@@ -1,7 +1,7 @@
 import fs from "node:fs";
 
-// The launch switch. See lib/live.ts and docs/GO-LIVE.md.
-const LIVE = process.env.SITE_LIVE === "1";
+// The same test as lib/live.ts: live on Vercel production, SITE_LIVE overrides.
+const LIVE = process.env.SITE_LIVE ? process.env.SITE_LIVE === "1" : process.env.VERCEL_ENV === "production";
 const { redirects: OLD_PATHS } = JSON.parse(fs.readFileSync(new URL("./lib/redirects.json", import.meta.url), "utf8"));
 
 /** @type {import('next').NextConfig} */
@@ -21,7 +21,7 @@ const nextConfig = {
       {
         source: "/:path*",
         headers: [
-          // Concept preview: never indexed. Dropped when SITE_LIVE=1.
+          // Previews are never indexed. Dropped on the live site.
           ...(LIVE ? [] : [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }]),
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "X-Frame-Options", value: "DENY" },

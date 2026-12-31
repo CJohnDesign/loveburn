@@ -18,6 +18,10 @@ export type Cta = { label: string; href: string; kind?: "primary" | "solid" | "o
 export type PhotoName = keyof typeof images;
 export type Img = { name: PhotoName; alt: string };
 
+// One act of the survival guide show. `file` names both public/videos/guide/<file>.mp4
+// and its poster, <file>.webp (vertical, 9 by 16). Order in the list is the order shown.
+export type Act = { file: string; title: string; seconds: number; takeaway: string; more?: { label: string; href: string } };
+
 export type Field = {
   name: string;
   label: string;
@@ -39,7 +43,7 @@ export type Block =
   | { t: "facts"; rows: { k: string; v: Rich; note?: Rich }[] }
   | { t: "table"; caption: string; head: string[]; rows: string[][] }
   // Cards with a status: ticket rounds, pass sizes.
-  | { t: "cards"; items: { title: string; big?: string; small?: string; text?: Rich; chip?: Chip }[] }
+  | { t: "cards"; items: { title: string; big?: string; small?: string; lines?: { k: string; v: string }[]; text?: Rich; chip?: Chip }[] }
   // Big link rows, each with its state today.
   | { t: "rows"; items: { label: string; line: Rich; href: string; chip?: Chip }[] }
   | { t: "faq"; items: { q: string; a: Rich | Rich[] }[] }
@@ -60,6 +64,8 @@ export type Block =
   | { t: "embed"; title: string; src: string; open: string; height?: number }
   // YouTube videos by id, each loaded only when scrolled to.
   | { t: "videos"; items: { id: string; title: string; list?: string }[] }
+  // A series of short videos that plays through as one show.
+  | { t: "show"; acts: Act[] }
   // A form in the concept. It validates and answers, and sends nothing.
   | { t: "form"; id: string; fields: Field[]; submit: string; done: Rich };
 
@@ -95,8 +101,10 @@ export type PageDoc = {
   gallery?: { title: string; kicker?: string; items: { name: PhotoName; alt: string; caption: string; wide?: boolean; full?: boolean }[] };
   // The one action in the page head.
   cta?: Cta;
+  // The wall of theme camps, straight under the head. Data: lib/camps.json.
+  camps?: { title: string; line: Rich };
   // Up to four facts under the head, as real text.
-  headFacts?: { k: string; v: string }[];
+  headFacts?: { k: string; v: string; note?: string }[];
   // Up to five large short lines under the head. The page in a glance.
   essentials?: string[];
   // "editorial": one open section, the rest folded.

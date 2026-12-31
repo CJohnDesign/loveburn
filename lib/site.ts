@@ -24,4 +24,3 @@ export const findPage = (path: string) => pages.find((p) => p.path === path);
 export const PRIMARY = { label: "Get tickets", href: "/tickets" } as const;
 
 export const OFFICIAL_SITE = "https://theloveburn.com";
-export const CONCEPT_LINE = "Redesign concept, not the official site.";

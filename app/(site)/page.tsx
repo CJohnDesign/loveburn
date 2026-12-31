@@ -8,9 +8,9 @@ import { OpeningCurtain, Velvet } from "@/components/show/curtain";
 import { HomeShow } from "@/components/show/home-show";
 import { PRIMARY } from "@/lib/site";
 import { event, ticket } from "@/lib/facts";
-import { LIVE, OG } from "@/lib/live";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata = LIVE ? { alternates: { canonical: "/" }, openGraph: { ...OG, url: "/" } } : {};
+export const metadata = pageMeta("/");
 
 // Home, staged as a show: the curtain opens on their 2027 poster, the poster
 // burns through to the fire spinner, tickets hang against velvet, take part
@@ -159,7 +159,7 @@ export default function Home() {
               <span className="sign-lit">Tickets</span> <span className="sign-lit">on sale</span> <span className="sign-lit">now</span>
             </h2>
             <p className="lede">
-              <span className="tix-price">{ticket.price}</span> {ticket.priceNote}. No tickets at the gate.
+              <span className="tix-price">{ticket.price}</span> plus fees and tax ({ticket.total} total). No tickets at the gate.
             </p>
             <div className="hero-actions">
               <Link href={PRIMARY.href} className="btn btn-primary btn-lg">

@@ -4,7 +4,7 @@ import { SOURCES } from "@/lib/facts";
 // Waiver. What it is, what happens without it, and the official document.
 export const page: PageDoc = {
   path: "/waiver",
-  lede: "Everyone signs the waiver to enter. No waiver, no entry.",
+  lede: "Everyone signs the waiver online before they arrive. No waiver, no entry.",
   cta: { label: "Read the waiver (PDF)", href: "/files/love-burn-waiver.pdf", kind: "solid" },
   grammar: "editorial",
   sections: [
@@ -35,10 +35,10 @@ export const page: PageDoc = {
         {
           t: "steps",
           items: [
-            { title: "Buy your ticket", text: "After your order, an email from the Love Burn Ticket Team carries your waiver link." },
+            { title: "Buy your ticket", text: "Your ticket receipt and the link to sign your waiver come by email from **loveburn@ticketspice.com**. If you do not see it, check your spam folder. Questions? Email [tickets@theloveburn.com](mailto:tickets@theloveburn.com)." },
             { title: "Read it", text: "The full waiver is a [PDF](/files/love-burn-waiver.pdf)." },
-            { title: "Sign it", text: "Every participant signs. A parent or legal guardian signs for anyone under 18." },
-            { title: "Bring it with your ID", text: "Bring your legal ID and printed waiver. Someone always forgets. The name on your ticket and waiver must match your ID." },
+            { title: "Sign it online", text: "Open the link in the email and sign. Every participant signs. A parent or legal guardian signs for anyone under 18." },
+            { title: "Bring your ID", text: "Have your ticket and legal ID ready at the gate. The name on your ticket and waiver must match your ID." },
           ],
         },
         {
@@ -60,6 +60,16 @@ export const page: PageDoc = {
         {
           t: "p",
           text: "A ticket can still be transferred to someone else up to 7 days before the event. See [Tickets](/tickets).",
+        },
+      ],
+    },
+    {
+      id: "help",
+      title: "Questions",
+      blocks: [
+        {
+          t: "contacts",
+          items: [{ who: "Ticket team", email: "tickets@theloveburn.com", note: "Tickets, receipts and waiver links. Answered on work days from 11 AM to 11 PM Eastern." }],
         },
       ],
     },

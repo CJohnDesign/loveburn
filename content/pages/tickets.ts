@@ -1,8 +1,8 @@
 import type { PageDoc } from "@/lib/content";
-import { SOURCES, ticket } from "@/lib/facts";
+import { SOURCES, parking, ticket } from "@/lib/facts";
 
 // Tickets. Grammar: a live surface. What is on sale now, then the path.
-// Prices are never in a paragraph and never shown without their fees.
+// Prices are never in a paragraph. The ticket price is never shown without its total.
 export const page: PageDoc = {
   path: "/tickets",
   lede: "No tickets at the gate. No refunds. Don't even ask.",
@@ -10,8 +10,8 @@ export const page: PageDoc = {
   cta: { label: "Buy tickets", href: ticket.storeUrl },
   chip: { label: "On sale", kind: "open" },
   headFacts: [
-    { k: "Adult ticket, with fees", v: ticket.price },
-    { k: "Car parking, with fees", v: "$165.64" },
+    { k: "Adult ticket", v: ticket.price, note: `${ticket.total} total with fees and tax` },
+    { k: "Car parking", v: parking.price, note: `${parking.total} total with fees and tax` },
     { k: "Dates", v: "Feb 11-14, 2027" },
   ],
   gallery: {"title": "On the bill", "kicker": "The 2027 posters", "items": [{"name": "poster-early-bird", "alt": "Poster: SHOWTIME! Early bird tickets now available, over a photo of a lit geodesic dome full of people.", "caption": "Early bird poster by Love Burn, 2027."}, {"name": "poster-ticket-sales", "alt": "Poster: Love Burn 2027 SHOWTIME! Ticket sales open soon, over a photo of a costumed crowd lit by fire.", "caption": "Ticket sales poster by Love Burn, 2027."}]},
@@ -26,23 +26,35 @@ export const page: PageDoc = {
           t: "cards",
           items: [
             {
-              title: "Adult ticket, OMG round",
+              title: "OMG ticket",
               big: ticket.price,
-              small: `${ticket.breakdown}. Sales tax is added at checkout`,
-              text: "A weekend camping pass for one person. Two per order at most.",
+              small: "Plus fees and tax",
+              lines: [
+                { k: "Ticket (goes to Love Burn)", v: "$499.00" },
+                { k: "Processing and fees", v: ticket.fees },
+                { k: "Sales tax", v: ticket.tax },
+                { k: "Total you pay", v: ticket.total },
+              ],
+              text: "A weekend camping pass for one adult. Two per order at most. Parking is separate.",
               chip: { label: "On sale", kind: "open" },
             },
             {
               title: "Parking pass, car only",
-              big: "$165.64",
-              small: "$150.00 + $15.64 fee. Sales tax is added at checkout",
+              big: parking.price,
+              small: "Plus fees and tax",
+              lines: [
+                { k: "Parking pass", v: "$150.00" },
+                { k: "Processing and fees", v: parking.fees },
+                { k: "Sales tax", v: parking.tax },
+                { k: "Total you pay", v: parking.total },
+              ],
               text: "Every vehicle needs one. It is parking only: no sleeping in the car, and it is not a ticket.",
               chip: { label: "On sale", kind: "open" },
             },
             {
               title: "Early Bird and Directed Theme Camp",
-              big: "$499.95",
-              small: "$426.00 + $41.24 fees + about $32.71 tax",
+              big: "$426",
+              small: "Plus fees and tax. About $499.95 total",
               text: "Ended December 1, 2026. Camp codes had to be redeemed by December 6 to get this price.",
               chip: { label: "Closed", kind: "closed" },
             },
@@ -51,7 +63,7 @@ export const page: PageDoc = {
         {
           t: "cta",
           items: [{ label: "Buy tickets", href: ticket.storeUrl, kind: "primary" }],
-          note: "Opens tickets.theloveburn.com, the only official ticket site. Prices are before sales tax.",
+          note: "Opens tickets.theloveburn.com, the only official ticket site. Totals include fees and sales tax.",
         },
       ],
     },
@@ -77,8 +89,8 @@ export const page: PageDoc = {
               text: "Nobody under 18 comes in on an adult ticket. See [Kids](/kids).",
             },
             {
-              title: "Sign the waiver",
-              text: "The link comes by email after you buy. No waiver, no entry. See [Waiver](/waiver).",
+              title: "Sign the waiver online",
+              text: "Your receipt and waiver link come by email from **loveburn@ticketspice.com**. Not there? Check your spam folder, or email [tickets@theloveburn.com](mailto:tickets@theloveburn.com). No waiver, no entry. See [Waiver](/waiver).",
             },
             {
               title: "Pick a volunteer shift",
@@ -111,11 +123,11 @@ export const page: PageDoc = {
             {
               k: "Transfers",
               v: "Allowed up to 7 days before the event, only through the official ticket site.",
-              note: "The link is on your ticket receipt. You get the ticket price back, not the fees or tax. There may be a processing fee.",
+              note: "The link is on your ticket receipt, sent from loveburn@ticketspice.com. You get the ticket price back, not the fees or tax. There may be a processing fee.",
             },
             { k: "Name changes", v: "The buyer can change the name on a ticket on the official ticket site." },
             { k: "If it is called off", v: "The ticket moves to the future event." },
-            { k: "At check-in", v: "Ticket, legal photo ID and signed waiver. No guest list.", note: "Your wristband stays on the whole time." },
+            { k: "At check-in", v: "Ticket and legal photo ID, with your waiver signed online. No guest list.", note: "Your wristband stays on the whole time." },
             { k: "What it includes", v: "A weekend camping pass for one person.", note: "It does not include parking." },
           ],
         },

@@ -1,5 +1,5 @@
 import type { PageDoc } from "@/lib/content";
-import { SOURCES, event, ticket } from "@/lib/facts";
+import { SOURCES, event, parking, ticket } from "@/lib/facts";
 
 // New here? Grammar: bands. One plain answer per band, in the order a
 // first-timer asks: what is it, is it for me, what does it cost, what
@@ -13,7 +13,7 @@ export const page: PageDoc = {
   headFacts: [
     { k: "When", v: event.datesShort },
     { k: "Where", v: "Virginia Key, Miami" },
-    { k: "Ticket, with fees", v: ticket.price },
+    { k: "Ticket", v: ticket.price, note: `${ticket.total} total with fees and tax` },
     { k: "Since", v: String(event.since) },
   ],
   grammar: "bands",
@@ -92,12 +92,12 @@ export const page: PageDoc = {
           rows: [
             {
               k: "Adult ticket",
-              v: `${ticket.price} (${ticket.breakdown})`,
-              note: `The ${ticket.round}, on sale now. Sales tax is added at checkout.`,
+              v: `${ticket.price} plus fees and tax (${ticket.total} total)`,
+              note: `The ${ticket.round}, on sale now. ${ticket.fees} is processing and fees, ${ticket.tax} is sales tax.`,
             },
             {
               k: "Car parking",
-              v: "$165.64 ($150.00 + $15.64 fee)",
+              v: `${parking.price} plus fees and tax (${parking.total} total)`,
               note: "Every vehicle requires a parking pass. The price goes up in January.",
             },
             {
@@ -134,7 +134,7 @@ export const page: PageDoc = {
             },
             {
               title: "Check in",
-              text: "Ticket, legal photo ID and signed waiver. The names must match. You get a wristband, and it stays on.",
+              text: "Ticket and legal photo ID, with your waiver signed online. The names must match. You get a wristband, and it stays on.",
             },
             { title: "Make camp", text: "Tents are the default. Bring big stakes: strong winds are common daily." },
             { title: "Wander", text: "Decorated bikes are welcome. Bring blinky stuff: “don't be a darkwad”." },

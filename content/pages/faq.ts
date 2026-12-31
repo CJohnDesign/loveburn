@@ -1,5 +1,5 @@
 import type { PageDoc } from "@/lib/content";
-import { SOURCES, ticket } from "@/lib/facts";
+import { SOURCES, parking, ticket } from "@/lib/facts";
 
 // FAQ. Grammar: chaptered editorial. Real questions, short answers,
 // each pointing to the page with the full story.
@@ -21,7 +21,7 @@ export const page: PageDoc = {
             },
             {
               q: "What does a ticket cost right now?",
-              a: `The ${ticket.round} adult ticket is ${ticket.price} (${ticket.breakdown}), and sales tax is added at checkout. It does not include parking.`,
+              a: `The ${ticket.round} adult ticket is ${ticket.price}, plus ${ticket.fees} in processing and fees and ${ticket.tax} in sales tax. The total is ${ticket.total}. It does not include parking.`,
             },
             {
               q: "Can I get a refund?",
@@ -30,7 +30,7 @@ export const page: PageDoc = {
             {
               q: "Can I transfer my ticket?",
               a: [
-                "Yes, up to 7 days before the event, and only through the official ticket site. The link is on your ticket receipt.",
+                "Yes, up to 7 days before the event, and only through the official ticket site. The link is on your ticket receipt, sent from loveburn@ticketspice.com.",
                 "You get the ticket price back, not the fees or tax. Do not sell to strangers or post your bar code. See [Tickets](/tickets).",
               ],
             },
@@ -48,7 +48,7 @@ export const page: PageDoc = {
             },
             {
               q: "What do I need at check-in?",
-              a: "Your ticket, a legal photo ID and your signed waiver. The names must match. There is no guest list.",
+              a: "Your ticket and a legal photo ID, with your waiver already signed online. The names must match. There is no guest list. The waiver link comes by email from loveburn@ticketspice.com after you buy. Questions? Email [tickets@theloveburn.com](mailto:tickets@theloveburn.com).",
             },
           ],
         },
@@ -124,7 +124,7 @@ export const page: PageDoc = {
           items: [
             {
               q: "Do I need a parking pass?",
-              a: "Yes. Every vehicle needs one. A car pass is $165.64 with fees ($150.00 + $15.64), before sales tax, and it is for parking only.",
+              a: `Yes. Every vehicle needs one. A car pass is ${parking.price}, plus ${parking.fees} in processing and fees and ${parking.tax} in sales tax. The total is ${parking.total}. It is for parking only.`,
             },
             {
               q: "When does parking go up?",

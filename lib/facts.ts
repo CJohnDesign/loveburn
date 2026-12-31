@@ -82,11 +82,23 @@ export const event = {
 export const ticket = {
   onSale: true,
   round: "OMG round",
-  price: "$560.25",
-  priceNote: "with fees, before sales tax",
-  breakdown: "$499.00 + $61.25 fee",
+  // One price for every page. total = 499.00 + 61.25 + 39.22 (given by the org, December 29, 2026).
+  // Never show price without total beside it.
+  price: "$499",
+  fees: "$61.25",
+  tax: "$39.22",
+  total: "$599.47",
   storeUrl: SOURCES.store,
   readOn: "December 7, 2026",
+};
+
+// Car parking pass. total = 150.00 + 15.64 + 11.59 (given by the org, December 29, 2026).
+// The price goes up in January 2027: update all four together.
+export const parking = {
+  price: "$150",
+  fees: "$15.64",
+  tax: "$11.59",
+  total: "$177.23",
 };
 
 export type KeyDate = { when: string; iso: string; what: string; source: string };

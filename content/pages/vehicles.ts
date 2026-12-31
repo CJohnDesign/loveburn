@@ -1,5 +1,5 @@
 import type { PageDoc } from "@/lib/content";
-import { SOURCES } from "@/lib/facts";
+import { SOURCES, parking } from "@/lib/facts";
 
 // Parking, RVs and vans. Passes by size, where RVs go, pumpouts.
 export const page: PageDoc = {
@@ -7,7 +7,7 @@ export const page: PageDoc = {
   lede: "Every vehicle needs a pass. Cars park. Anything you sleep in, or bigger than a car, needs an RV pass.",
   cta: { label: "RV pass request form", href: "https://airtable.com/appJecLYmP14QT8pS/shr7fCQA1foUKr1gT", kind: "solid" },
   headFacts: [
-    { k: "Car parking", v: "$165.64 with fees" },
+    { k: "Car parking", v: parking.price, note: `${parking.total} total with fees and tax` },
     { k: "RV passes", v: "$195 to $395 plus tax and fees" },
     { k: "Hookups", v: "None" },
   ],
@@ -52,8 +52,14 @@ export const page: PageDoc = {
           items: [
             {
               title: "Car parking pass",
-              big: "$165.64",
-              small: "$150.00 + $15.64 fee. Sales tax is added at checkout",
+              big: parking.price,
+              small: "Plus fees and tax",
+              lines: [
+                { k: "Parking pass", v: "$150.00" },
+                { k: "Processing and fees", v: parking.fees },
+                { k: "Sales tax", v: parking.tax },
+                { k: "Total you pay", v: parking.total },
+              ],
               text: "One per order. Sold with tickets.",
               chip: { label: "On sale", kind: "open" },
             },

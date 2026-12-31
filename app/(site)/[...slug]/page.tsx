@@ -1,10 +1,12 @@
 import Link from "@/components/link";
 import type { Metadata } from "next";
-import { notFound, redirect } from "next/navigation";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { Mark, Arrow } from "@/components/mark";
 import { PageView } from "@/components/page-view";
 import { docs } from "@/content";
-import { LIVE, OG } from "@/lib/live";
+import { campMeta, pageMeta } from "@/lib/meta";
+import { CampPage } from "@/components/camps/camp-page";
+import { allCamps, campAlias, findCamp } from "@/lib/camps";
 import { pages, groups, pagesIn, findPage, OFFICIAL_SITE, PRIMARY } from "@/lib/site";
 
 // Every page in the sitemap except Home renders here, from its content file
@@ -21,24 +23,16 @@ export const dynamicParams = true;
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return pages.filter((p) => p.path !== "/").map((p) => ({ slug: p.path.slice(1).split("/") }));
+  return [...pages.filter((p) => p.path !== "/").map((p) => p.path), ...allCamps.map((c) => `/camps/${c.slug}`)].map((p) => ({ slug: p.slice(1).split("/") }));
 }
 
 type Props = { params: Promise<{ slug: string[] }> };
 
-const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "");
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const path = "/" + slug.join("/");
-  const page = findPage(path);
-  const doc = docs.get(path);
-  const description = doc?.lede ? plain(doc.lede) : undefined;
-  return {
-    title: page?.title ?? "Not found",
-    description,
-    ...(LIVE && page ? { alternates: { canonical: path }, openGraph: { ...OG, title: page.title, description, url: path } } : {}),
-  };
+  const camp = slug.length === 2 && slug[0] === "camps" ? findCamp(slug[1]) : undefined;
+  if (camp) return campMeta(camp);
+  return pageMeta("/" + slug.join("/"));
 }
 
 export default async function Page({ params }: Props) {
@@ -46,6 +40,13 @@ export default async function Page({ params }: Props) {
   const path = "/" + slug.join("/");
   if (path !== path.toLowerCase()) redirect(path.toLowerCase());
   const page = findPage(path);
+  // /camps/<slug>: one page per theme camp. Old and run-together names redirect.
+  if (!page && slug.length === 2 && slug[0] === "camps") {
+    const camp = findCamp(slug[1]);
+    if (camp) return <CampPage c={camp} />;
+    const now = campAlias(slug[1]);
+    if (now) permanentRedirect(`/camps/${now}`);
+  }
   if (!page) notFound();
   const doc = docs.get(path);
   if (doc && doc.sections.length > 0) return <PageView page={page} doc={doc} />;

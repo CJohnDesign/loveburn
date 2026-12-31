@@ -3,8 +3,8 @@ import { LIVE } from "@/lib/live";
 
 // The same Google Tag Manager container and Google Analytics property that
 // theloveburn.com loads today (read from its page source, 2026-12-07), so their
-// numbers carry on after the switch. Loaded only when SITE_LIVE=1: the concept
-// preview sends nothing to their accounts. Their Messenger chat plugin is not
+// numbers carry on after the switch. Loaded only on the live site (lib/live.ts):
+// a preview sends nothing to their accounts. Their Messenger chat plugin is not
 // carried over: Meta shut that plugin down.
 const GTM = "GTM-ML6DBJF";
 const GA = "G-LL02X12BFG";

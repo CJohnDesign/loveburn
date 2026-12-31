@@ -1,0 +1,79 @@
+/* Theme camps: the wall of handbills on /camps and the page of each camp. */
+.camps-band .band-head { margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.camps-band .band-head .lede { margin: 0.75rem auto 0; }
+.camps-tools { display: grid; gap: 1.25rem; justify-items: center; }
+.camps-search { width: min(100%, 34rem); }
+.camps-search input {
+  width: 100%; min-height: 3.75rem; padding: 0.75rem 1.25rem; font: 400 1.25rem/1.2 var(--font-display), Rockwell, serif; letter-spacing: 0.02em;
+  color: var(--cream); background: rgba(7, 5, 4, 0.6); border: 0; border-bottom: 3px solid var(--gold); border-radius: 0; text-align: center;
+}
+.camps-search input::placeholder { color: rgba(251, 242, 224, 0.72); }
+.camps-search input:focus { outline: 2px solid var(--gold-hi); outline-offset: 3px; }
+.camps-from { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 0.4rem; }
+.camps-from button {
+  min-height: 2.75rem; padding: 0.4rem 0.8rem; background: none; border: 0; color: var(--cream); cursor: pointer;
+  font: 600 0.9688rem/1.2 var(--font-body), Arial, sans-serif; border-bottom: 2px solid transparent; transition: color 160ms, border-color 160ms;
+}
+.camps-from button span { color: var(--gold); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.camps-from button[aria-pressed="true"] { color: var(--gold-hi); border-bottom-color: var(--red-hot, #e0322a); }
+@media (hover: hover) and (pointer: fine) { .camps-from button:hover { color: var(--gold-hi); } }
+.camps-count { text-align: center; color: var(--muted); margin-block: 1.25rem 1.5rem; font-variant-numeric: tabular-nums; }
+.camps-none { text-align: center; font-size: 1.25rem; padding-block: 2rem; }
+.camps-more { justify-content: center; margin-top: 2.5rem; }
+@media (max-width: 47.99rem) {
+  .camps-from { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; width: calc(100% + 2.5rem); margin-inline: -1.25rem; padding-inline: 1.25rem; scrollbar-width: none; }
+  .camps-from button { flex: none; white-space: nowrap; }
+}
+
+.bills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 0.9rem; }
+@media (min-width: 44rem) { .bills { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.25rem 1.25rem; } }
+@media (min-width: 64rem) { .bills { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.75rem 1.5rem; } }
+.handbill { display: block; text-decoration: none; text-align: center; }
+.bill-face {
+  position: relative; display: grid; place-items: center; aspect-ratio: 4 / 5; overflow: hidden; container-type: inline-size; background: #1a0706;
+  box-shadow: 0 0 0 1px var(--gold-lo), 0 0 0 5px var(--night), 0 0 0 6px rgba(239, 166, 37, 0.45), 0 14px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 320ms cubic-bezier(0.2, 1.4, 0.4, 1), box-shadow 200ms;
+}
+.bill-face > img:not(.bill-pin) { width: 100%; height: 100%; object-fit: cover; transition: transform 500ms ease-out; }
+.bill-face > .bill-pin { position: absolute; left: 0.6rem; bottom: 0.6rem; width: 26%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 2px var(--gold), 0 4px 14px rgba(0, 0, 0, 0.7); background-color: var(--night); }
+.bill-face.is-logo, .bill-face.is-name { background: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.34) 0 6%, rgba(255, 120, 80, 0.07) 9% 11%, rgba(0, 0, 0, 0.34) 17%), linear-gradient(180deg, #7a1512, #3a0908); }
+.bill-face.is-logo > img:not(.bill-pin) { width: 80%; height: 80%; object-fit: contain; background: none !important; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.55)); }
+.bill-face.is-name > span { padding: 0 8%; font-family: var(--font-display), Rockwell, serif; text-transform: uppercase; line-height: 1.02; color: #ffe2a0; text-shadow: 0 0 0.5em rgba(255, 110, 20, 0.55), 0 0.05em 0 #4d0d0b; text-wrap: balance; }
+.bill-name { display: block; margin-top: 1.1rem; font: 400 clamp(1.05rem, 1.7vw, 1.4rem)/1.12 var(--font-display), Rockwell, serif; color: var(--gold-hi); text-wrap: balance; overflow-wrap: anywhere; }
+.bill-from { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 0.35rem; color: var(--muted); font-size: 0.9063rem; line-height: 1.35; }
+.handbill:active .bill-face { transform: scale(0.98); }
+@media (hover: hover) and (pointer: fine) {
+  .handbill:hover .bill-face { transform: rotate(-1.2deg) scale(1.02); box-shadow: 0 0 0 1px var(--gold), 0 0 0 5px var(--night), 0 0 0 6px var(--gold), 0 0 46px rgba(255, 150, 50, 0.35); }
+  .handbill:hover .bill-face > img:not(.bill-pin) { transform: scale(1.04); }
+}
+
+/* One camp */
+.camp-head .h1 { overflow-wrap: normal; text-wrap: balance; }
+.camp-head.is-plain { padding-top: clamp(7rem, 12vw, 9rem); background: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.4) 0 2.5%, rgba(255, 120, 80, 0.06) 4% 5%, rgba(0, 0, 0, 0.4) 7.5%), linear-gradient(180deg, #7a1512, #2a0605 78%, var(--night)); }
+.camp-logo { width: auto; height: auto; max-width: min(46vw, 15rem); max-height: 11rem; margin: 0 auto 1rem; object-fit: contain; border-radius: 6px; box-shadow: 0 0 0 2px var(--gold), 0 12px 34px rgba(0, 0, 0, 0.7); }
+.camp-logo.is-clear { box-shadow: none; border-radius: 0; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.8)); }
+.camp-head.is-plain .camp-logo { max-width: min(70vw, 22rem); max-height: 18rem; }
+.camp-about .wrap { text-align: center; }
+.camp-words { max-width: 34ch; margin-inline: auto; font-size: clamp(1.35rem, 2.6vw, 2rem); line-height: 1.35; text-wrap: balance; }
+.camp-about .muted { max-width: 56ch; margin: 1.25rem auto 0; }
+.camp-photos { columns: 1; column-gap: 1.75rem; margin-top: 2rem; }
+.camp-photos figure { break-inside: avoid; margin: 0 0 1.75rem; padding: 7px; }
+.camp-photos img { display: block; width: 100%; height: auto; box-shadow: 0 0 0 1px var(--gold-lo), 0 0 0 6px var(--bg), 0 0 0 7px var(--line); }
+@media (min-width: 40rem) { .camp-photos { columns: 2; } .camp-photos.n1 { columns: 1; max-width: 44rem; margin-inline: auto; } }
+@media (min-width: 72rem) { .camp-photos.n3, .camp-photos.n5 { columns: 3; } }
+.camp-art { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.25rem 1.75rem; margin-top: 2rem; }
+.camp-art li { width: min(100%, 20rem); text-align: center; }
+.camp-art img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; box-shadow: 0 0 0 1px var(--gold-lo), 0 0 0 6px var(--bg), 0 0 0 7px var(--line); }
+.camp-art h3 { margin-top: 1.25rem; font: 400 1.35rem/1.15 var(--font-display), Rockwell, serif; color: var(--gold-hi); text-wrap: balance; }
+.camp-art p { margin-top: 0.3rem; color: var(--muted); }
+.camp-end { display: grid; gap: 1rem; justify-items: start; align-content: start; }
+.camp-end .btn-outline { margin-inline: 0; }
+.camp-end p { max-width: 40ch; margin-top: 0.75rem; }
+
+/* /camps: the wall starts on the first screen. */
+.page-head.has-img.is-short { min-height: min(46svh, 26rem); padding-top: 5rem; padding-bottom: 1rem; }
+.page-head.is-short .h1 { font-size: clamp(2.6rem, 7vw, 6rem); }
+.page-head.is-short .flourish { margin-block: 0.4rem; }
+.camps-band { padding-top: clamp(1.25rem, 3vw, 2.25rem); }
+.camps-band .band-head { margin-bottom: 1.25rem; }
+.camps-band .band-head .lede { margin-top: 0; }
