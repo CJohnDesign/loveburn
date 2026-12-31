@@ -18,6 +18,10 @@ export type Cta = { label: string; href: string; kind?: "primary" | "solid" | "o
 export type PhotoName = keyof typeof images;
 export type Img = { name: PhotoName; alt: string };
 
+// One act of the survival guide show. `file` names both public/videos/guide/<file>.mp4
+// and its poster, <file>.webp (vertical, 9 by 16). Order in the list is the order shown.
+export type Act = { file: string; title: string; seconds: number; takeaway: string; more?: { label: string; href: string } };
+
 export type Field = {
   name: string;
   label: string;
@@ -60,6 +64,8 @@ export type Block =
   | { t: "embed"; title: string; src: string; open: string; height?: number }
   // YouTube videos by id, each loaded only when scrolled to.
   | { t: "videos"; items: { id: string; title: string; list?: string }[] }
+  // A series of short videos that plays through as one show.
+  | { t: "show"; acts: Act[] }
   // A form in the concept. It validates and answers, and sends nothing.
   | { t: "form"; id: string; fields: Field[]; submit: string; done: Rich };
 

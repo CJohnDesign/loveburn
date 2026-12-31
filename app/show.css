@@ -249,3 +249,67 @@ html[data-motion] .parade-track { will-change: transform; }
 /* Cards swing in from the side; the band clips them so the page never scrolls sideways. */
 #main > section, #main .section { overflow-x: clip; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- The survival guide show (components/show/guide-show.tsx) ---------- */
+.gs-bill { display: grid; gap: clamp(1.75rem, 4vw, 4rem); justify-items: center; }
+.gs-poster { position: relative; display: block; width: min(100%, 20rem); padding: 18px; border-radius: 12px; background: #1a0a04; box-shadow: 0 0 60px rgba(239, 166, 37, 0.22); }
+.gs-poster img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.gs-play { position: absolute; inset: 0; margin: auto; width: 5.5rem; height: 5.5rem; display: grid; place-items: center; border-radius: 50%; background: var(--gold); color: var(--night); box-shadow: 0 0 0 6px rgba(7, 5, 4, 0.55), 0 0 44px rgba(239, 166, 37, 0.7); transition: transform 200ms ease-out, background 200ms ease-out; }
+@media (hover: hover) and (pointer: fine) { .gs-poster:hover .gs-play { transform: scale(1.08); background: var(--gold-hi); } }
+.gs-copy { width: 100%; max-width: 38rem; }
+.gs-lead { margin: 0.5rem 0 1.5rem; font-size: 1.125rem; line-height: 1.5; }
+.gs-acts { list-style: none; margin: 2rem 0 0; padding: 0; border-top: 1px solid var(--line); }
+.gs-acts li { margin: 0; border-bottom: 1px solid var(--line); }
+.gs-act { display: grid; grid-template-columns: 2.25rem 1fr auto; gap: 0.9rem; align-items: center; min-height: 3.5rem; padding: 0.5rem 0.25rem; color: var(--ink); text-decoration: none; }
+.gs-n { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border: 1.5px solid var(--accent); border-radius: 50%; color: var(--accent); font-weight: 700; }
+.gs-act.is-done .gs-n { background: var(--gold); color: var(--night); }
+.gs-act.is-next .gs-n { box-shadow: 0 0 0 4px rgba(239, 166, 37, 0.25); }
+.gs-t { font-weight: 700; }
+.gs-s { color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (hover: hover) and (pointer: fine) { .gs-act:hover .gs-t { color: var(--gold-hi); } }
+@media (min-width: 60rem) { .gs-bill { grid-template-columns: 22rem minmax(0, 1fr); align-items: center; text-align: left; } .gs-poster { width: 22rem; } }
+
+.gs-box { position: fixed; inset: 0; width: 100%; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: auto; overscroll-behavior: contain; background: var(--night); color: var(--ink); }
+.gs-box[open] { display: flex; flex-direction: column; }
+.gs-box::backdrop { background: #000; }
+.gs-glow { position: fixed; inset: -10%; width: 120%; height: 120%; object-fit: cover; filter: blur(60px) saturate(1.3); opacity: 0.32; pointer-events: none; }
+.gs-top { position: relative; z-index: 1; display: flex; gap: 1rem; align-items: center; padding: max(0.6rem, env(safe-area-inset-top)) clamp(0.9rem, 3vw, 2rem) 0.4rem; }
+.gs-bar { flex: 1; display: flex; gap: 0.35rem; list-style: none; margin: 0; padding: 0; }
+.gs-bar li { flex: 1; margin: 0; }
+.gs-bar button { position: relative; display: block; width: 100%; height: 2.75rem; padding: 0; border: 0; background: none; cursor: pointer; }
+.gs-bar button::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 5px; margin-top: -2.5px; border-radius: 3px; background: rgba(251, 242, 224, 0.28); }
+.gs-bar .is-done::after { background: var(--gold); }
+.gs-bar .is-on::after { height: 9px; margin-top: -4.5px; background: var(--gold-hi); box-shadow: 0 0 14px rgba(255, 215, 114, 0.8); }
+.gs-x { min-height: 2.75rem; padding: 0 0.9rem; border: 1.5px solid rgba(251, 242, 224, 0.6); border-radius: var(--radius-control); background: rgba(7, 5, 4, 0.5); color: var(--cream); font: inherit; font-weight: 700; cursor: pointer; }
+.gs-stage { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; padding: 0.4rem clamp(0.9rem, 4vw, 4rem) max(1.25rem, env(safe-area-inset-bottom)); }
+.gs-film { position: relative; flex: none; aspect-ratio: 9 / 16; height: min(calc(100dvh - 15rem), calc((100vw - 1.8rem) * 16 / 9)); min-height: 22rem; border-radius: 10px; overflow: hidden; background: #000; box-shadow: 0 0 0 2px var(--gold-lo), 0 0 70px rgba(239, 166, 37, 0.28); }
+.gs-film video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.gs-film video[hidden] { display: none; }
+.gs-card { position: absolute; inset: 0; display: grid; place-items: center; animation: gs-in 320ms ease-out both; }
+.gs-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(3px) brightness(0.3); }
+.gs-card-in { position: relative; display: grid; gap: 0.75rem; width: 100%; padding: 1.25rem; text-align: center; }
+.gs-card-in .btn { width: 100%; white-space: normal; }
+.gs-card-t, .gs-title { font-family: var(--font-display), Rockwell, Georgia, serif; font-weight: 400; text-transform: uppercase; line-height: 1.08; color: var(--gold); text-wrap: balance; }
+.gs-card-t { font-size: 1.6rem; margin-bottom: 0.4rem; }
+.gs-title { font-size: clamp(1.35rem, 3.6vw, 3rem); margin: 0; outline: none; }
+.gs-side { width: 100%; max-width: 30rem; text-align: center; }
+.gs-side .mark { font-size: 1.25rem; }
+.gs-side .flourish, .gs-side p .link-arrow { display: none; }
+.gs-take { margin-top: 0.4rem; line-height: 1.45; }
+.gs-again { min-height: 2.75rem; padding: 0.25rem 0.5rem; border: 0; background: none; color: var(--cream); font: inherit; text-decoration: underline; text-underline-offset: 0.25em; cursor: pointer; }
+.gs-skip { display: none; }
+@media (min-width: 60rem) and (min-height: 32rem) {
+  .gs-stage { flex-direction: row; gap: clamp(2.5rem, 6vw, 6rem); }
+  .gs-film { height: calc(100dvh - 6.5rem); max-height: 60rem; }
+  .gs-side { text-align: left; }
+  .gs-side .mark { font-size: 1.75rem; }
+  .gs-side .flourish { display: block; margin-inline: 0; }
+  .gs-side p .link-arrow { display: inline-flex; }
+  .gs-take { font-size: 1.25rem; }
+  .gs-skip { display: inline-block; margin-top: 1.5rem; padding-inline: 0; text-align: left; }
+}
+@keyframes gs-in { from { opacity: 0; transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .gs-card { animation: none; } .gs-play { transition: none; } }
+.gs .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.band-section .band-body:has(> .gs) { max-width: 68rem; }
+.gs-card-in .btn-outline { width: auto; margin-inline: 0; justify-self: center; }

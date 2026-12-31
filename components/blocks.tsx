@@ -5,6 +5,7 @@ import { Photo } from "@/components/photo";
 import { Arrow } from "@/components/mark";
 import { LIVE } from "@/lib/live";
 import { Embed } from "@/components/embed";
+import { GuideShow } from "@/components/show/guide-show";
 import { ConceptForm } from "@/components/concept-form";
 import { IntakeForm } from "@/components/intake-form";
 import { findKind } from "@/lib/intake";
@@ -348,6 +349,8 @@ function BlockView({ b }: { b: Block }) {
       );
     case "embed":
       return <Embed src={b.src} title={b.title} open={b.open} height={b.height} />;
+    case "show":
+      return <GuideShow acts={b.acts} />;
     case "videos":
       return (
         <div className="videos">

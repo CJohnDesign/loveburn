@@ -20,7 +20,28 @@ export const page: PageDoc = {
   grammar: "editorial",
   sections: [
     {
+      id: "watch",
+      title: "The survival show",
+      fold: false,
+      blocks: [
+        {
+          t: "show",
+          // To add a video: put <file>.mp4 and <file>.webp in public/videos/guide, then add a line here.
+          acts: [
+            { file: "ticket-id", title: "Have your ticket and ID ready", seconds: 55, takeaway: "Have your ticket QR code, photo ID and vehicle pass in hand before you reach the gate.", more: { label: "Tickets", href: "/tickets" } },
+            { file: "self-reliance", title: "Radical self-reliance", seconds: 56, takeaway: "Bring your own cup, and everything else you need. To drink alcohol you must be 21 or over, with ID.", more: { label: "The principles", href: "/principles" } },
+            { file: "clothing", title: "Clothing required", seconds: 25, takeaway: "Only zones 5, 6, 7 and 8 are clothing optional. Cover up everywhere else." },
+            { file: "consent", title: "Consent", seconds: 27, takeaway: "Ask before you touch anyone or take their photo. If it is not a \"hell yes\", it is a no.", more: { label: "Consent and conduct", href: "/consent" } },
+            { file: "sanctuary", title: "Feeling a bit lost? Visit Sanctuary", seconds: 62, takeaway: "At Sanctuary, people listen to you and help you find your tent and your friends." },
+            { file: "leave-no-trace", title: "Leave no trace", seconds: 61, takeaway: "Pack it in, pack it out. Everything you bring goes home with you.", more: { label: "Leave no trace", href: "/leave-no-trace" } },
+            { file: "moop", title: "Clean up MOOP", seconds: 69, takeaway: "MOOP is matter out of place. Pick it up, and do not feed the animals.", more: { label: "Leave no trace", href: "/leave-no-trace" } },
+          ],
+        },
+      ],
+    },
+    {
       id: "first",
+      fold: false,
       title: "Read this if nothing else",
       image: { name: "fire-spinner", alt: "A fire spinner at night, the flames drawn into rings of light by a long exposure." },
       blocks: [
